@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261130-gemini-skills-share",
+  "created_date": "2026-11-30",
+  "title": "同一段指令，不用再貼第 50 次",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-11-30",
+    "time": "10:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": {
+    "format": "jpeg",
+    "storage": "base64-utf8",
+    "path": "content/queue/assets/2026-11-30-gemini-skills-share.jpg.base64",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "1b6eb94c6c5343e64d5755b00288017ff2dec5071bd96bda97a7d507e623c218",
+    "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-11-30-gemini-skills-share.jpg",
+    "alt": "插畫：辦公桌前，一位同事把發光的流程卡遞給三位同事；標題「同一段指令，不用再貼第 50 次」，右下角有雲朵吉祥物。"
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "Google Workspace 官方部落格：https://workspaceupdates.googleblog.com/2026/11/share-skills-add-files-from-Drive-Notebook-Photos-to-skills-Gemini-app.html",
+      "requestId": "e99a13cd-0d3f-4641-978b-4dfd6b5f9c31"
+    },
+    "threads": {
+      "text": "Google Workspace 官方部落格：https://workspaceupdates.googleblog.com/2026/11/share-skills-add-files-from-Drive-Notebook-Photos-to-skills-Gemini-app.html",
+      "requestId": "eaa270ec-5a95-4802-9afd-07566b42778b"
+    }
+  },
+  "posts": {
+    "facebook": {
+      "text": "每次開新對話都要重貼一次同一段指令，這件事真的很浪費時間。\n\nGemini 的「技能（Skills）」現在可以分享給別人了，等於把你的固定流程打包起來，整組人一起用。\n\n做法：\n1. 打開 Gemini 網頁版，到「自訂（Customize）」裡的技能（Skills）\n2. 選「Create with Gemini」用白話講你的流程，或自己手動寫\n3. 名稱取清楚，說明欄寫「什麼時候該用它」\n4. 要用到的參考檔，可以從雲端硬碟、Notebook 加進來\n5. 建好後在 Skills 頁按分享，選檢視或編輯權限\n\n很適合拿來放報價規則、會議紀錄格式、週報模板。\n\n我的結論是，AI 好不好用，很多時候不是模型的問題，是你有沒有把流程寫下來。寫一次，以後就不用每次重講。\n\n提醒一下：目前只有網頁版能分享，雲端硬碟的檔案也要另外分享給對方，他才看得到。\n\n你最想先把哪個每週都在重複的工作做成技能？",
+      "requestId": "c9b05d10-3ea9-48fd-86a7-d0096d1ed516"
+    },
+    "threads": {
+      "text": "每次開新對話都要重貼一次同一段指令，這件事真的很浪費時間。\n\nGemini 的「技能（Skills）」現在可以分享給別人了，等於把你的固定流程打包起來，整組人一起用。\n\n做法：\n1. 打開 Gemini 網頁版，到「自訂（Customize）」裡的技能（Skills）\n2. 選「Create with Gemini」用白話講你的流程，或自己手動寫\n3. 名稱取清楚，說明欄寫「什麼時候該用它」\n4. 要用到的參考檔，可以從雲端硬碟、Notebook 加進來\n5. 建好後在 Skills 頁按分享，選檢視或編輯權限\n\n很適合拿來放報價規則、會議紀錄格式、週報模板。\n\n我的結論是，AI 好不好用，很多時候不是模型的問題，是你有沒有把流程寫下來。寫一次，以後就不用每次重講。\n\n提醒一下：目前只有網頁版能分享，雲端硬碟的檔案也要另外分享給對方，他才看得到。\n\n你最想先把哪個每週都在重複的工作做成技能？",
+      "requestId": "5fa5a498-02e2-4dd5-8c24-ce37eac4a4d4"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-11-30 在 Grok Bot 聊天批准（發 1、2、3、4、5）；配圖已附上"
+  }
+}
