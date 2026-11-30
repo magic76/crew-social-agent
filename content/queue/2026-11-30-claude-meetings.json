@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261130-claude-meetings",
+  "created_date": "2026-11-30",
+  "title": "開會最累的不是開會本身",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-11-30",
+    "time": "19:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": null,
+  "first_replies": {
+    "facebook": {
+      "text": "Claude 說明中心：https://support.claude.com/en/articles/18325154-use-claude-meetings",
+      "requestId": "a1ef8e2a-7862-42cb-85d7-865892b1d17d"
+    },
+    "threads": {
+      "text": "Claude 說明中心：https://support.claude.com/en/articles/18325154-use-claude-meetings",
+      "requestId": "8ce80158-4d90-455b-bf67-7480298c2b87"
+    }
+  },
+  "posts": {
+    "facebook": {
+      "text": "開會最累的不是開會本身，是開完還要整理紀錄。\n\nClaude 出了「Claude Meetings」（測試版），可以把 Claude 加進 Google Meet，當一個大家都看得到的與會者：幫忙記筆記、回答問題，還能在會議中直接做出文件、白板和簡報。\n\n怎麼開：\n1. 在 Claude 裡打開 Meetings，連結 Google 日曆\n2. 選一場接下來的會議，按「Add Claude」\n3. 想每場都自動加入，到 Settings → Capabilities → Meetings 打開\n4. 會議中喊「Claude」，或在 Meet 聊天室打字叫它\n5. 開完後，筆記、逐字稿和做出來的東西都在那場會議的頁面\n\n限制：只有 Team 和 Enterprise 方案能用，個人版還沒有。加之前記得先讓與會的人知道。\n\n我的看法是，會議紀錄這種事本來就該交給 AI。省下來的力氣拿去做決定，比較實在。\n\n如果會議裡多一個 AI 在聽，你會比較敢講話，還是比較不敢？",
+      "requestId": "f006b605-f720-4a7a-be50-33a1a0352089"
+    },
+    "threads": {
+      "text": "開會最累的不是開會本身，是開完還要整理紀錄。\n\nClaude 出了「Claude Meetings」（測試版），可以把 Claude 加進 Google Meet，當一個大家都看得到的與會者：幫忙記筆記、回答問題，還能在會議中直接做出文件、白板和簡報。\n\n怎麼開：\n1. 在 Claude 裡打開 Meetings，連結 Google 日曆\n2. 選一場接下來的會議，按「Add Claude」\n3. 想每場都自動加入，到 Settings → Capabilities → Meetings 打開\n4. 會議中喊「Claude」，或在 Meet 聊天室打字叫它\n5. 開完後，筆記、逐字稿和做出來的東西都在那場會議的頁面\n\n限制：只有 Team 和 Enterprise 方案能用，個人版還沒有。加之前記得先讓與會的人知道。\n\n我的看法是，會議紀錄這種事本來就該交給 AI。省下來的力氣拿去做決定，比較實在。\n\n如果會議裡多一個 AI 在聽，你會比較敢講話，還是比較不敢？",
+      "requestId": "f3e1989d-3c11-499f-bbf7-f77a369694aa"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-11-30 在 Grok Bot 聊天批准（發 1、2、3、4、5）"
+  }
+}

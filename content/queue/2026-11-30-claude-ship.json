@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261130-claude-ship",
+  "created_date": "2026-11-30",
+  "title": "現在連「審程式」都要交給 AI",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-11-30",
+    "time": "14:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": null,
+  "first_replies": {
+    "facebook": {
+      "text": "The Morning Dev：https://themorning.dev/story/anthropic-introduces-claude-ship-to-review-fix-and-approve-pull-requests-by-poli-e2f40955eb742f83",
+      "requestId": "3f4e4af1-0e31-4860-9acc-cec532eeabb3"
+    },
+    "threads": {
+      "text": "The Morning Dev：https://themorning.dev/story/anthropic-introduces-claude-ship-to-review-fix-and-approve-pull-requests-by-poli-e2f40955eb742f83",
+      "requestId": "0e36fb51-a70d-4ce6-b842-c37fbca2a5f6"
+    }
+  },
+  "posts": {
+    "facebook": {
+      "text": "AI 寫程式我已經習慣了，現在連「審程式」都要交給 AI。\n\nAnthropic 推出 Claude Ship，是一組專門處理 GitHub PR 的 AI 代理。它會幫你審 PR、自己推修正，團隊規則允許的改動，它還能直接按核准。目前開放給 Claude Team 和 Enterprise 方案。\n\n以前大家說「AI 寫、人來審」，人是最後一道關。現在連最後一道關都能交出去，只是範圍由團隊的規則決定。\n\n我的結論：工程師的工作會越來越像在「寫規則」，什麼可以自動過、什麼一定要人看。會寫規則的人，以後可能比寫程式快的人更吃香。\n\n你會讓 AI 直接按下核准嗎？還是一定要自己看過才放心？",
+      "requestId": "b541e6a3-e379-40ed-b5a8-f39ebdcbd59d"
+    },
+    "threads": {
+      "text": "AI 寫程式我已經習慣了，現在連「審程式」都要交給 AI。\n\nAnthropic 推出 Claude Ship，是一組專門處理 GitHub PR 的 AI 代理。它會幫你審 PR、自己推修正，團隊規則允許的改動，它還能直接按核准。目前開放給 Claude Team 和 Enterprise 方案。\n\n以前大家說「AI 寫、人來審」，人是最後一道關。現在連最後一道關都能交出去，只是範圍由團隊的規則決定。\n\n我的結論：工程師的工作會越來越像在「寫規則」，什麼可以自動過、什麼一定要人看。會寫規則的人，以後可能比寫程式快的人更吃香。\n\n你會讓 AI 直接按下核准嗎？還是一定要自己看過才放心？",
+      "requestId": "1ec5a747-9977-47a9-96a1-2057facd9047"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-11-30 在 Grok Bot 聊天批准（發 1、2、3、4、5）"
+  }
+}
