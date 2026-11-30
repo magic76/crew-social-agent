@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261130-koolo-level-test",
+  "created_date": "2026-11-30",
+  "title": "想知道自己英文大概在什麼程度",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-11-30",
+    "time": "21:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": {
+    "format": "jpeg",
+    "storage": "base64-utf8",
+    "path": "content/queue/assets/2026-11-30-koolo-level-test.jpg.base64",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "139978f9268dfbbd6f0c62cf20130eb7b907caa06f3a6a3d86128e7ad02dde11",
+    "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-11-30-koolo-level-test.jpg",
+    "alt": "Koolo 老師頁面實際截圖：頂部是 Koolo Teacher 與中文語系，標題「英文自我程度檢測」，說明共 30 題詞彙、文法與閱讀，下方是第 1 題互動測驗。"
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "koolo.app",
+      "requestId": "a1c68880-13c3-449b-aa4f-16c694265deb"
+    },
+    "threads": {
+      "text": "koolo.app",
+      "requestId": "3df2500a-6186-4cb3-853f-6221456ddddc"
+    }
+  },
+  "posts": {
+    "facebook": {
+      "text": "想知道自己英文大概在什麼程度，又不想專程去考一次試？\n\n我在 Koolo 加了一個 30 題的英文程度自我檢測，免費。先說清楚，它不是正式的 CEFR 檢定，只是給自己一個參考。\n\n這個週末也順手補了一堆自學內容：100 個不規則動詞的查詢和小測驗、100 個職場單字加上多益方向的練習、30 堂情境英文，還有聽力和閱讀練習。\n\n這段時間我一直在跟 AI 搏鬥，一題一題對、一頁一頁改。\n\n我的想法是，學英文最難的不是開始，是不知道該從哪裡開始。先測一下，比直接買一本書實在。\n\n你上一次認真測自己的英文程度，是什麼時候？",
+      "requestId": "8fd62fb8-42e0-4fdf-b551-e80a2fcb5b0e"
+    },
+    "threads": {
+      "text": "想知道自己英文大概在什麼程度，又不想專程去考一次試？\n\n我在 Koolo 加了一個 30 題的英文程度自我檢測，免費。先說清楚，它不是正式的 CEFR 檢定，只是給自己一個參考。\n\n這個週末也順手補了一堆自學內容：100 個不規則動詞的查詢和小測驗、100 個職場單字加上多益方向的練習、30 堂情境英文，還有聽力和閱讀練習。\n\n這段時間我一直在跟 AI 搏鬥，一題一題對、一頁一頁改。\n\n我的想法是，學英文最難的不是開始，是不知道該從哪裡開始。先測一下，比直接買一本書實在。\n\n你上一次認真測自己的英文程度，是什麼時候？",
+      "requestId": "713aca41-0973-46c6-a8f4-fe48fdb9f5ad"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-11-30 在 Grok Bot 聊天批准（發 1、2、3、4、5）；配圖已附上"
+  }
+}
