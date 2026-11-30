@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261130-notebook-make-site",
+  "created_date": "2026-11-30",
+  "title": "資料丟進去，變成網頁",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-11-30",
+    "time": "12:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": {
+    "format": "jpeg",
+    "storage": "base64-utf8",
+    "path": "content/queue/assets/2026-11-30-notebook-make-site.jpg.base64",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "f9c99342da0d9f71fe73814e6d5e38a3e02163425666155b58968e0bcdf48250",
+    "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-11-30-notebook-make-site.jpg",
+    "alt": "插畫：桌上的紙本資料飛進筆電，螢幕上是彩色儀表板；標題「資料丟進去，變成網頁」，右下角有雲朵吉祥物。"
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "Google 官方部落格：https://blog.google/innovation-and-ai/products/gemini-notebook/interactive-sites/",
+      "requestId": "b7699afb-c19e-41ea-b00a-f27daa2ff746"
+    },
+    "threads": {
+      "text": "Google 官方部落格：https://blog.google/innovation-and-ai/products/gemini-notebook/interactive-sites/",
+      "requestId": "34eb13f3-6df3-496a-b6d6-3987c24cf65e"
+    }
+  },
+  "posts": {
+    "facebook": {
+      "text": "把一堆資料丟給 AI，以前拿到的是一大段摘要。現在可以直接變成一個能點的網頁。\n\nGemini Notebook（以前叫 NotebookLM）多了一招：在對話框打「make me a site」，再說你要什麼，它就用你放進去的資料做出互動網頁。\n\n步驟：\n1. 開一個 Notebook，先把資料放進去（文件、筆記、報告都可以）\n2. 在聊天框輸入「make me a site」，後面接你要的樣子，例如「把這些任務和截止日做成專案追蹤表」\n3. 做好後按「Open in a new tab」打開來用\n4. 要給同事看就直接分享\n\n官方舉的例子有讀書用的互動時間軸、看業績的儀表板、專案進度表。\n\n我覺得這招最適合的情況是：主管要的不是報告，是「一眼看懂」。與其寫五頁，不如丟一頁能點的。\n\n目前先開放網頁版，手機 App 之後才會有。\n\n你手上哪份資料最想直接變成一頁網頁？",
+      "requestId": "2cf0101a-8f24-494c-9632-6866224c30aa"
+    },
+    "threads": {
+      "text": "把一堆資料丟給 AI，以前拿到的是一大段摘要。現在可以直接變成一個能點的網頁。\n\nGemini Notebook（以前叫 NotebookLM）多了一招：在對話框打「make me a site」，再說你要什麼，它就用你放進去的資料做出互動網頁。\n\n步驟：\n1. 開一個 Notebook，先把資料放進去（文件、筆記、報告都可以）\n2. 在聊天框輸入「make me a site」，後面接你要的樣子，例如「把這些任務和截止日做成專案追蹤表」\n3. 做好後按「Open in a new tab」打開來用\n4. 要給同事看就直接分享\n\n官方舉的例子有讀書用的互動時間軸、看業績的儀表板、專案進度表。\n\n我覺得這招最適合的情況是：主管要的不是報告，是「一眼看懂」。與其寫五頁，不如丟一頁能點的。\n\n目前先開放網頁版，手機 App 之後才會有。\n\n你手上哪份資料最想直接變成一頁網頁？",
+      "requestId": "e5239545-c9f8-495c-b4c5-34561bd239a5"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-11-30 在 Grok Bot 聊天批准（發 1、2、3、4、5）；配圖已附上"
+  }
+}
