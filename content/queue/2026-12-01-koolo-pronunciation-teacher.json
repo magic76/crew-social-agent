@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261201-koolo-pronunciation-teacher",
+  "created_date": "2026-12-01",
+  "title": "練英文發音，我最怕 AI 只回一句「很好！」就沒了",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-01",
+    "time": "21:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": {
+    "format": "jpeg",
+    "storage": "base64-utf8",
+    "path": "content/queue/assets/2026-12-01-koolo-pronunciation-teacher.jpg.base64",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "885df380ccab5cd2478b5937e007fab99a10f2a1a4c30845fcc470627604a018",
+    "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-12-01-koolo-pronunciation-teacher.jpg",
+    "alt": "Koolo 老師頁面實際截圖：標題「讀一段，Emma 只抓最值得修的地方」，已選「老師出題」，朗讀難度顯示 B1 · 中級（可選 A1 到 C2），下方有主題欄。"
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "koolo.app",
+      "requestId": "8e49ed3e-56b6-4cab-95cf-567812078774"
+    },
+    "threads": {
+      "text": "koolo.app",
+      "requestId": "2b06a1a0-4d30-4293-bd03-b5c0e2525eea"
+    }
+  },
+  "posts": {
+    "facebook": {
+      "text": "練英文發音，我最怕 AI 只回一句「很好！」就沒了。\n到底哪裡唸錯，它不講。\n\n所以這兩天我又在跟 AI 搏鬥，把網站上的發音練習改了一輪。\n現在是這樣：\n・先選程度，A1 到 C2，預設 B1。選了就照那個程度出題，不會自己偷偷降級。\n・念的是一整段，不是單一句。要念的段落固定放在旁邊的白板上。\n・聽完會一項一項講：母音、子音、尾音、重音、連音、語調，哪裡跑掉了、正確該怎麼唸、要怎麼改。\n・你重念一次，它會跟上一次比。\n\n我只堅持一件事：沒聽出問題，就不准它亂編分數、亂挑錯。\n老實說還在調整。\n\n我覺得練發音，有人具體指出是「哪個音」，比聽一百次「很棒」有用。\n\n你練英文發音，最常被說唸錯的是哪個音？",
+      "requestId": "14b77336-01e2-4fce-a7c5-788fd64b2c86"
+    },
+    "threads": {
+      "text": "練英文發音，我最怕 AI 只回一句「很好！」就沒了。\n到底哪裡唸錯，它不講。\n\n所以這兩天我又在跟 AI 搏鬥，把網站上的發音練習改了一輪。\n現在是這樣：\n・先選程度，A1 到 C2，預設 B1。選了就照那個程度出題，不會自己偷偷降級。\n・念的是一整段，不是單一句。要念的段落固定放在旁邊的白板上。\n・聽完會一項一項講：母音、子音、尾音、重音、連音、語調，哪裡跑掉了、正確該怎麼唸、要怎麼改。\n・你重念一次，它會跟上一次比。\n\n我只堅持一件事：沒聽出問題，就不准它亂編分數、亂挑錯。\n老實說還在調整。\n\n我覺得練發音，有人具體指出是「哪個音」，比聽一百次「很棒」有用。\n\n你練英文發音，最常被說唸錯的是哪個音？",
+      "requestId": "dc62f922-804f-466f-b1fb-c35ad0532d50"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-01 在 Grok Bot 聊天批准（發 1、2、3、4）；配圖為網站實際截圖"
+  }
+}
