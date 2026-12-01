@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261201-addy-ask-ai-guess-first",
+  "created_date": "2026-12-01",
+  "title": "我最怕的不是 AI 做錯，是我看都不看就收下",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-01",
+    "time": "12:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": {
+    "format": "jpeg",
+    "storage": "base64-utf8",
+    "path": "content/queue/assets/2026-12-01-addy-ask-ai-guess-first.jpg.base64",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "db87478476bfb0d70680120d8405b8c08b75928495eedc6a9577af8e54adc6ca",
+    "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-12-01-addy-ask-ai-guess-first.jpg",
+    "alt": "插畫：一位穿紫色帽T的人拿著鉛筆，在紙上先寫下自己的猜測，旁邊筆電螢幕仍是空白；標題「問 AI 之前，先猜一個答案」，右下角有雲朵吉祥物在點頭。"
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "Addy Osmani〈Critical thinking when agents do the work〉（11/3，X 長文）：https://x.com/addyosmani/status/2117512471930167377",
+      "requestId": "5b209449-a2bf-4d73-9708-019cc562601a"
+    },
+    "threads": {
+      "text": "Addy Osmani〈Critical thinking when agents do the work〉（11/3，X 長文）：https://x.com/addyosmani/status/2117512471930167377",
+      "requestId": "3a1ebb88-302c-43b2-a030-99b4e1ac5a10"
+    }
+  },
+  "posts": {
+    "facebook": {
+      "text": "我最怕的不是 AI 做錯，是我看都不看就收下。\n\nGoogle Chrome 團隊的 Addy Osmani 寫了一篇長文，講「用 AI 做事時，怎麼保有自己的判斷」，11/3 發的，現在有 1,000 萬次曝光。\n\n他把人用 AI 分成三層：\n1. 委派：工作丟給 AI，結果自己負責。這沒問題。\n2. 依賴：AI 的答案變成你的新起點，不再當成待驗證的想法。\n3. 投降：AI 的答案悄悄變成你的，你也不覺得要檢查。\n\n最麻煩的是，這是一小步一小步發生的。上一篇你看得很仔細，下一篇就掃一眼，再下一篇只看標題。\n\n他給的做法，我挑 3 個最好用的：\n1. 問 AI 之前，先寫下你自己猜的答案。猜錯沒關係，不然看完一篇寫得很好的回答，你很難再想到別的可能。\n2. 測試全綠的時候，問一句：它到底證明了什麼？AI 很會寫「會過、但抓不到壞掉功能」的測試。\n3. 低風險的事全丟給 AI，但如果你連「用 AI 幫忙」都解釋不了這個答案，就代表你已經放掉主導權了。\n\n我的結論：先猜答案，這一步最省力，也最容易今天就開始做。\n\n你最近有沒有哪次，AI 給的答案你其實沒看懂就收下了？",
+      "requestId": "2a4fc83e-1cc7-4812-a99c-4ffbe8dc31ea"
+    },
+    "threads": {
+      "text": "我最怕的不是 AI 做錯，是我看都不看就收下。\n\nGoogle Chrome 團隊的 Addy Osmani 寫了一篇長文，講「用 AI 做事時，怎麼保有自己的判斷」，11/3 發的，現在有 1,000 萬次曝光。\n\n他把人用 AI 分成三層：\n1. 委派：工作丟給 AI，結果自己負責。這沒問題。\n2. 依賴：AI 的答案變成你的新起點，不再當成待驗證的想法。\n3. 投降：AI 的答案悄悄變成你的，你也不覺得要檢查。\n\n最麻煩的是，這是一小步一小步發生的。上一篇你看得很仔細，下一篇就掃一眼，再下一篇只看標題。\n\n他給的做法，我挑 3 個最好用的：\n1. 問 AI 之前，先寫下你自己猜的答案。猜錯沒關係，不然看完一篇寫得很好的回答，你很難再想到別的可能。\n2. 測試全綠的時候，問一句：它到底證明了什麼？AI 很會寫「會過、但抓不到壞掉功能」的測試。\n3. 低風險的事全丟給 AI，但如果你連「用 AI 幫忙」都解釋不了這個答案，就代表你已經放掉主導權了。\n\n我的結論：先猜答案，這一步最省力，也最容易今天就開始做。\n\n你最近有沒有哪次，AI 給的答案你其實沒看懂就收下了？",
+      "requestId": "985f8a45-85f6-4a2e-b3c7-d0b870206f91"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-01 在 Grok Bot 聊天批准（發，配圖）；配圖已附上"
+  }
+}
