@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261201-telegram-merge-notify",
+  "created_date": "2026-12-01",
+  "title": "我讓 ChatGPT 改程式，最卡的是提交 PR 之後的等待",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-01",
+    "time": "16:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": {
+    "format": "jpeg",
+    "storage": "base64-utf8",
+    "path": "content/queue/assets/2026-12-01-telegram-merge-notify.jpg.base64",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "8b4f62e32db6052711a352c75bfe323c1dae18a11bd2c820f250cd9dffcff8ef",
+    "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-12-01-telegram-merge-notify.jpg",
+    "alt": "插畫：桌上堆著幾張標紅叉的 PR 清單，旁邊手機顯示紅叉與綠勾通知；標題「做完就走，出事再叫我」，右下角橘色雲朵吉祥物拿著小鈴鐺。"
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "Muse、Grok 這類助理 AI 都能好好接手，把項目從合併盯到上線。\nMuse 推薦碼：C1VRUL",
+      "requestId": "3dd6b7db-b246-4d80-97b2-1997473be584"
+    },
+    "threads": {
+      "text": "Muse、Grok 這類助理 AI 都能好好接手，把項目從合併盯到上線。\nMuse 推薦碼：C1VRUL",
+      "requestId": "b909f8a2-9b57-4ece-ba53-5587d848098b"
+    }
+  },
+  "posts": {
+    "facebook": {
+      "text": "我讓 ChatGPT 改程式，最卡的是提交 PR 之後的等待。\n\nBuild 和驗證要跑一陣子，ChatGPT 容易卡住，我還得一直回去問：合併了嗎？更麻煩的是 Build 失敗很容易沒注意到，沒合併的 PR 越積越多。\n\n基本做法，只要 ChatGPT 就能做，用 Telegram 通知：\n1. 找 @BotFather 建 Bot，拿到 Token\n2. 用 @userinfobot 查 Chat ID\n3. 兩個值存進 GitHub Actions Secrets\n4. 請 ChatGPT 設 GitHub Actions：PR 合併或 Build 失敗，就傳 Telegram 給你\n\nSlack、LINE、Discord 也可以接。進階做法：直接叫助理 AI（Muse、Grok 這類）把項目盯到上線。\n\n提醒：「已合併」不等於「已上線」。\n\n不要讓 AI 原地等，也不要自己一直盯。你有什麼事每天都要回去「看一下好了沒」？",
+      "requestId": "c26ad037-7f6a-4942-9363-6b83313680d2"
+    },
+    "threads": {
+      "text": "我讓 ChatGPT 改程式，最卡的是提交 PR 之後的等待。\n\nBuild 和驗證要跑一陣子，ChatGPT 容易卡住，我還得一直回去問：合併了嗎？更麻煩的是 Build 失敗很容易沒注意到，沒合併的 PR 越積越多。\n\n基本做法，只要 ChatGPT 就能做，用 Telegram 通知：\n1. 找 @BotFather 建 Bot，拿到 Token\n2. 用 @userinfobot 查 Chat ID\n3. 兩個值存進 GitHub Actions Secrets\n4. 請 ChatGPT 設 GitHub Actions：PR 合併或 Build 失敗，就傳 Telegram 給你\n\nSlack、LINE、Discord 也可以接。進階做法：直接叫助理 AI（Muse、Grok 這類）把項目盯到上線。\n\n提醒：「已合併」不等於「已上線」。\n\n不要讓 AI 原地等，也不要自己一直盯。你有什麼事每天都要回去「看一下好了沒」？",
+      "requestId": "93cc6a1f-e022-4e0c-9a95-cc7bc4933362"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-01 在 Grok Bot 聊天批准（發 16:00，配圖）；後確認短版並提供 Muse 推薦碼；配圖已附上"
+  }
+}
