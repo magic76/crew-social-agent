@@ -46,7 +46,7 @@
     }
   },
   "safety": {
-    "publish_permitted": true,
-    "reason": "立洋 2026-12-01 在 Grok Bot 聊天批准（發 1、2、3、4）；配圖為網站實際截圖"
+    "publish_permitted": false,
+    "reason": "立洋 2026-12-01 原先批准圖文版（發 1、2、3、4）；同日改選由 Soc 於 21:00 Asia/Taipei 手動發布 v2 影片＋新文字，保持 false 避免 routine 再發截圖版"
   }
 }
