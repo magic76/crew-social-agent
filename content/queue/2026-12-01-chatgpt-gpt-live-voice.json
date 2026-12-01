@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261201-chatgpt-gpt-live-voice",
+  "created_date": "2026-12-01",
+  "title": "ChatGPT 的語音，12/11 之後只剩一種了",
+  "category": "news",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-01",
+    "time": "19:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": null,
+  "source": {
+    "publisher": "OpenAI",
+    "published_date": "2026-11-10",
+    "title": "ChatGPT 將停止提供進階語音和標準語音",
+    "url": "https://help.openai.com/zh-hant/articles/20001638-retiring-advanced-and-standard-voice-in-chatgpt"
+  },
+  "references": [
+    {
+      "publisher": "TVBS",
+      "published_date": "2026-11-12",
+      "title": "ChatGPT「2大語音功能」12/11停用　全面升級GPT-Live",
+      "url": "https://tech.tvbs.com.tw/tech/4049657"
+    }
+  ],
+  "first_replies": {
+    "facebook": {
+      "text": "OpenAI 說明中心〈ChatGPT 將停止提供進階語音和標準語音〉：https://help.openai.com/zh-hant/articles/20001638-retiring-advanced-and-standard-voice-in-chatgpt\nTVBS 新聞：https://tech.tvbs.com.tw/tech/4049657",
+      "requestId": "bc5ff152-a1ac-4b73-96c5-2f8fb37287cf"
+    },
+    "threads": {
+      "text": "OpenAI 說明中心〈ChatGPT 將停止提供進階語音和標準語音〉：https://help.openai.com/zh-hant/articles/20001638-retiring-advanced-and-standard-voice-in-chatgpt\nTVBS 新聞：https://tech.tvbs.com.tw/tech/4049657",
+      "requestId": "0ca8052a-e314-4b31-8dc5-d0752cefc367"
+    }
+  },
+  "posts": {
+    "facebook": {
+      "text": "ChatGPT 的語音，12/11 之後只剩一種了。\nOpenAI 說那天會停掉「進階語音」和「標準語音」，全部改成 GPT-Live。\n\n差在哪？\n以前要等你講完它才回，有點像在講對講機。\nGPT-Live 可以邊聽邊講，你中途插話它也接得住，還會「嗯嗯」「對」這樣回你。\n官方說，GPT-Live 七月推出到現在，語音的使用量快翻倍，現在用語音的人幾乎都已經在用它了。\n\n幾件要知道的事：\n・不用設定，到時候會自動換。\n・以前的語音對話紀錄都還在。\n・開相機、分享螢幕的即時視訊，暫時還是用舊的進階語音。\n・「朗讀」文字回覆的功能不受影響。\n\n我覺得「能插話」比聽起來重要。練口說，或邊煮飯邊問事情，最煩的就是等它講完一大串。\n\n如果你之前覺得 ChatGPT 語音很卡、像在聽電話留言，12/11 之後值得再試一次。\n\n你跟 AI 聊天，是用講的，還是打字派？",
+      "requestId": "aabef036-cc08-44eb-8b62-168fbd7f0410"
+    },
+    "threads": {
+      "text": "ChatGPT 的語音，12/11 之後只剩一種了。\nOpenAI 說那天會停掉「進階語音」和「標準語音」，全部改成 GPT-Live。\n\n差在哪？\n以前要等你講完它才回，有點像在講對講機。\nGPT-Live 可以邊聽邊講，你中途插話它也接得住，還會「嗯嗯」「對」這樣回你。\n官方說，GPT-Live 七月推出到現在，語音的使用量快翻倍，現在用語音的人幾乎都已經在用它了。\n\n幾件要知道的事：\n・不用設定，到時候會自動換。\n・以前的語音對話紀錄都還在。\n・開相機、分享螢幕的即時視訊，暫時還是用舊的進階語音。\n・「朗讀」文字回覆的功能不受影響。\n\n我覺得「能插話」比聽起來重要。練口說，或邊煮飯邊問事情，最煩的就是等它講完一大串。\n\n如果你之前覺得 ChatGPT 語音很卡、像在聽電話留言，12/11 之後值得再試一次。\n\n你跟 AI 聊天，是用講的，還是打字派？",
+      "requestId": "51d13e99-277d-4ed5-903d-5aea18b62b21"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-01 在 Grok Bot 聊天批准（發 1、2、3、4）"
+  }
+}

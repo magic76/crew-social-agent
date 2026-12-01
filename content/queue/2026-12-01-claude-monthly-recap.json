@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261201-claude-monthly-recap",
+  "created_date": "2026-12-01",
+  "title": "直到看到 Claude 出了「每月回顧」，我有點不敢打開",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-01",
+    "time": "14:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": {
+    "format": "jpeg",
+    "storage": "base64-utf8",
+    "path": "content/queue/assets/2026-12-01-claude-monthly-recap.jpg.base64",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "ecf8422e70cfd2fe009b26d9128a9c89cbd7db84a8781fa496af3fe5fb755d89",
+    "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-12-01-claude-monthly-recap.jpg",
+    "alt": "插畫：深夜書桌前，一位穿紫色帽T的人遮著半張臉，偷看一張寫滿對話泡泡的月報；標題「AI 月報，你敢看嗎」，右下角有雲朵吉祥物。"
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "Claude 說明中心〈See your monthly recap〉：https://support.claude.com/en/articles/15672559-see-your-monthly-recap\nClaude 更新紀錄：https://support.claude.com/en/articles/12138966-release-notes",
+      "requestId": "3892045b-c6df-45b0-b40e-4aeb736305fd"
+    },
+    "threads": {
+      "text": "Claude 說明中心〈See your monthly recap〉：https://support.claude.com/en/articles/15672559-see-your-monthly-recap\nClaude 更新紀錄：https://support.claude.com/en/articles/12138966-release-notes",
+      "requestId": "9ea5774a-a629-45be-a094-ffaeed322b38"
+    }
+  },
+  "posts": {
+    "facebook": {
+      "text": "我一直覺得，我用 AI 都在做正事。\n直到看到 Claude 出了「每月回顧」，我有點不敢打開。\n\n它會整理你這個月跟 Claude 聊了哪些主題、通常幾點找它，還會建議你可以試哪些新用法。\n官方說免費版也有，網頁、電腦版、手機都能看。\n\n怎麼開：\n1. 電腦打開 Claude，進「設定」。\n2. 找到 Wellbeing，在 Reflect 底下按 View（舊版設定是直接找 Reflect）。\n3. 上面的下拉選單可以切成過去 3 個月、6 個月、一年。\n手機版：打開選單，點頭像進設定，再點 Reflect。\n\n注意：要先開「記憶」才看得到。Team 和企業版沒有這個功能。\n\n我覺得它最有用的地方不是好玩。看完你會發現有件事你每個月都在重複問。那件事就該寫成固定的指令或流程，別再每次從頭打。\n\n你猜，你這個月問 AI 最多的是什麼？",
+      "requestId": "bf6a8506-08f0-4372-86f2-7184aea9fbbf"
+    },
+    "threads": {
+      "text": "我一直覺得，我用 AI 都在做正事。\n直到看到 Claude 出了「每月回顧」，我有點不敢打開。\n\n它會整理你這個月跟 Claude 聊了哪些主題、通常幾點找它，還會建議你可以試哪些新用法。\n官方說免費版也有，網頁、電腦版、手機都能看。\n\n怎麼開：\n1. 電腦打開 Claude，進「設定」。\n2. 找到 Wellbeing，在 Reflect 底下按 View（舊版設定是直接找 Reflect）。\n3. 上面的下拉選單可以切成過去 3 個月、6 個月、一年。\n手機版：打開選單，點頭像進設定，再點 Reflect。\n\n注意：要先開「記憶」才看得到。Team 和企業版沒有這個功能。\n\n我覺得它最有用的地方不是好玩。看完你會發現有件事你每個月都在重複問。那件事就該寫成固定的指令或流程，別再每次從頭打。\n\n你猜，你這個月問 AI 最多的是什麼？",
+      "requestId": "e185e4a4-e1ef-4a6f-ae5c-06d3320f0873"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-01 在 Grok Bot 聊天批准（發 1、2、3、4）；配圖已附上"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261201-openai-custom-gpt-sunset",
+  "created_date": "2026-12-01",
+  "title": "我每天在用的那個 GPT，12/11 之後就打不開了",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-01",
+    "time": "10:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": {
+    "format": "jpeg",
+    "storage": "base64-utf8",
+    "path": "content/queue/assets/2026-12-01-openai-custom-gpt-sunset.jpg.base64",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "cd52f755451f7a0eb3c922a2fbbd6054b33e1ed91547c888dd0a0a46df399497",
+    "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-12-01-openai-custom-gpt-sunset.jpg",
+    "alt": "插畫：一位穿紫色帽T的人抱著寫著「GPT」的紙箱在房間裡搬家，牆上日曆圈著 12/11；標題「你的 GPT 要搬家了」，右下角有雲朵吉祥物。"
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "OpenAI 說明中心〈自訂 GPT 停用與遷移常見問題〉：https://help.openai.com/zh-hant/articles/20001519-custom-gpt-retirement-and-migration-faq",
+      "requestId": "c06fe9eb-6734-4140-9f33-09501609d41f"
+    },
+    "threads": {
+      "text": "OpenAI 說明中心〈自訂 GPT 停用與遷移常見問題〉：https://help.openai.com/zh-hant/articles/20001519-custom-gpt-retirement-and-migration-faq",
+      "requestId": "e42da8fa-6189-4d41-8018-4f7b28beab3b"
+    }
+  },
+  "posts": {
+    "facebook": {
+      "text": "我每天在用的那個 GPT，12/11 之後就打不開了。\n不是壞掉，是 OpenAI 要把「自訂 GPT」整個收掉。\n\n官方寫得很清楚：12/11 停用，GPT 頁面會進不去，以前的對話紀錄倒是還在。\n自己做的 GPT，可以搬到「外掛程式」，也可以改用「專案」。\n\n怎麼搬，我整理一下：\n1. 先盤點：哪些是你自己做的，哪些是別人做的。別人做的你不能搬，只能等作者通知。\n2. 自己做的，先把要改的改完再按發布（不用公開）。草稿不會跟著搬。\n3. 到「我的 GPT」，選「遷移至外掛程式」。指令會變成技能，知識檔案和連結的 App 會一起搬過去。\n4. 拿你最常問的幾題，新的舊的各問一次，比比看。\n\n兩個坑：\n自訂動作（Actions）不會跟著搬，要重做。\nGPT 選的模型也不會跟著走。\n沒看到遷移選項，就是你的帳號還沒開放，官方說會分批開。\n\n如果你的 GPT 只是一段固定指令加幾個檔案，開一個「專案」其實就夠了。\n\n我的結論：別拖到 12/10 晚上才想起來，這週末先搬一個試試。\n\n你有哪個 GPT 是每天在用、真的捨不得的？",
+      "requestId": "2f639dda-39f4-4e10-9258-0e1d2ddea7e8"
+    },
+    "threads": {
+      "text": "我每天在用的那個 GPT，12/11 之後就打不開了。\n不是壞掉，是 OpenAI 要把「自訂 GPT」整個收掉。\n\n官方寫得很清楚：12/11 停用，GPT 頁面會進不去，以前的對話紀錄倒是還在。\n自己做的 GPT，可以搬到「外掛程式」，也可以改用「專案」。\n\n怎麼搬，我整理一下：\n1. 先盤點：哪些是你自己做的，哪些是別人做的。別人做的你不能搬，只能等作者通知。\n2. 自己做的，先把要改的改完再按發布（不用公開）。草稿不會跟著搬。\n3. 到「我的 GPT」，選「遷移至外掛程式」。指令會變成技能，知識檔案和連結的 App 會一起搬過去。\n4. 拿你最常問的幾題，新的舊的各問一次，比比看。\n\n兩個坑：\n自訂動作（Actions）不會跟著搬，要重做。\nGPT 選的模型也不會跟著走。\n沒看到遷移選項，就是你的帳號還沒開放，官方說會分批開。\n\n如果你的 GPT 只是一段固定指令加幾個檔案，開一個「專案」其實就夠了。\n\n我的結論：別拖到 12/10 晚上才想起來，這週末先搬一個試試。\n\n你有哪個 GPT 是每天在用、真的捨不得的？",
+      "requestId": "9f0b6b9a-55a2-4a73-9363-d829ebe74f48"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-01 在 Grok Bot 聊天批准（發 1、2、3、4）；配圖已附上"
+  }
+}
