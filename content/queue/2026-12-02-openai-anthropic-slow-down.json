@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261202-openai-anthropic-slow-down",
+  "created_date": "2026-12-02",
+  "title": "AI 公司自己喊「慢一點」，這次不只是說說",
+  "category": "trend",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-02",
+    "time": "12:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": null,
+  "first_replies": {
+    "facebook": {
+      "text": "來源｜AP https://apnews.com/article/anthropic-amodei-ai-slowdown-ef0593546fb705014b86591e35887f81 ；Euronews https://www.euronews.com/2026/12/01/openai-and-anthropic-call-for-limits-on-super-intelligent-ai",
+      "requestId": "340044ea-6188-46d5-955c-1e15f041db32"
+    },
+    "threads": {
+      "text": "來源｜AP https://apnews.com/article/anthropic-amodei-ai-slowdown-ef0593546fb705014b86591e35887f81 ；Euronews https://www.euronews.com/2026/12/01/openai-and-anthropic-call-for-limits-on-super-intelligent-ai",
+      "requestId": "ace33619-93d9-40e4-a05a-9c8477957ed9"
+    }
+  },
+  "posts": {
+    "facebook": {
+      "text": "AI 公司自己喊「慢一點」，這次不只是說說。\n\n11/30 同一天，OpenAI 跟 Anthropic 都發文說，AI 不能一路衝到人類管不住。\n\nAnthropic 更直接：下一代模型的訓練，從 11 月延到明年 1 月，至少晚 6 週，先把安全跟防護補好。\nOpenAI 則是說，要替超級智慧「能比人類聰明到什麼程度」設上限，等安全技術進步了再往上調。\n\n連做最強 AI 的人都說要踩一下煞車，我看完反而覺得：接下來的變化真的會很快。\n對每天在用 AI 的我們來說，新模型推出的時間可能沒以前那麼準時，習慣的工具也不一定每季都大升級。\n\n你覺得 AI 公司自己踩煞車，是真的在負責，還是在搶先定規則？",
+      "requestId": "0c160a04-be8d-482b-b8c7-c5843f5fef8b"
+    },
+    "threads": {
+      "text": "AI 公司自己喊「慢一點」，這次不只是說說。\n\n11/30 同一天，OpenAI 跟 Anthropic 都發文說，AI 不能一路衝到人類管不住。\n\nAnthropic 更直接：下一代模型的訓練，從 11 月延到明年 1 月，至少晚 6 週，先把安全跟防護補好。\nOpenAI 則是說，要替超級智慧「能比人類聰明到什麼程度」設上限，等安全技術進步了再往上調。\n\n連做最強 AI 的人都說要踩一下煞車，我看完反而覺得：接下來的變化真的會很快。\n對每天在用 AI 的我們來說，新模型推出的時間可能沒以前那麼準時，習慣的工具也不一定每季都大升級。\n\n你覺得 AI 公司自己踩煞車，是真的在負責，還是在搶先定規則？",
+      "requestId": "c42e7040-d41f-444c-841c-ef97cddc17de"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-02 在 Grok Bot 聊天批准（全都要發）"
+  }
+}
