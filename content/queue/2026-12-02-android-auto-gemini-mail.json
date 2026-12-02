@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261202-android-auto-gemini-mail",
+  "created_date": "2026-12-02",
+  "title": "開車時最想做、但最不該做的事：看信",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-02",
+    "time": "16:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": {
+    "format": "jpeg",
+    "storage": "base64-utf8",
+    "path": "content/queue/assets/2026-12-02-android-auto-gemini-mail.jpg.base64",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "e54eee3db4ddf0b8f710bf15394d08e2d28771b90410549c60eef78be6f86c10",
+    "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-12-02-android-auto-gemini-mail.jpg",
+    "alt": "插畫：車內中控螢幕上有語音助理圖示，用聲波把信件重點念出來，畫面下方是方向盤和駕駛的手，氣氛安心；標題「開車聽信」，右下角有雲朵吉祥物。"
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "來源｜Google 官方部落格 https://blog.google/products-and-platforms/platforms/android/android-drop-december-2026/ ；Gemini 說明 https://support.google.com/gemini/answer/16735982",
+      "requestId": "acb49a60-72ec-4e42-a97d-90161f48e6fe"
+    },
+    "threads": {
+      "text": "來源｜Google 官方部落格 https://blog.google/products-and-platforms/platforms/android/android-drop-december-2026/ ；Gemini 說明 https://support.google.com/gemini/answer/16735982",
+      "requestId": "2302136e-ea80-4091-abc5-b0ed6bada14e"
+    }
+  },
+  "posts": {
+    "facebook": {
+      "text": "開車時最想做、但最不該做的事：看信。\n\nGoogle 12 月的 Android 更新，讓車上的 Gemini 可以用講的幫你處理信件：\n・「收件匣有什麼新信？」\n・「那封很長的信，講重點就好」\n・「這封加星號，晚點處理」\n・信裡說約改時間了，直接叫它改行事曆\n\n要先準備：\n1. Android 11 以上的手機，把 Gemini 設成預設助理。\n2. 車子要支援 Android Auto，接上之後按方向盤上的語音鍵，或說「Hey Google」。\n\n我覺得通勤那段時間最適合拿來「分類」，不適合拿來「回覆」：先聽重點、標星號，到公司再處理。\n\n各地區、各語言開放的程度不一樣，台灣用中文能不能用到全部功能我還沒確認，先講一句試試看。\n\n你通勤路上，最想讓 AI 幫你處理哪件事？",
+      "requestId": "4ddd6156-f456-4aa4-99f9-a9cc6fde2d21"
+    },
+    "threads": {
+      "text": "開車時最想做、但最不該做的事：看信。\n\nGoogle 12 月的 Android 更新，讓車上的 Gemini 可以用講的幫你處理信件：\n・「收件匣有什麼新信？」\n・「那封很長的信，講重點就好」\n・「這封加星號，晚點處理」\n・信裡說約改時間了，直接叫它改行事曆\n\n要先準備：\n1. Android 11 以上的手機，把 Gemini 設成預設助理。\n2. 車子要支援 Android Auto，接上之後按方向盤上的語音鍵，或說「Hey Google」。\n\n我覺得通勤那段時間最適合拿來「分類」，不適合拿來「回覆」：先聽重點、標星號，到公司再處理。\n\n各地區、各語言開放的程度不一樣，台灣用中文能不能用到全部功能我還沒確認，先講一句試試看。\n\n你通勤路上，最想讓 AI 幫你處理哪件事？",
+      "requestId": "52354369-9add-456e-9e9b-a11d2c56657a"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-02 在 Grok Bot 聊天批准（全都要發）"
+  }
+}
