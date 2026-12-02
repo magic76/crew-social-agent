@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261202-canvas-table-tool",
+  "created_date": "2026-12-02",
+  "title": "報價單算錯一次，比做十次還累",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-02",
+    "time": "10:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": {
+    "format": "jpeg",
+    "storage": "base64-utf8",
+    "path": "content/queue/assets/2026-12-02-canvas-table-tool.jpg.base64",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "665ccbbe56a8f6f9a51fcc3b740fbcb79cbe80cdc43e5914e28cbcacf7e0892e",
+    "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-12-02-canvas-table-tool.jpg",
+    "alt": "插畫：筆電螢幕上有一張試算表，旁邊跳出一個用抽象方塊和數字格組成的報價計算機小工具；標題「表格變工具」，右下角有雲朵吉祥物。"
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "來源｜Google 官方部落格 https://blog.google/innovation-and-ai/products/gemini-app/gemini-canvas-tasks/ ；Gemini 說明 https://support.google.com/gemini/answer/16047321",
+      "requestId": "75ae376f-c7fb-4e4f-a71d-b641d405c7ac"
+    },
+    "threads": {
+      "text": "來源｜Google 官方部落格 https://blog.google/innovation-and-ai/products/gemini-app/gemini-canvas-tasks/ ；Gemini 說明 https://support.google.com/gemini/answer/16047321",
+      "requestId": "92face98-5e97-4fd8-80d0-31f03ff387c4"
+    }
+  },
+  "posts": {
+    "facebook": {
+      "text": "報價單算錯一次，比做十次還累。\n\nGoogle 最近整理了 Gemini Canvas 幾個冷門用法，我覺得最實用的是：把試算表直接變成一個小工具。\n\n做法：\n1. 打開 Gemini，在輸入框選「Canvas」。\n2. 把試算表貼上或上傳，講清楚你要什麼：「把這份價目表做成報價計算機，可以選品項、填數量，自動算含稅總價。」\n3. 右邊會出現可以直接點的小工具，哪裡不對就在聊天裡繼續講。\n4. 要改文字的話，在 Canvas 裡反白那一段請它改語氣，它只會動那幾句。\n\n以前這種東西不是自己拉公式，就是要找人幫忙寫。\n所以重點是：別再叫 AI「幫我算」，叫它「做一個我以後自己能一直算的工具」。\n\n算出來的數字還是要自己核對一次，尤其是稅跟折扣。\n\n你工作上哪張表，最想變成一鍵就算好的小工具？",
+      "requestId": "e6fbd0c4-9cf2-4f12-92ba-b7b3d82078ae"
+    },
+    "threads": {
+      "text": "報價單算錯一次，比做十次還累。\n\nGoogle 最近整理了 Gemini Canvas 幾個冷門用法，我覺得最實用的是：把試算表直接變成一個小工具。\n\n做法：\n1. 打開 Gemini，在輸入框選「Canvas」。\n2. 把試算表貼上或上傳，講清楚你要什麼：「把這份價目表做成報價計算機，可以選品項、填數量，自動算含稅總價。」\n3. 右邊會出現可以直接點的小工具，哪裡不對就在聊天裡繼續講。\n4. 要改文字的話，在 Canvas 裡反白那一段請它改語氣，它只會動那幾句。\n\n以前這種東西不是自己拉公式，就是要找人幫忙寫。\n所以重點是：別再叫 AI「幫我算」，叫它「做一個我以後自己能一直算的工具」。\n\n算出來的數字還是要自己核對一次，尤其是稅跟折扣。\n\n你工作上哪張表，最想變成一鍵就算好的小工具？",
+      "requestId": "52553f25-d660-49a7-899d-26bba33f8942"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-02 在 Grok Bot 聊天批准（全都要發）"
+  }
+}
