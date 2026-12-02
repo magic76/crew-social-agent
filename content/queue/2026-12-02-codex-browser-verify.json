@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261202-codex-browser-verify",
+  "created_date": "2026-12-02",
+  "title": "叫 AI 做完事，最煩的是還要自己打開來點點看",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-02",
+    "time": "14:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": {
+    "format": "jpeg",
+    "storage": "base64-utf8",
+    "path": "content/queue/assets/2026-12-02-codex-browser-verify.jpg.base64",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "5d3af5a8dc9765cb80a1d8d6ed2f72a89fba5d0935fd0cc917ddee216cbd3d77",
+    "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-12-02-codex-browser-verify.jpg",
+    "alt": "插畫：電腦螢幕上有一個瀏覽器視窗，AI 的小游標自己在點按鈕，旁邊有一個大勾勾，像是驗收中；標題「改完自己測」，右下角有雲朵吉祥物。"
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "來源｜OpenAI 說明 https://learn.chatgpt.com/docs/browser ；The Decoder https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/",
+      "requestId": "465e4f02-1f04-4d52-9f9f-14131f13bc0a"
+    },
+    "threads": {
+      "text": "來源｜OpenAI 說明 https://learn.chatgpt.com/docs/browser ；The Decoder https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/",
+      "requestId": "6a12aaff-8008-4f06-8bf1-b3d12bc5a753"
+    }
+  },
+  "posts": {
+    "facebook": {
+      "text": "叫 AI 做完事，最煩的是還要自己打開來點點看。\n\nOpenAI 這週讓 Codex Cloud 也能自己開瀏覽器、操作桌面：功能改完，它自己把網頁打開點一輪，看有沒有壞掉。\n\n試的方法（Plus 以上）：\n1. 在 ChatGPT 網頁版或桌面版打開 Codex，選 Work in → Cloud，用 Default environment\n2. 任務裡直接寫：「做完後開瀏覽器打開頁面，主要按鈕點一遍，確認沒問題再回報。」\n3. 側邊有 Desktop 的話就能看它操作，想自己動手就按 Take over\n\n我自己用 Grok Bot、Muse AI，就是為了讓它們幫我操作瀏覽器。現在連 Codex 也能做到，重點是可以把「驗收」也寫進任務裡。\n\n不過不是每個雲端任務都能用瀏覽器，上線前我還是會自己點一次。\n\n你會讓 AI 幫你操作哪些網頁？",
+      "requestId": "f454f220-1c4b-449c-95df-f5781ae67131"
+    },
+    "threads": {
+      "text": "叫 AI 做完事，最煩的是還要自己打開來點點看。\n\nOpenAI 這週讓 Codex Cloud 也能自己開瀏覽器、操作桌面：功能改完，它自己把網頁打開點一輪，看有沒有壞掉。\n\n試的方法（Plus 以上）：\n1. 在 ChatGPT 網頁版或桌面版打開 Codex，選 Work in → Cloud，用 Default environment\n2. 任務裡直接寫：「做完後開瀏覽器打開頁面，主要按鈕點一遍，確認沒問題再回報。」\n3. 側邊有 Desktop 的話就能看它操作，想自己動手就按 Take over\n\n我自己用 Grok Bot、Muse AI，就是為了讓它們幫我操作瀏覽器。現在連 Codex 也能做到，重點是可以把「驗收」也寫進任務裡。\n\n不過不是每個雲端任務都能用瀏覽器，上線前我還是會自己點一次。\n\n你會讓 AI 幫你操作哪些網頁？",
+      "requestId": "42396702-0665-43a9-83c8-a5c94593bbad"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-02 在 Grok Bot 聊天批准（全都要發）"
+  }
+}
