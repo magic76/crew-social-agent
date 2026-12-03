@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261203-gemini-task-free",
+  "created_date": "2026-12-03",
+  "title": "Gemini 免費版也能交辦任務",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-03",
+    "time": "11:50",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": {
+    "format": "jpeg",
+    "storage": "base64-utf8",
+    "path": "content/queue/assets/2026-12-03-gemini-task-free.jpg.base64",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "427408b0e89645b14c13622e614759cf56750c3ad12d223e047465a4d2e38627",
+    "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-12-03-gemini-task-free.jpg",
+    "alt": "插畫：標題「叫 AI 幫你盯機票」。桌上手機螢幕有下降折線與鈴鐺通知，旁邊有地球儀、護照與小飛機模型。"
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "來源｜9to5Google 12/2 報導 https://9to5google.com/2026/12/02/gemini-tasks-free-world/ ；Google 說明 https://support.google.com/gemini/answer/17094507",
+      "requestId": "d6a1ad87-4fe8-4a93-b6c4-28e6dd39b745"
+    },
+    "threads": {
+      "text": "來源｜9to5Google 12/2 報導 https://9to5google.com/2026/12/02/gemini-tasks-free-world/ ；Google 說明 https://support.google.com/gemini/answer/17094507",
+      "requestId": "c120ff44-516f-4195-aeef-8703a5172013"
+    }
+  },
+  "posts": {
+    "facebook": {
+      "text": "Gemini 的「交辦任務」功能，現在免費版也能用了。\n\n輸入框旁邊除了「Chat」，多了一個「Task」。\n差別是：Chat 是聊天，Task 是叫它去做事，而且做完才通知你。\n\n用法：\n1. 打開 Gemini App 或 gemini.google.com\n2. 點輸入框上面的「Task」\n3. 直接講要做什麼、什麼時候做，例如「每週一早上幫我整理上週的電子報，把不重要的封存」\n4. 排好的任務會出現在「Scheduled」分頁，隨時可以暫停\n\n最多可以同時跑 15 個。\n限制：要個人 Google 帳號（公司、學校帳號不行），而且要開啟歷史記錄。\n\n我的建議是先從「盯價格」開始，例如機票、飯店降到預算內再叫你。\n這種事錯了也沒損失，拿來試水溫剛好。\n\n如果有個免費助理可以 24 小時幫你盯一件事，你會叫它盯什麼？",
+      "requestId": "5f7faf4c-4330-4373-82d5-e0c2aa26dc50"
+    },
+    "threads": {
+      "text": "Gemini 的「交辦任務」功能，現在免費版也能用了。\n\n輸入框旁邊除了「Chat」，多了一個「Task」。\n差別是：Chat 是聊天，Task 是叫它去做事，而且做完才通知你。\n\n用法：\n1. 打開 Gemini App 或 gemini.google.com\n2. 點輸入框上面的「Task」\n3. 直接講要做什麼、什麼時候做，例如「每週一早上幫我整理上週的電子報，把不重要的封存」\n4. 排好的任務會出現在「Scheduled」分頁，隨時可以暫停\n\n最多可以同時跑 15 個。\n限制：要個人 Google 帳號（公司、學校帳號不行），而且要開啟歷史記錄。\n\n我的建議是先從「盯價格」開始，例如機票、飯店降到預算內再叫你。\n這種事錯了也沒損失，拿來試水溫剛好。\n\n如果有個免費助理可以 24 小時幫你盯一件事，你會叫它盯什麼？",
+      "requestId": "6c8ceea9-10bc-4b1a-92f3-525e163eac1c"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-03 在 Grok Bot 聊天批准（圖文皆 OK，放進排程）"
+  }
+}

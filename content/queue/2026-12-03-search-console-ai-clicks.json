@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261203-search-console-ai-clicks",
+  "created_date": "2026-12-03",
+  "title": "Search Console 看 AI 搜尋點擊",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-03",
+    "time": "16:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": {
+    "format": "jpeg",
+    "storage": "base64-utf8",
+    "path": "content/queue/assets/2026-12-03-search-console-ai-clicks.jpg.base64",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "d8d20787a437bf80b7487e0deb24360a90860d3323ba421b25cfedbb663f6082",
+    "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-12-03-search-console-ai-clicks.jpg",
+    "alt": "插畫：標題「AI 搜尋有沒有幫你帶客人？」。筆電螢幕上有往上的折線圖與柱狀圖，旁邊有 AI 摘要對話框指向網站視窗圖示。"
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "來源｜Google Search Central 部落格 https://developers.google.com/search/blog/2026/12/search-generative-ai-insights ；說明 https://support.google.com/webmasters/answer/16984139",
+      "requestId": "f4ff45aa-e1fe-4710-81ed-1123380d23e0"
+    },
+    "threads": {
+      "text": "來源｜Google Search Central 部落格 https://developers.google.com/search/blog/2026/12/search-generative-ai-insights ；說明 https://support.google.com/webmasters/answer/16984139",
+      "requestId": "beaf5691-f3b7-408b-8a1e-45bee860ce7a"
+    }
+  },
+  "posts": {
+    "facebook": {
+      "text": "有在做網站的人，現在可以看到「AI 搜尋到底有沒有幫你帶來點擊」了。\n\n以前 Google 的 AI 摘要把你的網站列成來源，你只知道被看到幾次。\n12/1 開始，Search Console 會多給你「點擊數」跟「點閱率」。\n\n看法：\n1. 進 Search Console，選你的網站\n2. 打開「生成式 AI 成效（Generative AI performance）」報表\n3. 上面切換成看「點擊」，下面看是哪幾頁被點最多\n\n要注意：AI 摘要跟 AI 模式是加在一起算的，沒有分開。\n另外報表沒出現，通常只是曝光太少，不是壞掉。\n\n我覺得最有用的是看「哪一頁被 AI 引用最多」。\n那一頁講的東西，大概就是 AI 認為你最可信的內容，可以往那個方向多寫。\n\n你覺得被 AI 摘要引用，是幫你帶流量，還是把流量吃掉了？",
+      "requestId": "54aaa0b7-8db7-4bda-b76a-46823761c952"
+    },
+    "threads": {
+      "text": "有在做網站的人，現在可以看到「AI 搜尋到底有沒有幫你帶來點擊」了。\n\n以前 Google 的 AI 摘要把你的網站列成來源，你只知道被看到幾次。\n12/1 開始，Search Console 會多給你「點擊數」跟「點閱率」。\n\n看法：\n1. 進 Search Console，選你的網站\n2. 打開「生成式 AI 成效（Generative AI performance）」報表\n3. 上面切換成看「點擊」，下面看是哪幾頁被點最多\n\n要注意：AI 摘要跟 AI 模式是加在一起算的，沒有分開。\n另外報表沒出現，通常只是曝光太少，不是壞掉。\n\n我覺得最有用的是看「哪一頁被 AI 引用最多」。\n那一頁講的東西，大概就是 AI 認為你最可信的內容，可以往那個方向多寫。\n\n你覺得被 AI 摘要引用，是幫你帶流量，還是把流量吃掉了？",
+      "requestId": "2cc0a9b6-cc8f-4708-97b7-dd7b36b83d1e"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-03 在 Grok Bot 聊天批准（圖文皆 OK，放進排程）"
+  }
+}

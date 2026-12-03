@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261203-live-translate-faster",
+  "created_date": "2026-12-03",
+  "title": "Google 即時翻譯變快",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-03",
+    "time": "14:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": null,
+  "first_replies": {
+    "facebook": {
+      "text": "來源｜Google 官方部落格 12/2 https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/ ；Google 翻譯說明 https://support.google.com/translate/answer/6142474",
+      "requestId": "46eb8c18-0d0a-450b-bab2-9275c57e637f"
+    },
+    "threads": {
+      "text": "來源｜Google 官方部落格 12/2 https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/ ；Google 翻譯說明 https://support.google.com/translate/answer/6142474",
+      "requestId": "3bf782a5-9669-4962-ab5c-97f202a1bc65"
+    }
+  },
+  "posts": {
+    "facebook": {
+      "text": "出國最尷尬的，是對方講完，翻譯 App 還在轉圈圈。\n\nGoogle 昨天推出新的即時翻譯模型，等翻譯開始的時間從三秒多縮到兩秒以內，支援 70 幾種語言。\n已經陸續更新到 Google 翻譯 App 跟 Google Meet。\n\n試的方法很簡單：\n1. 先把 Google 翻譯更新到最新版\n2. 點下面的「Live translate」\n3. 選兩邊的語言，再選模式：戴耳機用「Listening」，兩個人輪流講用「Conversation」\n\n我覺得兩秒是個門檻。\n三秒會讓對話一直卡住，兩秒以內比較像有人在旁邊幫你翻。\n\n你出國最常卡在哪一種對話？點餐、問路，還是跟計程車司機？",
+      "requestId": "d3def5ca-2329-4007-89f2-f1182b643f91"
+    },
+    "threads": {
+      "text": "出國最尷尬的，是對方講完，翻譯 App 還在轉圈圈。\n\nGoogle 昨天推出新的即時翻譯模型，等翻譯開始的時間從三秒多縮到兩秒以內，支援 70 幾種語言。\n已經陸續更新到 Google 翻譯 App 跟 Google Meet。\n\n試的方法很簡單：\n1. 先把 Google 翻譯更新到最新版\n2. 點下面的「Live translate」\n3. 選兩邊的語言，再選模式：戴耳機用「Listening」，兩個人輪流講用「Conversation」\n\n我覺得兩秒是個門檻。\n三秒會讓對話一直卡住，兩秒以內比較像有人在旁邊幫你翻。\n\n你出國最常卡在哪一種對話？點餐、問路，還是跟計程車司機？",
+      "requestId": "e11e2ef7-96f2-4b09-b0d4-30474f0007cf"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-03 在 Grok Bot 聊天批准（圖文皆 OK，放進排程）"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261203-read-aloud-pronunciation",
+  "created_date": "2026-12-03",
+  "title": "我現在都用朗讀功能練發音",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-03",
+    "time": "21:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": null,
+  "first_replies": {
+    "facebook": {
+      "text": "koolo.app",
+      "requestId": "7123aed2-023f-41d3-b680-a2a488c88a15"
+    },
+    "threads": {
+      "text": "koolo.app",
+      "requestId": "d6827279-c216-4a5a-8e6b-35b702589b2d"
+    }
+  },
+  "posts": {
+    "facebook": {
+      "text": "我現在練英文發音，都用自己做的朗讀功能。\n\n做法很簡單：\n1. 選程度，從 A1 到 C2\n2. 自己指定一個主題，讓 AI 寫一段短文\n3. 大聲唸出來，唸不準的字會畫紅線\n4. 老師會示範怎麼唸，再重唸一次，或換下一段\n\n沒聽出問題的地方，它不會亂挑錯。\n\n一直在跟 AI 搏鬥，學到的是：\n練習要夠簡單，才有機會天天做。\n\n你練口說，最怕的是沒人糾正，還是怕被糾正？",
+      "requestId": "52ced9c8-88cd-4728-a1f5-c111f602174c"
+    },
+    "threads": {
+      "text": "我現在練英文發音，都用自己做的朗讀功能。\n\n做法很簡單：\n1. 選程度，從 A1 到 C2\n2. 自己指定一個主題，讓 AI 寫一段短文\n3. 大聲唸出來，唸不準的字會畫紅線\n4. 老師會示範怎麼唸，再重唸一次，或換下一段\n\n沒聽出問題的地方，它不會亂挑錯。\n\n一直在跟 AI 搏鬥，學到的是：\n練習要夠簡單，才有機會天天做。\n\n你練口說，最怕的是沒人糾正，還是怕被糾正？",
+      "requestId": "adea913c-88b4-4a37-b6f2-62dde34c81b8"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-03 在 Grok Bot 聊天批准（圖文皆 OK，放進排程）"
+  }
+}

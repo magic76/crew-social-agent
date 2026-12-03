@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261203-dot-assistant",
+  "created_date": "2026-12-03",
+  "title": "ChatGPT Plus 的 dot 助理",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-03",
+    "time": "12:45",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": {
+    "format": "jpeg",
+    "storage": "base64-utf8",
+    "path": "content/queue/assets/2026-12-03-dot-assistant.jpg.base64",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "29f84b7ff4dd030847bc22f2ecc92e53d755517aa0dea71e23330f8a117a1fe4",
+    "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-12-03-dot-assistant.jpg",
+    "alt": "插畫：標題「AI 開始幫你盯雜事了」。一個人下班放鬆地靠在沙發上看手機，手機跳出價格標籤加勾勾的通知，溫暖客廳與夕陽光。"
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "來源｜OpenAI 官方 12/2 公告 https://openai.com/zh-Hant/index/bringing-dots-to-more-people-in-chatgpt/ ；說明 https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+      "requestId": "c079e930-3d33-4197-bf74-28be40ff38cd"
+    },
+    "threads": {
+      "text": "來源｜OpenAI 官方 12/2 公告 https://openai.com/zh-Hant/index/bringing-dots-to-more-people-in-chatgpt/ ；說明 https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+      "requestId": "8e0bf2aa-5bb6-4220-b1ae-8514f36acaa4"
+    }
+  },
+  "posts": {
+    "facebook": {
+      "text": "ChatGPT Plus 現在多了一個會自己做事的 AI 助理，叫 dot。\n\n以前都是我問一句，它回一句。\ndot 不一樣，你交代一件事，它會自己一直跟下去。\n\n開法：\n1. 電腦打開 chatgpt.com/dots，手機 App 就點 Dot 分頁\n2. 照著引導走，幫它取個名字\n3. 想讓它看信、看行事曆，就去「Customize → Plugins」連上 App\n\n官方舉的例子很生活：\n信箱裡買過的東西降價了，它會提醒你、問你要不要申請退差價。\n網路帳單突然變貴，它會去查原因、找便宜一點的方案。\n\n我覺得重點是「它做之前會先問你」。\n要真的動手的事，先別全放給它，先讓它幫你盯就好。\n\n你最想先丟哪件雜事給它盯？",
+      "requestId": "212fd04b-ab50-4906-bd0b-0856bc889c8c"
+    },
+    "threads": {
+      "text": "ChatGPT Plus 現在多了一個會自己做事的 AI 助理，叫 dot。\n\n以前都是我問一句，它回一句。\ndot 不一樣，你交代一件事，它會自己一直跟下去。\n\n開法：\n1. 電腦打開 chatgpt.com/dots，手機 App 就點 Dot 分頁\n2. 照著引導走，幫它取個名字\n3. 想讓它看信、看行事曆，就去「Customize → Plugins」連上 App\n\n官方舉的例子很生活：\n信箱裡買過的東西降價了，它會提醒你、問你要不要申請退差價。\n網路帳單突然變貴，它會去查原因、找便宜一點的方案。\n\n我覺得重點是「它做之前會先問你」。\n要真的動手的事，先別全放給它，先讓它幫你盯就好。\n\n你最想先丟哪件雜事給它盯？",
+      "requestId": "232d497f-a8ed-4374-84a3-925da9601086"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-03 在 Grok Bot 聊天批准（圖文皆 OK，放進排程）"
+  }
+}
