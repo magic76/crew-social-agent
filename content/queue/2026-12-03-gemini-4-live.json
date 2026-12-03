@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261203-gemini-4-live",
+  "created_date": "2026-12-03",
+  "title": "Gemini 4 Live，Koolo 也接上了",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-03",
+    "time": "19:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": {
+    "format": "jpeg",
+    "storage": "base64-utf8",
+    "path": "content/queue/assets/2026-12-03-gemini-4-live.jpg.base64",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "d0707fc88791a0b2fa0724f955c8194d1421b50c37ec72068f33a5ea10fdaec4",
+    "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-12-03-gemini-4-live.jpg",
+    "alt": "插畫：窗邊書桌上立著一支手機，螢幕顯示柔和聲波，旁邊有耳機、咖啡與筆記本；標題「AI 說話更自然了」。"
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "來源｜Google 官方部落格 12/2 https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/ ；Gemini Live 用法 https://support.google.com/gemini/answer/15274899 ；koolo.app",
+      "requestId": "ff5f0ebe-2c77-428e-871b-17f5114ebd6f"
+    },
+    "threads": {
+      "text": "來源｜Google 官方部落格 12/2 https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/ ；Gemini Live 用法 https://support.google.com/gemini/answer/15274899 ；koolo.app",
+      "requestId": "ea561bcd-67ce-4459-a8f5-41b0b303f538"
+    }
+  },
+  "posts": {
+    "facebook": {
+      "text": "Google 推出 Gemini 4 Live，是專門做即時語音對話的新模型。\n\n這次三個重點：\n・更快：開始出聲從一秒多縮到 0.39 秒，快三倍以上\n・更自然：Gemini App 新增美國、英國、印度、印尼、韓國、巴西等在地口音的聲音\n・更會想：複雜任務可以開高思考模式（開發者的設定），多步驟的事會先回你一聲，邊做邊聊\n\n想試可以這樣：\n1. 打開 Gemini App，更新到最新版\n2. 點下面的「Live」\n3. 在語音選單換一個聲音，直接開口講\n\n還沒看到的話，可能是還沒輪到你。\n\n我的 Koolo 也接上這個模型了，網站已經更新使用。\n一直在跟 AI 搏鬥，能接到新模型，就先換上再繼續調。\n\n你會先在 Gemini 試，還是拿來練口說？",
+      "requestId": "1855bd0b-e7cb-4bb7-8ca5-1b787b81600d"
+    },
+    "threads": {
+      "text": "Google 推出 Gemini 4 Live，是專門做即時語音對話的新模型。\n\n這次三個重點：\n・更快：開始出聲從一秒多縮到 0.39 秒，快三倍以上\n・更自然：Gemini App 新增美國、英國、印度、印尼、韓國、巴西等在地口音的聲音\n・更會想：複雜任務可以開高思考模式（開發者的設定），多步驟的事會先回你一聲，邊做邊聊\n\n想試可以這樣：\n1. 打開 Gemini App，更新到最新版\n2. 點下面的「Live」\n3. 在語音選單換一個聲音，直接開口講\n\n還沒看到的話，可能是還沒輪到你。\n\n我的 Koolo 也接上這個模型了，網站已經更新使用。\n一直在跟 AI 搏鬥，能接到新模型，就先換上再繼續調。\n\n你會先在 Gemini 試，還是拿來練口說？",
+      "requestId": "cdfded7d-aef1-46f7-b1c4-d157970211c5"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-03 16:08 在 Grok Bot 聊天批准（文字與圖皆 OK，19:00 發）"
+  }
+}
