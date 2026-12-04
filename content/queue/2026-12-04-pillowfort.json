@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261204-pillowfort",
+  "created_date": "2026-12-04",
+  "title": "圈一下，遊戲就改",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-04",
+    "time": "19:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": {
+    "format": "jpeg",
+    "storage": "base64-utf8",
+    "path": "content/queue/assets/2026-12-04-pillowfort.jpg.base64",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "1b8613eb3ba9c5e40694ee298015aa3c2fc62748a37610e74119ea209c59b9d5",
+    "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-12-04-pillowfort.jpg",
+    "alt": "插畫：標題「圈一下，遊戲就改」。大人和小孩在客廳地毯上一起用平板，小孩在遊戲畫面上圈出一處，旁邊有手繪草圖和色鉛筆。"
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "來源：Google 官方部落格（2026/12/3）；TechCrunch、The Verge 報導",
+      "requestId": "114a938a-fe7c-4cb5-91fa-704673ae76fd"
+    },
+    "threads": {
+      "text": "來源：Google 官方部落格（2026/12/3）；TechCrunch、The Verge 報導",
+      "requestId": "40825aa3-337e-40a6-ac3f-4a4233f5da33"
+    }
+  },
+  "posts": {
+    "facebook": {
+      "text": "不會寫程式也能做遊戲，Google 這次是認真的。\nGoogle Labs 12/3 推出 Pillowfort：用講的，或丟一張手繪草圖，它就幫你做出能玩的 2D、3D 遊戲。\n\n我最在意的一個設計，是改遊戲不只靠聊天。\n你可以把遊戲暫停，直接在畫面上圈起來、畫兩筆、釘一則留言，告訴它「這裡改一下」。\n做好還能丟連結給朋友玩，或匯出整包檔案自己接著改。\n\n我平常叫 AI 改東西，最痛的就是它聽不懂「我說的那個地方」。能直接在畫面上圈，這個我很有感。\n\n可惜台灣還不能用。目前只開放美國、日本、印度等幾個國家的 18 歲以上使用者，其他地方要先排候補。\n\n如果能做一款自己的遊戲，你第一個想做什麼？",
+      "requestId": "99ec1ea0-bc40-438d-b178-5a0772d30a92"
+    },
+    "threads": {
+      "text": "不會寫程式也能做遊戲，Google 這次是認真的。\nGoogle Labs 12/3 推出 Pillowfort：用講的，或丟一張手繪草圖，它就幫你做出能玩的 2D、3D 遊戲。\n\n我最在意的一個設計，是改遊戲不只靠聊天。\n你可以把遊戲暫停，直接在畫面上圈起來、畫兩筆、釘一則留言，告訴它「這裡改一下」。\n做好還能丟連結給朋友玩，或匯出整包檔案自己接著改。\n\n我平常叫 AI 改東西，最痛的就是它聽不懂「我說的那個地方」。能直接在畫面上圈，這個我很有感。\n\n可惜台灣還不能用。目前只開放美國、日本、印度等幾個國家的 18 歲以上使用者，其他地方要先排候補。\n\n如果能做一款自己的遊戲，你第一個想做什麼？",
+      "requestId": "97d639f2-8d2a-4892-aeb4-b032d56fca21"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-04 在 Grok Bot 聊天批准（圖文皆 OK，排進 14:00、16:00、19:00）"
+  }
+}

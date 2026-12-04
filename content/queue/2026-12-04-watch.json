@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261204-watch",
+  "created_date": "2026-12-04",
+  "title": "對手錶講就好",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-04",
+    "time": "14:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": {
+    "format": "jpeg",
+    "storage": "base64-utf8",
+    "path": "content/queue/assets/2026-12-04-watch.jpg.base64",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "dfcef3310de116cb2a6f6a856d70d2703eda887006a47b8339277becb9c03b5a",
+    "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-12-04-watch.jpg",
+    "alt": "插畫：標題「對手錶講就好」。提著購物袋的人走在午後街道上，抬起手腕對智慧手錶說話。"
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "來源：Anthropic 官方說明 https://support.claude.com/en/articles/18637277 ；TechCrunch 2026/12/1 報導",
+      "requestId": "63f35d4e-7e0a-490a-8748-23a691446f2a"
+    },
+    "threads": {
+      "text": "來源：Anthropic 官方說明 https://support.claude.com/en/articles/18637277 ；TechCrunch 2026/12/1 報導",
+      "requestId": "9518bedc-2458-4578-a5a1-569df4dbd632"
+    }
+  },
+  "posts": {
+    "facebook": {
+      "text": "手機放在包包裡的時候，我最想要的是直接對手錶講話。\nClaude 這週出了 Apple Watch 版，免費方案也能用。\n\n怎麼開：\n1. iPhone 上的 Claude 更新到最新版，登入\n2. 手錶上沒看到 Claude，就到 iPhone 的「Watch」App 裡安裝\n3. iPhone 放旁邊，打開手錶上的 Claude，它會自己登入\n4. 點「New session」，直接講\n\n畫面會顯示它正在聽、在想，還是在講。\n如果要它幫你傳訊息這類動作，手錶會跳出卡片，讓你按「允許一次」或「拒絕」。\n\n我覺得最好用的是走路、做家事時，突然想到一件事的那種時刻。講完就丟給它，不用掏手機。\n\n限制：手錶要 watchOS 26 以上。它能讀你的行事曆和提醒事項，但不能幫你新增或修改。\n\n你會在什麼時候想對手錶問 AI？",
+      "requestId": "9e998d59-f380-43f8-b314-b18c1ab398fa"
+    },
+    "threads": {
+      "text": "手機放在包包裡的時候，我最想要的是直接對手錶講話。\nClaude 這週出了 Apple Watch 版，免費方案也能用。\n\n怎麼開：\n1. iPhone 上的 Claude 更新到最新版，登入\n2. 手錶上沒看到 Claude，就到 iPhone 的「Watch」App 裡安裝\n3. iPhone 放旁邊，打開手錶上的 Claude，它會自己登入\n4. 點「New session」，直接講\n\n畫面會顯示它正在聽、在想，還是在講。\n如果要它幫你傳訊息這類動作，手錶會跳出卡片，讓你按「允許一次」或「拒絕」。\n\n我覺得最好用的是走路、做家事時，突然想到一件事的那種時刻。講完就丟給它，不用掏手機。\n\n限制：手錶要 watchOS 26 以上。它能讀你的行事曆和提醒事項，但不能幫你新增或修改。\n\n你會在什麼時候想對手錶問 AI？",
+      "requestId": "ee87aadd-1563-4398-9a8f-847adfc0841e"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-04 在 Grok Bot 聊天批准（圖文皆 OK，排進 14:00、16:00、19:00）"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261204-team-rules",
+  "created_date": "2026-12-04",
+  "title": "一萬個 AI 帳號≠變強",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-04",
+    "time": "16:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": {
+    "format": "jpeg",
+    "storage": "base64-utf8",
+    "path": "content/queue/assets/2026-12-04-team-rules.jpg.base64",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "6c6f43c3e499b779fbf355a56a249f32509e2f21030794aadd86cc77d5c20bef",
+    "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-12-04-team-rules.jpg",
+    "alt": "插畫：標題「一萬個 AI 帳號≠變強」。明亮辦公室裡同事各自對著不同的對話視窗，中央長桌上的共用文件用光線連起每張桌子。"
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "來源：Ethan Mollick〈The Organizational AI Gap〉，One Useful Thing，2026/11/30 https://www.oneusefulthing.org",
+      "requestId": "2de5e507-59eb-4827-85d7-59a231eb8d0b"
+    },
+    "threads": {
+      "text": "來源：Ethan Mollick〈The Organizational AI Gap〉，One Useful Thing，2026/11/30 https://www.oneusefulthing.org",
+      "requestId": "84dd87a5-e3b3-438d-a555-13a8997e17a6"
+    }
+  },
+  "posts": {
+    "facebook": {
+      "text": "公司每個人都有 AI 帳號，不代表公司變強了。\n華頓商學院的 Ethan Mollick 這週寫了一句很刺的話：一萬個員工各有一個 AI，就只是一萬個私人帳號。\n\n我自己是小規模在處理這件事。\n我寫社群文會用到好幾個 AI，規則只放一份文件。ChatGPT 的排程任務、手機上的 AI，全部照那份走。\n要改規則，只改那一個地方。\n\n想讓團隊也這樣做，最簡單的起步：\n1. 挑一件團隊每週都在做的事，像週報、客服回信、報價\n2. 把「我們的做法」寫成一頁：語氣、格式、不能講的話，再附一個好範例\n3. 放在大家都拿得到的地方，共用雲端或 Notion 都可以\n4. 用 AI 做這件事之前，先把這頁貼給它，或設成專案指示\n5. 有人找到更好的寫法，就改這一頁，不是只改自己的 prompt\n\n我的結論：AI 的效率要變成團隊的，得先有一份大家共用的做法，而且要有人負責顧。沒人整理的規則庫，只會越來越亂。\n\n你們公司現在有共用的 AI 規則，還是大家各自摸？",
+      "requestId": "08c74d69-47b9-40fd-ace9-5fa9e5c06014"
+    },
+    "threads": {
+      "text": "公司每個人都有 AI 帳號，不代表公司變強了。\n華頓商學院的 Ethan Mollick 這週寫了一句很刺的話：一萬個員工各有一個 AI，就只是一萬個私人帳號。\n\n我自己是小規模在處理這件事。\n我寫社群文會用到好幾個 AI，規則只放一份文件。ChatGPT 的排程任務、手機上的 AI，全部照那份走。\n要改規則，只改那一個地方。\n\n想讓團隊也這樣做，最簡單的起步：\n1. 挑一件團隊每週都在做的事，像週報、客服回信、報價\n2. 把「我們的做法」寫成一頁：語氣、格式、不能講的話，再附一個好範例\n3. 放在大家都拿得到的地方，共用雲端或 Notion 都可以\n4. 用 AI 做這件事之前，先把這頁貼給它，或設成專案指示\n5. 有人找到更好的寫法，就改這一頁，不是只改自己的 prompt\n\n我的結論：AI 的效率要變成團隊的，得先有一份大家共用的做法，而且要有人負責顧。沒人整理的規則庫，只會越來越亂。\n\n你們公司現在有共用的 AI 規則，還是大家各自摸？",
+      "requestId": "ffb84152-40f7-4fd9-a52c-0061cada307d"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-04 在 Grok Bot 聊天批准（圖文皆 OK，排進 14:00、16:00、19:00）"
+  }
+}
