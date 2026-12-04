@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261204-chatgpt-dots-loop",
+  "created_date": "2026-12-04",
+  "title": "讓 ChatGPT 自己修 PR",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-04",
+    "time": "19:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": {
+    "format": "jpeg",
+    "storage": "base64-utf8",
+    "path": "content/queue/assets/2026-12-04-chatgpt-dots-loop.jpg.base64",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "2b140eccaae7d4f279dfc7ea383d5c1df4d98b1b63efd2d92c9a1408a6cab315",
+    "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-12-04-chatgpt-dots-loop.jpg",
+    "alt": "資訊圖：標題「讓 ChatGPT 自己修 PR」，六個步驟繞成一圈循環，中間寫「同一個對話用到底」。"
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "來源：ChatGPT Dots 介紹，OpenAI 官方說明 https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "requestId": "eefd3eba-8d9d-4309-b4fa-6f429c718def"
+    },
+    "threads": {
+      "text": "來源：ChatGPT Dots 介紹，OpenAI 官方說明 https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "requestId": "6b91e9f0-1910-43f9-88fc-8d419c625865"
+    }
+  },
+  "posts": {
+    "facebook": {
+      "text": "我一直在跟 AI 搏鬥，最近終於讓 ChatGPT 寫程式自己跑成一個循環。\n\n以前卡在哪？ChatGPT 交了 PR，CI build 失敗，但沒人去叫它，它不會自己回來修。之前我還得找 Muse AI 幫我盯著、再去叫它。\n\n現在全部交給 ChatGPT 自己：\n1. 把想法直接跟 ChatGPT 對話講清楚\n2. 它寫好程式、提交 PR，PR 裡註明是哪個對話做的\n3. GitHub 跑 CI/CD build 驗證\n4. build 失敗，我的 ChatGPT dot 會收到通知\n5. dot 看 PR 找到原本那個對話，開瀏覽器叫它接著修\n6. 修完再提交、再驗證，直到過關\n\n而且是回到原本那個對話，背景不用重講，一個對話用到底，額度也比較省。\n\n結論：AI 不會自己回頭修，那就讓另一個 ChatGPT 去叫它。\n\n你們寫程式的 AI，PR 失敗後是誰叫它回來的？",
+      "requestId": "aa7d1c82-b25f-42eb-8f16-49ab5c944803"
+    },
+    "threads": {
+      "text": "我一直在跟 AI 搏鬥，最近終於讓 ChatGPT 寫程式自己跑成一個循環。\n\n以前卡在哪？ChatGPT 交了 PR，CI build 失敗，但沒人去叫它，它不會自己回來修。之前我還得找 Muse AI 幫我盯著、再去叫它。\n\n現在全部交給 ChatGPT 自己：\n1. 把想法直接跟 ChatGPT 對話講清楚\n2. 它寫好程式、提交 PR，PR 裡註明是哪個對話做的\n3. GitHub 跑 CI/CD build 驗證\n4. build 失敗，我的 ChatGPT dot 會收到通知\n5. dot 看 PR 找到原本那個對話，開瀏覽器叫它接著修\n6. 修完再提交、再驗證，直到過關\n\n而且是回到原本那個對話，背景不用重講，一個對話用到底，額度也比較省。\n\n結論：AI 不會自己回頭修，那就讓另一個 ChatGPT 去叫它。\n\n你們寫程式的 AI，PR 失敗後是誰叫它回來的？",
+      "requestId": "5f09c0ac-f8e7-4a34-96dd-d5a012d0d4b8"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-04 19:06 在 Grok Bot 聊天批准圖文，並指示現在就發"
+  }
+}
