@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261205-meet-video-recap-fb",
+  "created_date": "2026-12-05",
+  "title": "會議不用從頭看到尾",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-05",
+    "time": "12:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook"
+  ],
+  "image": {
+    "format": "jpeg",
+    "storage": "base64-utf8",
+    "path": "content/queue/assets/2026-12-05-meet-video-recap.jpg.base64",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "d1949c773f37ab83a855338de9468c3e426f4bd1aac51c5c3e7e58481237d97b",
+    "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-12-05-meet-video-recap.jpg",
+    "alt": "插畫：標題「會議不用從頭看到尾」。深夜空會議室，長桌上一排分鏡卡與一長串底片。"
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "來源：Google Workspace Updates（12/3）https://workspaceupdates.googleblog.com/2026/12/catch-up-on-missed-meetings-with-video-recaps-in-Google-Meet.html",
+      "requestId": "15fce6db-ec38-47ef-a3fd-f39091b28a81"
+    }
+  },
+  "posts": {
+    "facebook": {
+      "text": "錯過一場會，最煩的就是把整段錄影從頭看到尾。\n\nGoogle Meet 這週開始會自動做「影片摘要」：\n1. 開會時同時開「錄影」和「幫我做筆記」\n2. 會後產出一支短影片，用 AI 旁白把重點片段串起來\n3. 連結會出現在會後信件、日曆、聊天室和會議筆記裡\n4. 會議主人還能再用 Google Vids 去剪\n\n限制：目前只支援英文會議。有 Google AI Pro，或符合資格的 Workspace 方案才有，而且公司要有開錄影和筆記權限。\n\n結論：補會議以後也許不用再盯完整支錄影。我有付 Google AI Pro，之後若有英文會議，會先確認這兩個開關有沒有開。\n\n你們最不想補看的，是一小時的會，還是開很長的會？",
+      "requestId": "b3dba766-d452-4d53-a0d5-c93d43e6daf2"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-05 10:27 指示：10:00 Meet 貼文 FB 未成功（已查粉專與 Business Suite 皆無），12:00 只補發 FB；Threads 已發 DgjLkY_m5j2，不要再發 Threads"
+  }
+}
