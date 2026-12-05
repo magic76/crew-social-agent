@@ -12,7 +12,6 @@
     "timezone": "Asia/Taipei"
   },
   "networks": [
-    "facebook",
     "threads"
   ],
   "image": {
@@ -26,20 +25,12 @@
     "alt": "插畫：標題「會議不用從頭看到尾」。深夜空會議室，長桌上一排分鏡卡與一長串底片。"
   },
   "first_replies": {
-    "facebook": {
-      "text": "來源：Google Workspace Updates（12/3）https://workspaceupdates.googleblog.com/2026/12/catch-up-on-missed-meetings-with-video-recaps-in-Google-Meet.html",
-      "requestId": "01eda660-16b4-4d1d-9f83-add55863b8a2"
-    },
     "threads": {
       "text": "來源：Google Workspace Updates（12/3）https://workspaceupdates.googleblog.com/2026/12/catch-up-on-missed-meetings-with-video-recaps-in-Google-Meet.html",
       "requestId": "e87a485d-4a38-45d9-b279-ec12fd864f5b"
     }
   },
   "posts": {
-    "facebook": {
-      "text": "錯過一場會，最煩的就是把整段錄影從頭看到尾。\n\nGoogle Meet 這週開始會自動做「影片摘要」：\n1. 開會時同時開「錄影」和「幫我做筆記」\n2. 會後產出一支短影片，用 AI 旁白把重點片段串起來\n3. 連結會出現在會後信件、日曆、聊天室和會議筆記裡\n4. 會議主人還能再用 Google Vids 去剪\n\n限制：目前只支援英文會議。有 Google AI Pro，或符合資格的 Workspace 方案才有，而且公司要有開錄影和筆記權限。\n\n結論：補會議以後也許不用再盯完整支錄影。我有付 Google AI Pro，之後若有英文會議，會先確認這兩個開關有沒有開。\n\n你們最不想補看的，是一小時的會，還是開很長的會？",
-      "requestId": "c661c5cb-8ab4-4cc4-b96e-ec587ca0cfaf"
-    },
     "threads": {
       "text": "錯過一場會，最煩的就是把整段錄影從頭看到尾。\n\nGoogle Meet 這週開始會自動做「影片摘要」：\n1. 開會時同時開「錄影」和「幫我做筆記」\n2. 會後產出一支短影片，用 AI 旁白把重點片段串起來\n3. 連結會出現在會後信件、日曆、聊天室和會議筆記裡\n4. 會議主人還能再用 Google Vids 去剪\n\n限制：目前只支援英文會議。有 Google AI Pro，或符合資格的 Workspace 方案才有，而且公司要有開錄影和筆記權限。\n\n結論：補會議以後也許不用再盯完整支錄影。我有付 Google AI Pro，之後若有英文會議，會先確認這兩個開關有沒有開。\n\n你們最不想補看的，是一小時的會，還是開很長的會？",
       "requestId": "1cdd417e-9a91-4f0b-b880-c4f0cf0077b0"
@@ -47,6 +38,6 @@
   },
   "safety": {
     "publish_permitted": true,
-    "reason": "立洋 2026-12-05 08:57 在 Grok Bot 聊天批准圖文，排 10:00"
+    "reason": "立洋 2026-12-05 08:57 在 Grok Bot 聊天批准圖文，排 10:00；FB 改由 meet-video-recap-fb 12:00 補發，本項只剩 Threads（已完成）"
   }
 }
