@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261205-p-bqp-rumor",
+  "created_date": "2026-12-05",
+  "title": "P＝BQP 傳言，先冷靜",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-05",
+    "time": "12:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": {
+    "format": "jpeg",
+    "storage": "base64-utf8",
+    "path": "content/queue/assets/2026-12-05-p-bqp-rumor.jpg.base64",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "12181ad50ec167c672bbe75de573759df03eb95061600624e393f645da0d03f7",
+    "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-12-05-p-bqp-rumor.jpg",
+    "alt": "資訊圖：標題「P＝BQP 傳言，先冷靜」，左邊一般電腦標「P：一般電腦算得快」，右邊量子晶片標「BQP：量子電腦算得快」，中間問號與等號，下方金色鎖頭寫「RSA／比特幣簽名」，遠方星系寫「銀河級演算法：理論很快，實際跑不動」。"
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "來源：\nVibeMath Lab 整理 https://vibemathlab.com/guide/has-anyone-proved-p-equals-bqp\nYahoo Finance（12/4）https://finance.yahoo.com/technology/article/quantum-stocks-big-week-runs-into-an-openai-rumor--which-is-still-bad-for-bitcoin-224206123.html\nCISA 聯合聲明（12/2）https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+      "requestId": "74a477e3-5b5d-454f-98a9-560d45d015d8"
+    },
+    "threads": {
+      "text": "來源：\nVibeMath Lab 整理 https://vibemathlab.com/guide/has-anyone-proved-p-equals-bqp\nYahoo Finance（12/4）https://finance.yahoo.com/technology/article/quantum-stocks-big-week-runs-into-an-openai-rumor--which-is-still-bad-for-bitcoin-224206123.html\nCISA 聯合聲明（12/2）https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+      "requestId": "a787f0b4-2dda-4585-b5b3-8f209e3386f5"
+    }
+  },
+  "posts": {
+    "facebook": {
+      "text": "這幾天幣圈大跌，網路上一直出現一個詞：P＝BQP。我查了一下，用白話講給你聽。\n\n電腦科學會照難度把問題分類：\n1. P：一般電腦能快速算完的問題\n2. BQP：量子電腦能快速算完的問題\n\nRSA 和比特幣簽名之所以安全，是因為拆大數、解橢圓曲線這些題目，一般電腦算不動。量子電腦有 Shor 演算法可以解，但需要的大型量子機器到現在還不存在。\n\n傳言說有人找到新方法，證明了 P＝BQP。意思是量子電腦能快速做到的事，一般電腦也做得到，不用等量子電腦。\n\n但先冷靜：\n1. 沒有論文，也沒有任何聲明，只有匿名來源轉述\n2. 傳言自己也說這是「銀河級演算法」：理論上很快，實際成本卻大到沒有電腦跑得動\n3. 就算證明成立，也不等於知道怎麼破解一把金鑰\n4. 後量子簽章本來就不依賴這些難題\n\n結論：P＝BQP 是理論上的地震，離偷走你的幣還很遠。\n\n你會因為這種傳言賣幣嗎？",
+      "requestId": "5d693ddc-cd0b-4bd1-a391-5b336eccf2c9"
+    },
+    "threads": {
+      "text": "這幾天幣圈大跌，網路上一直出現一個詞：P＝BQP。我查了一下，用白話講給你聽。\n\n電腦科學會照難度把問題分類：\n1. P：一般電腦能快速算完的問題\n2. BQP：量子電腦能快速算完的問題\n\nRSA 和比特幣簽名之所以安全，是因為拆大數、解橢圓曲線這些題目，一般電腦算不動。量子電腦有 Shor 演算法可以解，但需要的大型量子機器到現在還不存在。\n\n傳言說有人找到新方法，證明了 P＝BQP。意思是量子電腦能快速做到的事，一般電腦也做得到，不用等量子電腦。\n\n但先冷靜：\n1. 沒有論文，也沒有任何聲明，只有匿名來源轉述\n2. 傳言自己也說這是「銀河級演算法」：理論上很快，實際成本卻大到沒有電腦跑得動\n3. 就算證明成立，也不等於知道怎麼破解一把金鑰\n4. 後量子簽章本來就不依賴這些難題\n\n結論：P＝BQP 是理論上的地震，離偷走你的幣還很遠。\n\n你會因為這種傳言賣幣嗎？",
+      "requestId": "3c9e8c50-2959-42a6-9b6b-f0b8b271f4e5"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-05 09:05 在 Grok Bot 聊天批准 BQP 銀河級版文案，配圖排 12:00"
+  }
+}
