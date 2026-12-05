@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261206-koolo-chatgpt-voice",
+  "created_date": "2026-12-05",
+  "title": "愈來愈多人用講的",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-06",
+    "time": "12:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": {
+    "format": "jpeg",
+    "storage": "base64-utf8",
+    "path": "content/queue/assets/2026-12-06-koolo-chatgpt-voice.jpg.base64",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "c0a050d481c51733cce99977a8089b02606c369ab3936f48d1d7b0cebc206e6f",
+    "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-12-06-koolo-chatgpt-voice.jpg",
+    "alt": "插畫：深夜書桌上的復古收音機、耳機飄出發光聲波、五本不同顏色的會話書和熱茶，標題「愈來愈多人用講的」。"
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "來源：\nOpenAI 官方說明：舊語音模式 12/11 下架 https://help.openai.com/en/articles/20001638-retiring-advanced-and-standard-voice-in-chatgpt\nTechRepublic（11/13）https://www.techrepublic.com/article/news-chatgpt-voice-modes-december-11/\n\n想專門練外語口說或英文發音：https://koolo.app",
+      "requestId": "f60ea555-f180-49b5-973e-078980060317"
+    },
+    "threads": {
+      "text": "來源：\nOpenAI 官方說明：舊語音模式 12/11 下架 https://help.openai.com/en/articles/20001638-retiring-advanced-and-standard-voice-in-chatgpt\nTechRepublic（11/13）https://www.techrepublic.com/article/news-chatgpt-voice-modes-december-11/\n\n想專門練外語口說或英文發音：https://koolo.app",
+      "requestId": "e6fd7912-efc4-4af6-902c-12d717ad55bf"
+    }
+  },
+  "posts": {
+    "facebook": {
+      "text": "再過幾天，12 月 11 日，ChatGPT 會把舊的 Standard 和 Advanced 語音模式下架，只留下可以邊聽邊說、也能打斷對方的 Live 語音。官方說，今年 7 月推出 Live 之後，語音使用量幾乎翻了一倍，現在幾乎所有用語音的人都已經改用 Live。\n\n這讓我想到一件很簡單的事：愈來愈多人想用「講」的，而不是只用「打字」。\n1. 語音對話比較像真實對話\n2. 學語言還需要有人聽你的發音\n3. 講錯的音如果沒被指出來，很容易一直錯下去\n\n如果想專門練外語口說，Koolo 有五位 AI 朋友，英、日、西、法、韓各有自己的聲音。英文發音也可以找老師 Lina，依程度練習指定主題，唸錯的字會紅線標出，再用口說糾正。\n\n結論：工具可以換，開口練習這件事不會過時。\n\n你平常跟 AI 練習外語，比較常用打字，還是直接開口說？",
+      "requestId": "82c25215-3971-4ede-8f50-3b3891b791db"
+    },
+    "threads": {
+      "text": "再過幾天，12 月 11 日，ChatGPT 會把舊的 Standard 和 Advanced 語音模式下架，只留下可以邊聽邊說、也能打斷對方的 Live 語音。官方說，今年 7 月推出 Live 之後，語音使用量幾乎翻了一倍，現在幾乎所有用語音的人都已經改用 Live。\n\n這讓我想到一件很簡單的事：愈來愈多人想用「講」的，而不是只用「打字」。\n1. 語音對話比較像真實對話\n2. 學語言還需要有人聽你的發音\n3. 講錯的音如果沒被指出來，很容易一直錯下去\n\n如果想專門練外語口說，Koolo 有五位 AI 朋友，英、日、西、法、韓各有自己的聲音。英文發音也可以找老師 Lina，依程度練習指定主題，唸錯的字會紅線標出，再用口說糾正。\n\n結論：工具可以換，開口練習這件事不會過時。\n\n你平常跟 AI 練習外語，比較常用打字，還是直接開口說？",
+      "requestId": "bc41ed7a-5f94-4b18-8cd0-83e8571cef09"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-05 09:32 在 Grok Bot 聊天批准 Koolo 三篇（含本週加發）"
+  }
+}
