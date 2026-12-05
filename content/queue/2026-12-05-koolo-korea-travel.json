@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261205-koolo-korea-travel",
+  "created_date": "2026-12-05",
+  "title": "出發前，先把嘴打開",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-05",
+    "time": "14:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": {
+    "format": "jpeg",
+    "storage": "base64-utf8",
+    "path": "content/queue/assets/2026-12-05-koolo-korea-travel.jpg.base64",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "5af686d8a9b204c79b3f30472dbb308c4fd19c79b2830c3fbe75f5dad6f54335",
+    "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-12-05-koolo-korea-travel.jpg",
+    "alt": "插畫：旅行前夜窗邊木桌，護照、登機證、日圓韓元硬幣、熱湯、耳機與筆記本，窗外城市夜景，標題「出發前，先把嘴打開」。"
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "來源：\nTFT常旅客（12/2）台灣搜尋趨勢整理 https://the-frequent-traveler.com.tw/korea-travel-tips-december-2026-keta-strike-asiana/\nNewsis（12/4）引述日經、JTB 預測：年末年初日本人赴韓 +8.9%、赴台 +8.3% https://www.newsis.com/view/NISX20261204_0003896593\n\n想出發前先用日文或韓文開口練習：https://koolo.app",
+      "requestId": "e557a062-5ae5-4077-8a98-8fa0786c271f"
+    },
+    "threads": {
+      "text": "來源：\nTFT常旅客（12/2）台灣搜尋趨勢整理 https://the-frequent-traveler.com.tw/korea-travel-tips-december-2026-keta-strike-asiana/\nNewsis（12/4）引述日經、JTB 預測：年末年初日本人赴韓 +8.9%、赴台 +8.3% https://www.newsis.com/view/NISX20261204_0003896593\n\n想出發前先用日文或韓文開口練習：https://koolo.app",
+      "requestId": "4a8bf97f-1a61-4195-a34f-16b5528d98c1"
+    }
+  },
+  "posts": {
+    "facebook": {
+      "text": "這週台灣很多人在查「去韓國要注意什麼」。有整理指出，過去一天「韓國旅遊注意事項」的搜尋明顯上升，年底到春節要出門的人變多了。日本大型旅行社也預測，年末年初去韓國、台灣的日本旅客都會增加。\n\n短程旅行最常用到的，往往不是文法，而是點餐、問路、聽得懂對方回什麼。\n1. 出發前先用口說練幾句真正會用到的話\n2. 聽對方的聲音，練習接話，而不是只背單詞\n3. 講錯也沒關係，重點是先敢開口\n\nKoolo 裡面有日文和韓文的 AI 朋友，各有自己的聲音，可以直接用口說聊天。想練英文發音的話，也可以找老師 Lina，選程度和主題，唸錯的字會紅線標出來，再用口說糾正。\n\n結論：機票訂了之後，最划算的準備可能是先把嘴打開。\n\n年底要去日本或韓國的話，你會先練口說，還是到了現場再靠翻譯軟體？",
+      "requestId": "56c3d2d6-fe8c-4c53-b8e6-652762916951"
+    },
+    "threads": {
+      "text": "這週台灣很多人在查「去韓國要注意什麼」。有整理指出，過去一天「韓國旅遊注意事項」的搜尋明顯上升，年底到春節要出門的人變多了。日本大型旅行社也預測，年末年初去韓國、台灣的日本旅客都會增加。\n\n短程旅行最常用到的，往往不是文法，而是點餐、問路、聽得懂對方回什麼。\n1. 出發前先用口說練幾句真正會用到的話\n2. 聽對方的聲音，練習接話，而不是只背單詞\n3. 講錯也沒關係，重點是先敢開口\n\nKoolo 裡面有日文和韓文的 AI 朋友，各有自己的聲音，可以直接用口說聊天。想練英文發音的話，也可以找老師 Lina，選程度和主題，唸錯的字會紅線標出來，再用口說糾正。\n\n結論：機票訂了之後，最划算的準備可能是先把嘴打開。\n\n年底要去日本或韓國的話，你會先練口說，還是到了現場再靠翻譯軟體？",
+      "requestId": "18d35e55-f068-41d7-9fae-28dc23559650"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-05 09:32 在 Grok Bot 聊天批准 Koolo 三篇（含本週加發）"
+  }
+}
