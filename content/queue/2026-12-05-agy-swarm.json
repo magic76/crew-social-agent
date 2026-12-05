@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261205-agy-swarm",
+  "created_date": "2026-12-05",
+  "title": "一次請一整組，也先看額度",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-05",
+    "time": "21:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": {
+    "format": "jpeg",
+    "storage": "base64-utf8",
+    "path": "content/queue/assets/2026-12-05-agy-swarm.jpg.base64",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "ffd7c407815caeb1892505d49e9ea3cf2bff65bf14e711ecb7c1f002bc3b85e3",
+    "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-12-05-agy-swarm.jpg",
+    "alt": "卡通資訊圖：標題「一次請一整組」，中央一塊留言板，四周資料夾與清單卡飛來，重點字寫「/swarm 平行分工」「組長負責拆任務」「助手同時動手」「檢查的人驗收」「共用留言板對進度」「閒置不耗額度」「每個助手都算額度，消耗更快」「適合能拆開的大任務」。"
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "來源：\nGoogle Antigravity 官方說明（/swarm）https://antigravity.google/docs/swarm/\n官方部落格（2026/11/10 以預覽推出）https://antigravity.google/blog/gemini-4-carbon-in-google-antigravity/\n官方入門（CLI 指令名稱是 agy）https://antigravity.google/docs/getting-started/",
+      "requestId": "2ad17245-3784-416c-93e7-2c2849d62ec5"
+    },
+    "threads": {
+      "text": "來源：\nGoogle Antigravity 官方說明（/swarm）https://antigravity.google/docs/swarm/\n官方部落格（2026/11/10 以預覽推出）https://antigravity.google/blog/gemini-4-carbon-in-google-antigravity/\n官方入門（CLI 指令名稱是 agy）https://antigravity.google/docs/getting-started/",
+      "requestId": "0fac3fb2-74b9-4e0f-bba4-0d3418af3a07"
+    }
+  },
+  "posts": {
+    "facebook": {
+      "text": "一直覺得跟 AI 做事，最卡的是只能一個一個來。Google 的 Antigravity 終端叫 agy，裡面有個還在預覽的指令 /swarm，我看完官方說明，覺得這招如果用對，真的很猛。\n\n你丟一個能拆開的大任務，現在這段對話會變成組長：\n1. 把工作分給幾個有名字的助手，同時動手\n2. 通常再派檢查的人看改動、跑測試\n3. 大家都在同一塊留言板上對進度，閒著的先休息，不耗額度\n\n在 App 或終端輸入 /swarm，寫清楚要做什麼、怎麼驗收就好。檔案或套件能分開做的事比較適合；環環相扣的小改，用一個人比較划算。官方也提醒，每個助手都算獨立額度，消耗會比單人對話快很多，用完會暫停，不會自己恢復。\n\n結論：強大是真的，但先問任務能不能拆，也先看著額度。\n\n你比較想拿它平行趕工，還是先怕額度一次燒光？",
+      "requestId": "2e35373c-3d2c-494c-8537-afb7bfb54061"
+    },
+    "threads": {
+      "text": "一直覺得跟 AI 做事，最卡的是只能一個一個來。Google 的 Antigravity 終端叫 agy，裡面有個還在預覽的指令 /swarm，我看完官方說明，覺得這招如果用對，真的很猛。\n\n你丟一個能拆開的大任務，現在這段對話會變成組長：\n1. 把工作分給幾個有名字的助手，同時動手\n2. 通常再派檢查的人看改動、跑測試\n3. 大家都在同一塊留言板上對進度，閒著的先休息，不耗額度\n\n在 App 或終端輸入 /swarm，寫清楚要做什麼、怎麼驗收就好。檔案或套件能分開做的事比較適合；環環相扣的小改，用一個人比較划算。官方也提醒，每個助手都算獨立額度，消耗會比單人對話快很多，用完會暫停，不會自己恢復。\n\n結論：強大是真的，但先問任務能不能拆，也先看著額度。\n\n你比較想拿它平行趕工，還是先怕額度一次燒光？",
+      "requestId": "6c042287-1e48-4316-9f1c-9c11790917a0"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-05 20:43 在 Grok Bot 聊天批准 agy swarm 這篇，做圖排今天 21:00"
+  }
+}
