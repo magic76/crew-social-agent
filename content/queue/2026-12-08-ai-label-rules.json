@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261208-ai-label-rules",
+  "created_date": "2026-12-06",
+  "title": "平台開始管 AI 內容了",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-08",
+    "time": "16:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": {
+    "format": "jpeg",
+    "storage": "base64-utf8",
+    "path": "content/queue/assets/2026-12-08-ai-label-rules.jpg.base64",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "b22afc66907c670f71ffeb5d444e38696a904933e92273b35f38e2acb9cb1aeb",
+    "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-12-08-ai-label-rules.jpg",
+    "alt": "卡通懶人包：標題「平台怎麼管 AI 內容」，三點：Instagram 未標示的逼真 AI 內容不進推薦、卡通動畫不用標、YouTube 全 AI 音樂不分訂閱收益；底部「我的原則」框。插畫為示意圖。"
+  },
+  "references": [
+    {
+      "publisher": "MacRumors",
+      "url": "https://www.macrumors.com/2026/12/02/instagram-cracking-down-ai-content-labeling/",
+      "published_date": "2026-12-02"
+    },
+    {
+      "publisher": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "published_date": "2026-12-05"
+    }
+  ],
+  "posts": {
+    "facebook": {
+      "text": "平台開始對 AI 內容動手了，而且這週一次來兩個。\n\n1. Instagram（12/2）：看起來像真的、又沒標示的 AI 照片、影片、聲音，不會進推薦。明顯是卡通或動畫風格的，官方說不用標。\n2. YouTube（12/4，美國時間）：完全由 AI 做的音樂，不再分到訂閱收益。有 AI 輔助的歌不在此限。\n\n我自己貼文配圖不少是 AI 做的卡通圖。照 Instagram 的說法不用標，但我覺得，只要別人可能誤會是真的，就該講一聲。\n\n限制：這是兩個平台各自的規則，不能直接套到其他平台。\n\n看到 AI 做的東西，你希望平台強制標示嗎？",
+      "requestId": "c3f3134a-72b8-4dd7-84d8-90178abe6c36"
+    },
+    "threads": {
+      "text": "平台開始對 AI 內容動手了，而且這週一次來兩個。\n\n1. Instagram（12/2）：看起來像真的、又沒標示的 AI 照片、影片、聲音，不會進推薦。明顯是卡通或動畫風格的，官方說不用標。\n2. YouTube（12/4，美國時間）：完全由 AI 做的音樂，不再分到訂閱收益。有 AI 輔助的歌不在此限。\n\n我自己貼文配圖不少是 AI 做的卡通圖。照 Instagram 的說法不用標，但我覺得，只要別人可能誤會是真的，就該講一聲。\n\n限制：這是兩個平台各自的規則，不能直接套到其他平台。\n\n看到 AI 做的東西，你希望平台強制標示嗎？",
+      "requestId": "8fa0bb0b-53e9-4670-8ddd-6c6734fa290f"
+    }
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "來源：\nMacRumors：Instagram 限制未標示的逼真 AI 內容（12/2） https://www.macrumors.com/2026/12/02/instagram-cracking-down-ai-content-labeling/\nTechCrunch：YouTube 將全 AI 音樂排除在訂閱分潤外（12/5） https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "requestId": "0173bc79-88b6-4024-b2d2-10bac7484f4c"
+    },
+    "threads": {
+      "text": "來源：\nMacRumors：Instagram 限制未標示的逼真 AI 內容（12/2） https://www.macrumors.com/2026/12/02/instagram-cracking-down-ai-content-labeling/\nTechCrunch：YouTube 將全 AI 音樂排除在訂閱分潤外（12/5） https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "requestId": "f2c822e4-ddb3-4a9e-9fb2-3224771514b9"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-06 在 Grok Bot 聊天批准接下來三天的草稿（「好，照你建議」）：含將 Make 換成 Notion Notetaker、保留 AI 標示立場句；日文教材暫不進佇列，待教材錯字修好。"
+  }
+}

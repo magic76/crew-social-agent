@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261209-threads-communities",
+  "created_date": "2026-12-06",
+  "title": "Threads 可以投票開社群了",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-09",
+    "time": "19:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": {
+    "format": "jpeg",
+    "storage": "base64-utf8",
+    "path": "content/queue/assets/2026-12-09-threads-communities.jpg.base64",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "73bb9083ad0f08409c68cf79a17004e5459ae61a8fe623d3f2ee4a98271334f2",
+    "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-12-09-threads-communities.jpg",
+    "alt": "卡通懶人包：標題「Threads 開社群懶人包」，三點：提名主題並邀朋友投票、For You 與搜尋推薦社群、成員限定回覆與社群名片；底部「限制」框寫逐步開放。插畫為示意圖，不是 Threads 介面。"
+  },
+  "references": [
+    {
+      "publisher": "Meta Newsroom",
+      "url": "https://about.fb.com/news/2026/12/new-ways-to-find-start-and-join-communities-on-threads/",
+      "published_date": "2026-12-01"
+    },
+    {
+      "publisher": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/threads-now-lets-users-propose-and-vote-on-new-communities-adds-recommendations/",
+      "published_date": "2026-12-01"
+    }
+  ],
+  "posts": {
+    "facebook": {
+      "text": "Threads 現在可以自己提名一個話題，讓大家投票變成社群了。\n\n12/1 開始陸續開放：\n1. 你可以提名任何主題，邀朋友去投票\n2. For You 和搜尋會推薦你可能想加入的社群\n3. 新增只有成員看得到的回覆，和社群名片\n\n限制：功能是逐步開放，不是每個人現在都看得到。\n\n如果有一個專門聊 AI 工作流的小社群，你會想在裡面問什麼？",
+      "requestId": "416ba777-8379-401f-895f-81f6007715bc"
+    },
+    "threads": {
+      "text": "Threads 現在可以自己提名一個話題，讓大家投票變成社群了。\n\n12/1 開始陸續開放：\n1. 你可以提名任何主題，邀朋友去投票\n2. For You 和搜尋會推薦你可能想加入的社群\n3. 新增只有成員看得到的回覆，和社群名片\n\n限制：功能是逐步開放，不是每個人現在都看得到。\n\n如果有一個專門聊 AI 工作流的小社群，你會想在裡面問什麼？",
+      "requestId": "f6d0b11b-4455-4e1c-bd69-3985cd3887c4"
+    }
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "來源：\nMeta 官方公告（12/1） https://about.fb.com/news/2026/12/new-ways-to-find-start-and-join-communities-on-threads/\nTechCrunch（12/1） https://techcrunch.com/2026/12/01/threads-now-lets-users-propose-and-vote-on-new-communities-adds-recommendations/",
+      "requestId": "ae143313-229c-4e05-b882-e77f8142f956"
+    },
+    "threads": {
+      "text": "來源：\nMeta 官方公告（12/1） https://about.fb.com/news/2026/12/new-ways-to-find-start-and-join-communities-on-threads/\nTechCrunch（12/1） https://techcrunch.com/2026/12/01/threads-now-lets-users-propose-and-vote-on-new-communities-adds-recommendations/",
+      "requestId": "329b5695-e48d-4ee4-8979-5dc8e59f7541"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-06 在 Grok Bot 聊天批准接下來三天的草稿（「好，照你建議」）：含將 Make 換成 Notion Notetaker、保留 AI 標示立場句；日文教材暫不進佇列，待教材錯字修好。"
+  }
+}

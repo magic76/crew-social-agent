@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261207-claude-design-move",
+  "created_date": "2026-12-06",
+  "title": "Claude Design 12/14 前要搬家",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-07",
+    "time": "19:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": {
+    "format": "jpeg",
+    "storage": "base64-utf8",
+    "path": "content/queue/assets/2026-12-07-claude-design-move.jpg.base64",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "42b28efbc1995b32ae17d5d42477e0b0d1e3ca8820e683f238d545e01e71bd17",
+    "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-12-07-claude-design-move.jpg",
+    "alt": "卡通懶人包：標題「Claude Design 搬家懶人包」，三步：到 Artifacts 頁搬移、Share→Project HTML→Export 備份 zip、搬完對一次；底部「限制」框寫聊天紀錄與留言搬不過去、12/14 舊站關閉。插畫為示意圖。"
+  },
+  "references": [
+    {
+      "publisher": "Claude Help Center",
+      "url": "https://support.claude.com/en/articles/17440474-move-from-standalone-claude-design-to-claude",
+      "published_date": "2026-12-05"
+    },
+    {
+      "publisher": "Claude changelog",
+      "url": "https://claude.com/changelog/claude-design-has-moved-into-claude",
+      "published_date": "2026-12-01"
+    }
+  ],
+  "posts": {
+    "facebook": {
+      "text": "如果你用過 Claude Design，12/14 前要搬家。\n\nClaude 官方說，Claude Design 已經搬進 Claude 本體，獨立網站 12/14 關閉。留在舊站的東西，關站後一段時間會被刪掉。\n\n可以這樣做：\n1. 到 Claude 的 Artifacts 頁，照「Claude Design lives here now」橫幅提示搬移\n2. 想自己留一份：專案裡按 Share → Project HTML → Export，會拿到一個 zip\n3. 搬完回舊站對一次，確認沒漏\n\n限制：聊天紀錄和留言搬不過去；已搬走的設計系統，舊站會變唯讀。搬移入口依帳號開放進度可能不同。\n\n這種「服務搬家」通知，你都是當天處理，還是拖到最後一天？",
+      "requestId": "8e37b6b7-51c3-4fcd-a78a-bb45db027121"
+    },
+    "threads": {
+      "text": "如果你用過 Claude Design，12/14 前要搬家。\n\nClaude 官方說，Claude Design 已經搬進 Claude 本體，獨立網站 12/14 關閉。留在舊站的東西，關站後一段時間會被刪掉。\n\n可以這樣做：\n1. 到 Claude 的 Artifacts 頁，照「Claude Design lives here now」橫幅提示搬移\n2. 想自己留一份：專案裡按 Share → Project HTML → Export，會拿到一個 zip\n3. 搬完回舊站對一次，確認沒漏\n\n限制：聊天紀錄和留言搬不過去；已搬走的設計系統，舊站會變唯讀。搬移入口依帳號開放進度可能不同。\n\n這種「服務搬家」通知，你都是當天處理，還是拖到最後一天？",
+      "requestId": "034121c3-d230-44cd-a5b1-daeb5ebcb49e"
+    }
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "來源：\nClaude 說明中心：從獨立版 Claude Design 搬到 Claude https://support.claude.com/en/articles/17440474-move-from-standalone-claude-design-to-claude\nClaude changelog（12/1） https://claude.com/changelog/claude-design-has-moved-into-claude",
+      "requestId": "ce49243c-b204-42b1-aec8-6d8a3ca1d892"
+    },
+    "threads": {
+      "text": "來源：\nClaude 說明中心：從獨立版 Claude Design 搬到 Claude https://support.claude.com/en/articles/17440474-move-from-standalone-claude-design-to-claude\nClaude changelog（12/1） https://claude.com/changelog/claude-design-has-moved-into-claude",
+      "requestId": "1941d495-a976-48cd-b13e-5837b3d70ff5"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-06 在 Grok Bot 聊天批准接下來三天的草稿（「好，照你建議」）：含將 Make 換成 Notion Notetaker、保留 AI 標示立場句；日文教材暫不進佇列，待教材錯字修好。"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261207-zapier-agent-zaps",
+  "created_date": "2026-12-06",
+  "title": "同一件事，不要每週叫 AI 做一次",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-07",
+    "time": "16:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": {
+    "format": "jpeg",
+    "storage": "base64-utf8",
+    "path": "content/queue/assets/2026-12-07-zapier-agent-zaps.jpg.base64",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "9139e6616e7cf4bc6d01633dddac8f438cd6bc9e297513720b9e249b94c477f8",
+    "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-12-07-zapier-agent-zaps.jpg",
+    "alt": "卡通懶人包：標題「重複的事，交給自動化」，三個步驟：挑每週都叫 AI 做的小事、把 Zapier 接到常用的 AI、說清楚何時執行再看紀錄；底部「限制」框說明測試版與免費試用日期。插畫為示意圖。"
+  },
+  "references": [
+    {
+      "publisher": "Zapier",
+      "url": "https://zapier.com/blog/agent-built-zaps/",
+      "published_date": "2026-12-01"
+    }
+  ],
+  "posts": {
+    "facebook": {
+      "text": "同一件事，每週叫 AI 做一次，可能比你想的貴。\n\nZapier 12/1 開放測試「AI 幫你建自動化」：你在 Claude、ChatGPT 或 Cursor 裡一直重複同一個要求，AI 可以把它建成一個 Zap，之後關掉聊天視窗也會照跑。\n\n他們自己的研究說，讓 AI 定時醒來檢查有沒有事做，成本大約是同樣流程做成 Zap 的 2.1 倍。這是 Zapier 自己的數字，參考就好。\n\n想試的話：\n1. 挑一件你每週都會叫 AI 做的小事\n2. 把 Zapier 接到你常用的 AI\n3. 跟 AI 說清楚什麼時候要跑，建好後去 Zapier 看執行紀錄\n\n限制：還是測試版，我沒有實測。免費帳號有 Pro 試用到 12/31，MCP 呼叫免費到 1/5，之後每次算 1 個 task。\n\n你每週重複叫 AI 做的事是什麼？",
+      "requestId": "695eae79-c38b-49a8-a484-82a9f2af4e49"
+    },
+    "threads": {
+      "text": "同一件事，每週叫 AI 做一次，可能比你想的貴。\n\nZapier 12/1 開放測試「AI 幫你建自動化」：你在 Claude、ChatGPT 或 Cursor 裡一直重複同一個要求，AI 可以把它建成一個 Zap，之後關掉聊天視窗也會照跑。\n\n他們自己的研究說，讓 AI 定時醒來檢查有沒有事做，成本大約是同樣流程做成 Zap 的 2.1 倍。這是 Zapier 自己的數字，參考就好。\n\n想試的話：\n1. 挑一件你每週都會叫 AI 做的小事\n2. 把 Zapier 接到你常用的 AI\n3. 跟 AI 說清楚什麼時候要跑，建好後去 Zapier 看執行紀錄\n\n限制：還是測試版，我沒有實測。免費帳號有 Pro 試用到 12/31，MCP 呼叫免費到 1/5，之後每次算 1 個 task。\n\n你每週重複叫 AI 做的事是什麼？",
+      "requestId": "cc0328db-9dcc-4ba3-92c9-19e6d873bd88"
+    }
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "來源：\nZapier 官方公告：Agent-built Zaps 公開測試（12/1） https://zapier.com/blog/agent-built-zaps/",
+      "requestId": "fbf98b02-f3a5-4cec-939a-a6732b3aead3"
+    },
+    "threads": {
+      "text": "來源：\nZapier 官方公告：Agent-built Zaps 公開測試（12/1） https://zapier.com/blog/agent-built-zaps/",
+      "requestId": "ee8a4edb-90f9-4966-91c0-2a2c3e915d24"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-06 在 Grok Bot 聊天批准接下來三天的草稿（「好，照你建議」）：含將 Make 換成 Notion Notetaker、保留 AI 標示立場句；日文教材暫不進佇列，待教材錯字修好。"
+  }
+}

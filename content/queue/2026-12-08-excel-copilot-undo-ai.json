@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261208-excel-copilot-undo-ai",
+  "created_date": "2026-12-06",
+  "title": "只收回 AI 改的那一部分",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-08",
+    "time": "12:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": {
+    "format": "jpeg",
+    "storage": "base64-utf8",
+    "path": "content/queue/assets/2026-12-08-excel-copilot-undo-ai.jpg.base64",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "4c5cda4afdb29722166e4a7f9fa217a6abe04b78a517667c6608c3428bbe6202",
+    "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-12-08-excel-copilot-undo-ai.jpg",
+    "alt": "卡通懶人包：標題「讓 AI 改表格，先留退路」，三步：問變更摘要、把 Copilot 改的標綠色、只復原 AI 改的保留人工修改；底部「限制」框寫 365 天與版本紀錄。插畫為示意圖，不是 Excel 實際畫面。"
+  },
+  "references": [
+    {
+      "publisher": "Microsoft Excel Blog",
+      "url": "https://techcommunity.microsoft.com/blog/excelblog/a-more-powerful-excel-new-functions-and-copilot-capabilities/4573868",
+      "published_date": "2026-12-01"
+    },
+    {
+      "publisher": "Microsoft Excel Blog",
+      "url": "https://techcommunity.microsoft.com/blog/excelblog/copilot-in-excel-bringing-clarity-to-collaborative-workbooks/4552007",
+      "published_date": "2026-09-01"
+    }
+  ],
+  "posts": {
+    "facebook": {
+      "text": "AI 幫你改了表格之後，最怕的不是它改錯，是你不知道它改了哪裡。\n\n微軟 12/1 說明，Excel 的 Copilot 有「變更紀錄」：可以直接問它，這份檔案這週誰改了什麼、Copilot 動了哪些地方，還能只復原其中一部分。\n\n官方給的範例：\n1. 「整理過去一週的重要變更，特別看公式和參照有沒有被改」\n2. 「把 Copilot 做的修改標成綠色」\n3. 「復原 Mark 這週用 Copilot 改的部分，但保留他手動改的」\n\n我的想法：以後讓 AI 碰重要表格，先確認有沒有這種「只收回 AI 那一部分」的退路，再放心交給它。\n\n限制：變更紀錄最多追溯 365 天，部分編輯不一定記得到；要整份退回用版本紀錄。我沒有實測。\n\n你敢讓 AI 直接改你的報價單或帳目嗎？",
+      "requestId": "4603428c-c2a7-4d99-ad07-ccb5066b5087"
+    },
+    "threads": {
+      "text": "AI 幫你改了表格之後，最怕的不是它改錯，是你不知道它改了哪裡。\n\n微軟 12/1 說明，Excel 的 Copilot 有「變更紀錄」：可以直接問它，這份檔案這週誰改了什麼、Copilot 動了哪些地方，還能只復原其中一部分。\n\n官方給的範例：\n1. 「整理過去一週的重要變更，特別看公式和參照有沒有被改」\n2. 「把 Copilot 做的修改標成綠色」\n3. 「復原 Mark 這週用 Copilot 改的部分，但保留他手動改的」\n\n我的想法：以後讓 AI 碰重要表格，先確認有沒有這種「只收回 AI 那一部分」的退路，再放心交給它。\n\n限制：變更紀錄最多追溯 365 天，部分編輯不一定記得到；要整份退回用版本紀錄。我沒有實測。\n\n你敢讓 AI 直接改你的報價單或帳目嗎？",
+      "requestId": "00ec1033-3121-40ef-86da-c3362a4d12a7"
+    }
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "來源：\n微軟 Excel 官方部落格（12/1） https://techcommunity.microsoft.com/blog/excelblog/a-more-powerful-excel-new-functions-and-copilot-capabilities/4573868\n微軟 Excel 官方部落格：變更紀錄範例提示（9/1） https://techcommunity.microsoft.com/blog/excelblog/copilot-in-excel-bringing-clarity-to-collaborative-workbooks/4552007\n微軟支援頁（365 天、版本紀錄說明）https://support.microsoft.com/en-us/excel/copilot/copilot-in-excel-change-history",
+      "requestId": "fd00a414-b3d6-44fb-a91c-e511483d1fff"
+    },
+    "threads": {
+      "text": "來源：\n微軟 Excel 官方部落格（12/1） https://techcommunity.microsoft.com/blog/excelblog/a-more-powerful-excel-new-functions-and-copilot-capabilities/4573868\n微軟 Excel 官方部落格：變更紀錄範例提示（9/1） https://techcommunity.microsoft.com/blog/excelblog/copilot-in-excel-bringing-clarity-to-collaborative-workbooks/4552007\n微軟支援頁（365 天、版本紀錄說明）https://support.microsoft.com/en-us/excel/copilot/copilot-in-excel-change-history",
+      "requestId": "d13e1c40-2998-44a1-ae5d-d94262512c1b"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-06 在 Grok Bot 聊天批准接下來三天的草稿（「好，照你建議」）：含將 Make 換成 Notion Notetaker、保留 AI 標示立場句；日文教材暫不進佇列，待教材錯字修好。"
+  }
+}

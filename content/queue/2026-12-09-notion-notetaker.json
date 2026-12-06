@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261209-notion-notetaker",
+  "created_date": "2026-12-06",
+  "title": "會議筆記留在同一個地方",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-09",
+    "time": "16:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": {
+    "format": "jpeg",
+    "storage": "base64-utf8",
+    "path": "content/queue/assets/2026-12-09-notion-notetaker.jpg.base64",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "48455266f43c9ab68bb84fd95615f2aa6eeaa7a440fdb4147fdeec9981fa389e",
+    "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-12-09-notion-notetaker.jpg",
+    "alt": "卡通懶人包：標題「會議筆記留在同一個地方」，三步：先把行事曆接到記事工具、開會時開始記錄並看摘要和待辦、想標講者時 Zoom 用 Mac 桌面版、Google Meet 用電腦 Chrome；底部「限制」框寫要 Business 或 Enterprise 方案、Zoom 標講者只支援 Mac 桌面版、開始記錄前要先告知對方。插畫為示意圖，不是產品畫面。"
+  },
+  "references": [
+    {
+      "publisher": "Notion",
+      "url": "https://www.notion.com/releases/2026-12-01",
+      "published_date": "2026-12-01"
+    },
+    {
+      "publisher": "Notion Help Center",
+      "url": "https://www.notion.com/help/how-to-use-notion-notetaker",
+      "published_date": "2026-12-01"
+    },
+    {
+      "publisher": "Notion Help Center",
+      "url": "https://www.notion.com/help/set-up-notion-notetaker-for-zoom",
+      "published_date": "2026-12-01"
+    },
+    {
+      "publisher": "Notion Help Center",
+      "url": "https://www.notion.com/help/set-up-the-notion-notetaker-add-on-for-google-meet",
+      "published_date": "2026-12-01"
+    }
+  ],
+  "posts": {
+    "facebook": {
+      "text": "會議一開完，筆記常常就丟在另一個 App 裡，再也沒打開過。\n\nNotion 12/1 出了內建的會議記錄：會把通話逐字稿整理成摘要和待辦，也能跟行事曆同步，到點自動開始記。用 Zoom 或 Google Meet，還能標出是誰講的。\n\n想試的話：\n1. 先把行事曆接到 Notion\n2. 開會時在 Notion 開始記錄，結束後看摘要和待辦\n3. 想標出是誰講的：Zoom 用 Mac 桌面版；Google Meet 在電腦的 Chrome 裝擴充功能\n\n限制：官方說明要 Business 或 Enterprise 方案，部分已含 Notion AI 的方案也能用。Zoom 標講者只支援 Mac 桌面版，不支援 Windows、瀏覽器和手機。開始記錄前要先告知對方，這件事系統不會幫你做。我沒有實測。\n\n你的會議筆記，最後是真的有人跟進，還是記完就放著？",
+      "requestId": "9d7cdde0-af2c-4bbf-80a2-659ca64abced"
+    },
+    "threads": {
+      "text": "會議一開完，筆記常常就丟在另一個 App 裡，再也沒打開過。\n\nNotion 12/1 出了內建的會議記錄：會把通話逐字稿整理成摘要和待辦，也能跟行事曆同步，到點自動開始記。用 Zoom 或 Google Meet，還能標出是誰講的。\n\n想試的話：\n1. 先把行事曆接到 Notion\n2. 開會時在 Notion 開始記錄，結束後看摘要和待辦\n3. 想標出是誰講的：Zoom 用 Mac 桌面版；Google Meet 在電腦的 Chrome 裝擴充功能\n\n限制：官方說明要 Business 或 Enterprise 方案，部分已含 Notion AI 的方案也能用。Zoom 標講者只支援 Mac 桌面版，不支援 Windows、瀏覽器和手機。開始記錄前要先告知對方，這件事系統不會幫你做。我沒有實測。\n\n你的會議筆記，最後是真的有人跟進，還是記完就放著？",
+      "requestId": "b84dc3ea-67a7-4de1-a655-455842844eea"
+    }
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "來源：\nNotion 官方發布說明（12/1） https://www.notion.com/releases/2026-12-01\nNotion 說明中心：如何使用 Notion Notetaker https://www.notion.com/help/how-to-use-notion-notetaker\nNotion 說明中心：Zoom 講者標籤 https://www.notion.com/help/set-up-notion-notetaker-for-zoom\nNotion 說明中心：Google Meet 擴充功能 https://www.notion.com/help/set-up-the-notion-notetaker-add-on-for-google-meet",
+      "requestId": "a5ff4276-a191-4a6f-be2c-105cdf987162"
+    },
+    "threads": {
+      "text": "來源：\nNotion 官方發布說明（12/1） https://www.notion.com/releases/2026-12-01\nNotion 說明中心：如何使用 Notion Notetaker https://www.notion.com/help/how-to-use-notion-notetaker\nNotion 說明中心：Zoom 講者標籤 https://www.notion.com/help/set-up-notion-notetaker-for-zoom\nNotion 說明中心：Google Meet 擴充功能 https://www.notion.com/help/set-up-the-notion-notetaker-add-on-for-google-meet",
+      "requestId": "fc62d475-0c27-44f8-9349-d7024a761a0d"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-06 在 Grok Bot 聊天批准接下來三天的草稿（「好，照你建議」）：含將 Make 換成 Notion Notetaker、保留 AI 標示立場句；日文教材暫不進佇列，待教材錯字修好。"
+  }
+}

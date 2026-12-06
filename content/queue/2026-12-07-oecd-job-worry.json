@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261207-oecd-job-worry",
+  "created_date": "2026-12-06",
+  "title": "AI 搶工作？先看數字",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-07",
+    "time": "12:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": {
+    "format": "jpeg",
+    "storage": "base64-utf8",
+    "path": "content/queue/assets/2026-12-07-oecd-job-worry.jpg.base64",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "82064e8b5e259738ba82cc067a6b1ba78176b0936c6dec774380382522669375",
+    "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-12-07-oecd-job-worry.jpg",
+    "alt": "卡通懶人包：標題「AI 搶工作？先看數字」，三張數字卡：16% 很擔心被取代、8% 說公司真有人因 AI 丟工作、約 1% 說 AI 是裁員主因；底部「注意」框說明新鮮人與低技能職位受影響較多，資料來源 OECD。插畫為示意圖。"
+  },
+  "references": [
+    {
+      "publisher": "OECD",
+      "url": "https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en.html",
+      "published_date": "2026-12-01"
+    },
+    {
+      "publisher": "HRM Asia",
+      "url": "https://hrmasia.com/ai-a-major-factor-in-job-cuts-at-just-1-of-adopting-employers-oecd-finds/",
+      "published_date": "2026-12-02"
+    }
+  ],
+  "posts": {
+    "facebook": {
+      "text": "AI 搶工作的新聞天天都有，但數字沒那麼嚇人。\n\nOECD 12/1 公布一份調查：\n・16% 的員工很擔心一年內被 AI 取代\n・但只有 8% 說，自己公司去年真的有人因 AI 丟工作\n・用 AI 的公司裡，只有約 1% 說 AI 是裁員的主因\n\n不過報告也提到：真的有被 AI 影響的地方，新鮮人和低技能職位受影響比較多。\n\n我的結論：焦慮比現實跑得快，但不代表可以不管。與其一直滑裁員新聞，不如先把一件重複的工作交給 AI，搞懂它到底能做到哪。\n\n你身邊真的有人因為 AI 被換掉嗎？還是都只是聽說？",
+      "requestId": "c7a3534d-c7c9-4e9d-aa7c-925fbe30d8a5"
+    },
+    "threads": {
+      "text": "AI 搶工作的新聞天天都有，但數字沒那麼嚇人。\n\nOECD 12/1 公布一份調查：\n・16% 的員工很擔心一年內被 AI 取代\n・但只有 8% 說，自己公司去年真的有人因 AI 丟工作\n・用 AI 的公司裡，只有約 1% 說 AI 是裁員的主因\n\n不過報告也提到：真的有被 AI 影響的地方，新鮮人和低技能職位受影響比較多。\n\n我的結論：焦慮比現實跑得快，但不代表可以不管。與其一直滑裁員新聞，不如先把一件重複的工作交給 AI，搞懂它到底能做到哪。\n\n你身邊真的有人因為 AI 被換掉嗎？還是都只是聽說？",
+      "requestId": "39e2d7e7-24ab-41ff-8bd6-5df9a3b389b0"
+    }
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "來源：\nOECD《The employment impact of AI》（12/1） https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en.html\nHRM Asia 整理（12/2） https://hrmasia.com/ai-a-major-factor-in-job-cuts-at-just-1-of-adopting-employers-oecd-finds/",
+      "requestId": "3017dd1b-4240-47b8-8b9d-2d33c0fab8dc"
+    },
+    "threads": {
+      "text": "來源：\nOECD《The employment impact of AI》（12/1） https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en.html\nHRM Asia 整理（12/2） https://hrmasia.com/ai-a-major-factor-in-job-cuts-at-just-1-of-adopting-employers-oecd-finds/",
+      "requestId": "5b9e31cc-4d34-46f2-b49d-0ae12c02e003"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-06 在 Grok Bot 聊天批准接下來三天的草稿（「好，照你建議」）：含將 Make 換成 Notion Notetaker、保留 AI 標示立場句；日文教材暫不進佇列，待教材錯字修好。"
+  }
+}
