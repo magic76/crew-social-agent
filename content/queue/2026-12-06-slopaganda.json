@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261206-slopaganda",
+  "created_date": "2026-12-06",
+  "title": "2026 年度字：slopaganda",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-06",
+    "time": "19:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": {
+    "format": "jpeg",
+    "storage": "base64-utf8",
+    "path": "content/queue/assets/2026-12-06-slopaganda.jpg.base64",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "35f5a4dfaf82a86fc5d6965850f5b3b57519cb787e875c48a1e8a467aa31871b",
+    "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-12-06-slopaganda.jpg",
+    "alt": "卡通資訊圖：手機動態牆上許多長得差不多的貼文，一隻手停在其中一則上並用放大鏡看；標題「2026 年度字：slopaganda」，下方重點寫「AI 量產的宣傳內容」「太順太完美先停一下」「看過來源再分享」。"
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "來源：\n牛津大學出版社官方公布 https://corp.oup.com/news/slopaganda-is-the-oxford-word-of-the-year-2026/\nAP 美聯社 https://apnews.com/article/slopaganda-oxford-english-dictionary-ae658b9098ef85a275bcfd4cff378820",
+      "requestId": "92868383-c737-4764-bb7d-4671dfb4c199"
+    },
+    "threads": {
+      "text": "來源：\n牛津大學出版社官方公布 https://corp.oup.com/news/slopaganda-is-the-oxford-word-of-the-year-2026/\nAP 美聯社 https://apnews.com/article/slopaganda-oxford-english-dictionary-ae658b9098ef85a275bcfd4cff378820",
+      "requestId": "49bfff81-ddf5-4ba7-b528-47f567a0bf18"
+    }
+  },
+  "posts": {
+    "facebook": {
+      "text": "牛津字典 2026 年度代表字出來了：slopaganda。\n\n意思是用生成式 AI 大量生產、在社群上到處傳的低品質宣傳內容。slop 是 AI 量產的爛內容，propaganda 是宣傳，兩個字黏在一起。\n\n老實說，看到有點心虛。我自己每天也用 AI 幫忙打草稿、做圖。\n\n但我給自己的底線是：AI 可以幫我寫，但寫進去的經驗要是我真的做過的，數字要查得到來源。沒做過的事，就不寫成「我試過」。\n\n所以現在滑到那種太順、太完美、一點具體細節都沒有的文，我會先停一下，看過來源再決定要不要信、要不要分享。\n\n你最近滑到最像 AI 量產的內容，是哪一種？",
+      "requestId": "6f4fabcc-2359-4549-9ae4-4dfb5d21253b"
+    },
+    "threads": {
+      "text": "牛津字典 2026 年度代表字出來了：slopaganda。\n\n意思是用生成式 AI 大量生產、在社群上到處傳的低品質宣傳內容。slop 是 AI 量產的爛內容，propaganda 是宣傳，兩個字黏在一起。\n\n老實說，看到有點心虛。我自己每天也用 AI 幫忙打草稿、做圖。\n\n但我給自己的底線是：AI 可以幫我寫，但寫進去的經驗要是我真的做過的，數字要查得到來源。沒做過的事，就不寫成「我試過」。\n\n所以現在滑到那種太順、太完美、一點具體細節都沒有的文，我會先停一下，看過來源再決定要不要信、要不要分享。\n\n你最近滑到最像 AI 量產的內容，是哪一種？",
+      "requestId": "fd9f3122-0b56-494f-a272-4c3909ad2ffe"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-06 09:12 在 Grok Bot 聊天批准今天草稿 1、2、3、5（「1 2 3 5這四個」）"
+  }
+}

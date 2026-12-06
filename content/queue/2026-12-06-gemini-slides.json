@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261206-gemini-slides",
+  "created_date": "2026-12-06",
+  "title": "一句話，改整份",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-06",
+    "time": "14:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": {
+    "format": "jpeg",
+    "storage": "base64-utf8",
+    "path": "content/queue/assets/2026-12-06-gemini-slides.jpg.base64",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "25f78dccc84728222e63ded52016651964cd9d4a514b681c9fb3e9cf118bc02b",
+    "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-12-06-gemini-slides.jpg",
+    "alt": "卡通資訊圖：上班族靠在椅背上，凌亂投影片飛向整齊的同一套模板；標題「一句話，改整份」，下方重點寫「整份套模板」「字太多自動濃縮」「改完自己再翻一次」。"
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "來源：Google Workspace 官方部落格（12/2，December Workspace Drops）https://workspace.google.com/blog/product-announcements/december-workspace-drops-ai-inbox-in-gmail-longer-sharper-videos-in-vids-one-prompt-deck-editing-in-slides-and-more",
+      "requestId": "799941fc-165f-40e2-bb7b-10a47dadd990"
+    },
+    "threads": {
+      "text": "來源：Google Workspace 官方部落格（12/2，December Workspace Drops）https://workspace.google.com/blog/product-announcements/december-workspace-drops-ai-inbox-in-gmail-longer-sharper-videos-in-vids-one-prompt-deck-editing-in-slides-and-more",
+      "requestId": "74329ef5-fe79-4675-aeb3-610ff91e0e8e"
+    }
+  },
+  "posts": {
+    "facebook": {
+      "text": "做簡報最怕的一句話：「全部換成公司模板。」\n\nGoogle 簡報裡的 Gemini，現在可以一句話改整份，不用再一頁一頁拉。\n\n官方說它可以：\n・整份套用品牌模板、統一格式\n・字太多的投影片，濃縮成重點\n・拿雲端硬碟裡的檔案當依據，改寫講稿重點\n\n做法：在電腦版 Google 簡報叫出 Gemini，直接打你要整份怎麼改。改完會給你變更摘要，可以復原，也有版本紀錄。\n\n我的結論：這種「全部改一遍」的苦工最適合丟給 AI。但改完一定要從頭翻一次，數字和圖表自己對過。\n\n限制：目前只有電腦版、先支援英文指令，要有 Google AI Pro 或 Workspace 商務方案，而且還在陸續開放。\n\n你最常被要求「整份改」的是什麼？換模板、砍字數，還是改成給老闆看的版本？",
+      "requestId": "896d892a-75c1-48a4-9bfc-ff8a70477043"
+    },
+    "threads": {
+      "text": "做簡報最怕的一句話：「全部換成公司模板。」\n\nGoogle 簡報裡的 Gemini，現在可以一句話改整份，不用再一頁一頁拉。\n\n官方說它可以：\n・整份套用品牌模板、統一格式\n・字太多的投影片，濃縮成重點\n・拿雲端硬碟裡的檔案當依據，改寫講稿重點\n\n做法：在電腦版 Google 簡報叫出 Gemini，直接打你要整份怎麼改。改完會給你變更摘要，可以復原，也有版本紀錄。\n\n我的結論：這種「全部改一遍」的苦工最適合丟給 AI。但改完一定要從頭翻一次，數字和圖表自己對過。\n\n限制：目前只有電腦版、先支援英文指令，要有 Google AI Pro 或 Workspace 商務方案，而且還在陸續開放。\n\n你最常被要求「整份改」的是什麼？換模板、砍字數，還是改成給老闆看的版本？",
+      "requestId": "29a5a843-3e6b-4ecd-87b8-18a46f31cc9f"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-06 09:12 在 Grok Bot 聊天批准今天草稿 1、2、3、5（「1 2 3 5這四個」）"
+  }
+}

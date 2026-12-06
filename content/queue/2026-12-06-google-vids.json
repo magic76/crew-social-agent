@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261206-google-vids",
+  "created_date": "2026-12-06",
+  "title": "一個月免費 3 支",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-06",
+    "time": "16:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": {
+    "format": "jpeg",
+    "storage": "base64-utf8",
+    "path": "content/queue/assets/2026-12-06-google-vids.jpg.base64",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "9fc8234b57f9515dab8a41046a6f684f848322b2c8f16b581c94537da6680ece",
+    "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-12-06-google-vids.jpg",
+    "alt": "卡通資訊圖：一個人用手機打「幫我生成一支小店的宣傳影片」，旁邊底片畫格是小店廣告、活動預告、童話故事；標題「一個月免費 3 支」，下方重點寫「一句話生成影片」「每支 15 秒」「描述先寫清楚」。"
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "來源：Google 官方部落格（11/5）https://blog.google/products-and-platforms/products/workspace/omni-1-2-flash-google-vids/",
+      "requestId": "2640d80a-43d8-4bdb-852c-de88d83ffa51"
+    },
+    "threads": {
+      "text": "來源：Google 官方部落格（11/5）https://blog.google/products-and-platforms/products/workspace/omni-1-2-flash-google-vids/",
+      "requestId": "847e4651-6cad-452d-a14d-8a10b52e8042"
+    }
+  },
+  "posts": {
+    "facebook": {
+      "text": "想做一支 15 秒的小影片，現在不用剪接軟體，也不用付錢。\n\nGoogle Vids 只要有 Google 帳號就能用，每個月可以免費生成 3 支 15 秒的 AI 影片。\n\n步驟：\n1. 打開 vids.new\n2. 用一句話描述畫面：誰、在哪、做什麼、要講什麼\n3. 想讓角色前後長得一樣，就上傳參考照片\n4. 一個月只有 3 支，描述先寫清楚再按生成\n\n我覺得最適合拿來做：小店的廣告、活動預告、跟小孩一起編故事。\n\n限制：免費額度以你帳號顯示的為準，公司或學校帳號可能要管理員開。影片會有 SynthID 浮水印，看得出是 AI 做的。\n\n如果一個月只有 3 支，你會拿來拍什麼？",
+      "requestId": "00c9aace-9b59-415a-9db3-3ee3e8cc1ae0"
+    },
+    "threads": {
+      "text": "想做一支 15 秒的小影片，現在不用剪接軟體，也不用付錢。\n\nGoogle Vids 只要有 Google 帳號就能用，每個月可以免費生成 3 支 15 秒的 AI 影片。\n\n步驟：\n1. 打開 vids.new\n2. 用一句話描述畫面：誰、在哪、做什麼、要講什麼\n3. 想讓角色前後長得一樣，就上傳參考照片\n4. 一個月只有 3 支，描述先寫清楚再按生成\n\n我覺得最適合拿來做：小店的廣告、活動預告、跟小孩一起編故事。\n\n限制：免費額度以你帳號顯示的為準，公司或學校帳號可能要管理員開。影片會有 SynthID 浮水印，看得出是 AI 做的。\n\n如果一個月只有 3 支，你會拿來拍什麼？",
+      "requestId": "3f4b2d35-c182-43a2-ba9f-ccd4f881581a"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-06 09:12 在 Grok Bot 聊天批准今天草稿 1、2、3、5（「1 2 3 5這四個」）"
+  }
+}

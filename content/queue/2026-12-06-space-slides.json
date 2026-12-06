@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261206-space-slides",
+  "created_date": "2026-12-06",
+  "title": "只改一頁，不用整份重來",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-06",
+    "time": "12:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": {
+    "format": "jpeg",
+    "storage": "base64-utf8",
+    "path": "content/queue/assets/2026-12-06-space-slides.jpg.base64",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "c42a38839146bb3c3c814351111c78074688737a961a3a556e403a09c8929698",
+    "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-12-06-space-slides.jpg",
+    "alt": "卡通資訊圖：桌上左邊一疊凌亂資料與便利貼，右邊螢幕顯示整齊簡報，箭頭從一頁縮小預覽指向大圖；標題「只改一頁，不用整份重來」，下方重點寫「大綱直接變簡報」「點一頁要求修改」「可匯出 PowerPoint」。"
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "來源：TechRepublic（12/1）https://www.techrepublic.com/article/news-chatgpt-space-plus-pages-slides/",
+      "requestId": "ec0d38ef-bbbb-4638-b118-529e0cc7f708"
+    },
+    "threads": {
+      "text": "來源：TechRepublic（12/1）https://www.techrepublic.com/article/news-chatgpt-space-plus-pages-slides/",
+      "requestId": "1c7959d3-7f5e-4bac-bf37-d5f242e1b471"
+    }
+  },
+  "posts": {
+    "facebook": {
+      "text": "開會前最花時間的，不是講，是做那幾頁投影片。\n\nChatGPT 的 Space 現在開放給 Plus 了（逐步開放，不一定馬上看得到），裡面可以直接做「頁面」和「簡報」。\n\n照官方說明是這樣做：\n1. 左邊側欄打開 Space\n2. 建一個專案空間\n3. 選「建立 > 投影片」，或直接叫它拿你的大綱、對話、附件生一份\n4. 哪一頁不滿意，點那個元素選「要求修改」，只動那一頁\n5. 做完可以匯出成 PowerPoint、PDF 或 Google 簡報\n\n我覺得最實用的是第 4 步。以前叫 AI 改一頁，最怕它順手把整份都重寫。\n\n限制先講：一起編輯的人都要是付費帳號，也沒有公開連結。Windows 10 不能在本機一起編輯，改用網頁版就好。\n\n你現在做簡報最花時間的是哪一段？想內容、排版，還是被改來改去？",
+      "requestId": "afd459ed-459f-4d27-bd3e-3f34fdc0ee34"
+    },
+    "threads": {
+      "text": "開會前最花時間的，不是講，是做那幾頁投影片。\n\nChatGPT 的 Space 現在開放給 Plus 了（逐步開放，不一定馬上看得到），裡面可以直接做「頁面」和「簡報」。\n\n照官方說明是這樣做：\n1. 左邊側欄打開 Space\n2. 建一個專案空間\n3. 選「建立 > 投影片」，或直接叫它拿你的大綱、對話、附件生一份\n4. 哪一頁不滿意，點那個元素選「要求修改」，只動那一頁\n5. 做完可以匯出成 PowerPoint、PDF 或 Google 簡報\n\n我覺得最實用的是第 4 步。以前叫 AI 改一頁，最怕它順手把整份都重寫。\n\n限制先講：一起編輯的人都要是付費帳號，也沒有公開連結。Windows 10 不能在本機一起編輯，改用網頁版就好。\n\n你現在做簡報最花時間的是哪一段？想內容、排版，還是被改來改去？",
+      "requestId": "86ecfcba-6298-4e40-a826-d0b9df45b6f6"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-06 09:12 在 Grok Bot 聊天批准今天草稿 1、2、3、5（「1 2 3 5這四個」）"
+  }
+}
