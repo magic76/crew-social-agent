@@ -21,9 +21,9 @@
     "path": "content/queue/assets/2026-12-06-gemini-slides.jpg.base64",
     "width": 1080,
     "height": 1350,
-    "sha256": "25f78dccc84728222e63ded52016651964cd9d4a514b681c9fb3e9cf118bc02b",
+    "sha256": "368f03d2a6f0f425a1b8f946f38129275a9a35a14b28c2b63d9b4806dc7f2dc9",
     "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-12-06-gemini-slides.jpg",
-    "alt": "卡通資訊圖：上班族靠在椅背上，凌亂投影片飛向整齊的同一套模板；標題「一句話，改整份」，下方重點寫「整份套模板」「字太多自動濃縮」「改完自己再翻一次」。"
+    "alt": "卡通懶人包：標題「Google 簡報：一句話改整份」，副標「Gemini 可以幫你」；四個步驟寫「整份套品牌模板、統一格式」「字太多的頁濃縮成重點」「拿雲端硬碟檔案改講稿重點」「改完有變更摘要，可復原」；橘色提醒「改完自己從頭翻一次，數字圖表要對」；底部限制寫「只有電腦版」「先支援英文指令」「需 Google AI Pro 或 Workspace 商務方案」。"
   },
   "first_replies": {
     "facebook": {

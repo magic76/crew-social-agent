@@ -21,9 +21,9 @@
     "path": "content/queue/assets/2026-12-06-google-vids.jpg.base64",
     "width": 1080,
     "height": 1350,
-    "sha256": "9fc8234b57f9515dab8a41046a6f684f848322b2c8f16b581c94537da6680ece",
+    "sha256": "acc4ff71a8efa8a07e8a2df557cf81933a12bd8d30944dd86ee114168edd17ea",
     "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-12-06-google-vids.jpg",
-    "alt": "卡通資訊圖：一個人用手機打「幫我生成一支小店的宣傳影片」，旁邊底片畫格是小店廣告、活動預告、童話故事；標題「一個月免費 3 支」，下方重點寫「一句話生成影片」「每支 15 秒」「描述先寫清楚」。"
+    "alt": "卡通懶人包：標題「Google Vids：每月免費 3 支 AI 影片」，上方手機與底片畫格；四個步驟寫「打開 vids.new」「一句話描述：誰、在哪、做什麼、講什麼」「想讓角色一致就上傳參考照片」「只有 3 支，描述先寫清楚再生成」；橘色帶寫「適合：小店廣告、活動預告、陪小孩編故事」；底部限制寫「每支 15 秒」「公司或學校帳號可能要管理員開」「有 SynthID 浮水印」。"
   },
   "first_replies": {
     "facebook": {
