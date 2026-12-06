@@ -188,7 +188,7 @@ export async function sendVideoPost(env,network,{text,videoUrl,title='',altText=
     let uploaded;
     try{
       const response=await fetcher(uploadUrl.toString(),{method:'POST',redirect:'error',
-        headers:{Authorization:`OAuth ${env.FACEBOOK_PAGE_TOKEN}`,file_url:videoUrl,Accept:'application/json'},
+        headers:{Authorization:`Bearer ${env.FACEBOOK_PAGE_TOKEN}`,file_url:videoUrl,Accept:'application/json'},
         signal:AbortSignal.timeout(120000)});
       uploaded=await response.json().catch(()=>null);
       if(!response.ok||uploaded?.success!==true)throw new UpstreamError(response.status||502,'Facebook Reel upload failed');
