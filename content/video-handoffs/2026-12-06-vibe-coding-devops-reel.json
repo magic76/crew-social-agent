@@ -1,1 +1,40 @@
-{"created_date":"2026-12-06","id":"crew-video-2026-12-06-vibe-coding-devops-reel","local_agent_note":"Vibe Coding × DevOps 簡報式 Reel v3（31.74 秒、9:16、1080×1920，底部字幕已刪，配音 gemini-4-live＋Kore）。2026-12-06 00:53 立洋授權發佈 DevOps 與 Antigravity 兩支到 Threads 與 Facebook Reels；改截圖那支不要發。本篇不是產品文，不提 Koolo、不放產品連結、不佔產品提及額度；首則留言補原文出處連結。status=ready_for_video_publisher、publish_permitted=true、排程已到期，publisher 以 live 模式發佈。Facebook 與 Threads 正文相同。","media":{"alt_text":"一支直式簡報短片：深色霓虹底、六張大字卡，講 Vibe Coding 連 DevOps 都能用嘴巴做——在 Cloudflare 上設網域轉址、改 DNS、部署 Workers、建 D1、設 R2，全部用說的做完，結尾問觀眾最想叫 AI 幫忙做哪一件 DevOps 的事。","duration_seconds":31.74,"fps":30,"height":1920,"path":"content/video-handoffs/assets/vibe-coding-devops-reel-v3.mp4","public_url":"https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/video-handoffs/assets/vibe-coding-devops-reel-v3.mp4","sha256":"64b9d090a257fd9a64c5e29fc553c97ac84e24517399f274e65ad320236d4b2b","size_bytes":1804813,"type":"video/mp4","width":1080},"platforms":["facebook","threads"],"posts":{"facebook":{"requestId":"3f9c59da-b64e-4f94-9f1d-21bd36aeaea7","text":"Vibe Coding 已經夠扯了，現在連 DevOps 都能用嘴巴做。\n\n設網域轉址、改 DNS、部署 Workers、建 D1、設 R2，以前都要自己一步一步來，現在它直接透過 API 幫我操作完，不是給我一篇教學叫我自己做。\n\n你最想叫 AI 幫你做哪一件 DevOps 的事？"},"threads":{"requestId":"d536c689-8a70-45a3-91df-1cad34a10b74","text":"Vibe Coding 已經夠扯了，現在連 DevOps 都能用嘴巴做。\n\n設網域轉址、改 DNS、部署 Workers、建 D1、設 R2，以前都要自己一步一步來，現在它直接透過 API 幫我操作完，不是給我一篇教學叫我自己做。\n\n你最想叫 AI 幫你做哪一件 DevOps 的事？"}},"publish_permitted":true,"schedule":{"date":"2026-12-06","time":"00:50","timezone":"Asia/Taipei"},"schema_version":1,"status":"ready_for_video_publisher","title":"Vibe Coding 連 DevOps 都能用嘴巴做"}
+{
+  "created_date": "2026-12-06",
+  "id": "crew-video-2026-12-06-vibe-coding-devops-reel",
+  "local_agent_note": "Vibe Coding × DevOps 簡報式 Reel v3（31.74 秒、9:16、1080×1920，底部字幕已刪，配音 gemini-4-live＋Kore）。2026-12-06 00:53 立洋授權發佈 DevOps 與 Antigravity 兩支到 Threads 與 Facebook Reels；改截圖那支不要發。本篇不是產品文，不提 Koolo、不放產品連結、不佔產品提及額度；首則留言補原文出處連結。status=ready_for_video_publisher、publish_permitted=true、排程已到期，publisher 以 live 模式發佈。Facebook 與 Threads 正文相同。",
+  "media": {
+    "alt_text": "一支直式簡報短片：深色霓虹底、六張大字卡，講 Vibe Coding 連 DevOps 都能用嘴巴做——在 Cloudflare 上設網域轉址、改 DNS、部署 Workers、建 D1、設 R2，全部用說的做完，結尾問觀眾最想叫 AI 幫忙做哪一件 DevOps 的事。",
+    "duration_seconds": 31.74,
+    "fps": 30,
+    "height": 1920,
+    "path": "content/video-handoffs/assets/vibe-coding-devops-reel-v3.mp4",
+    "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/video-handoffs/assets/vibe-coding-devops-reel-v3.mp4",
+    "sha256": "64b9d090a257fd9a64c5e29fc553c97ac84e24517399f274e65ad320236d4b2b",
+    "size_bytes": 1804813,
+    "type": "video/mp4",
+    "width": 1080
+  },
+  "platforms": [
+    "facebook",
+    "threads"
+  ],
+  "posts": {
+    "facebook": {
+      "requestId": "3f9c59da-b64e-4f94-9f1d-21bd36aeaea7",
+      "text": "Vibe Coding 已經夠扯了，現在連 DevOps 都能用嘴巴做。\n\n設網域轉址、改 DNS、部署 Workers、建 D1、設 R2，以前都要自己一步一步來，現在它直接透過 API 幫我操作完，不是給我一篇教學叫我自己做。\n\n你最想叫 AI 幫你做哪一件 DevOps 的事？"
+    },
+    "threads": {
+      "requestId": "d536c689-8a70-45a3-91df-1cad34a10b74",
+      "text": "Vibe Coding 已經夠扯了，現在連 DevOps 都能用嘴巴做。\n\n設網域轉址、改 DNS、部署 Workers、建 D1、設 R2，以前都要自己一步一步來，現在它直接透過 API 幫我操作完，不是給我一篇教學叫我自己做。\n\n你最想叫 AI 幫你做哪一件 DevOps 的事？"
+    }
+  },
+  "publish_permitted": true,
+  "schedule": {
+    "date": "2026-12-06",
+    "time": "12:42",
+    "timezone": "Asia/Taipei"
+  },
+  "schema_version": 1,
+  "status": "ready_for_video_publisher",
+  "title": "Vibe Coding 連 DevOps 都能用嘴巴做"
+}

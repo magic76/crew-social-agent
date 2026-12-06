@@ -1,1 +1,40 @@
-{"created_date":"2026-12-06","id":"crew-video-2026-12-06-antigravity-swarm-reel","local_agent_note":"Antigravity /swarm 簡報式 Reel v2（29.26 秒、9:16、1080×1920，底部字幕已刪，配音 gemini-4-live＋Kore，六段動畫示意）。2026-12-06 00:53 立洋授權發佈 DevOps 與 Antigravity 兩支到 Threads 與 Facebook Reels；改截圖那支不要發。本篇不是產品文，不提 Koolo、不放產品連結、不佔產品提及額度；首則留言補原文出處連結。status=ready_for_video_publisher、publish_permitted=true、排程已到期，publisher 以 live 模式發佈。Facebook 與 Threads 正文相同。","media":{"alt_text":"一支直式短片：六段動畫示意，講 Google Antigravity 終端 agy 的預覽指令 /swarm——大任務拆開，組長分給助手同時動手，檢查的人看改動、跑測試、留言板上對進度，提醒每位助手都算獨立額度、用完會暫停，結尾問觀眾想平行趕工還是怕額度燒光。","duration_seconds":29.26,"fps":30,"height":1920,"path":"content/video-handoffs/assets/antigravity-swarm-reel-v2.mp4","public_url":"https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/video-handoffs/assets/antigravity-swarm-reel-v2.mp4","sha256":"828efb76c7aceb84de57a485a5fe5bfe68b60fbe127439bebade88601d5be1c1","size_bytes":2011851,"type":"video/mp4","width":1080},"platforms":["facebook","threads"],"posts":{"facebook":{"requestId":"15857d38-cef8-4a39-b2b7-f056d2ca0235","text":"跟 AI 做事最卡的，就是只能一個一個來。\n\nGoogle Antigravity 終端有個還在預覽的指令 /swarm，大任務拆開，組長分下去，助手同時動手，檢查的人在旁邊看改動、跑測試。只是每位助手都算獨立額度，用完會暫停。\n\n你比較想平行趕工，還是先怕額度一次燒光？"},"threads":{"requestId":"b65fb5bf-df2f-43a4-8689-710890e5c584","text":"跟 AI 做事最卡的，就是只能一個一個來。\n\nGoogle Antigravity 終端有個還在預覽的指令 /swarm，大任務拆開，組長分下去，助手同時動手，檢查的人在旁邊看改動、跑測試。只是每位助手都算獨立額度，用完會暫停。\n\n你比較想平行趕工，還是先怕額度一次燒光？"}},"publish_permitted":true,"schedule":{"date":"2026-12-06","time":"00:50","timezone":"Asia/Taipei"},"schema_version":1,"status":"ready_for_video_publisher","title":"Antigravity /swarm 平行助手"}
+{
+  "created_date": "2026-12-06",
+  "id": "crew-video-2026-12-06-antigravity-swarm-reel",
+  "local_agent_note": "Antigravity /swarm 簡報式 Reel v2（29.26 秒、9:16、1080×1920，底部字幕已刪，配音 gemini-4-live＋Kore，六段動畫示意）。2026-12-06 00:53 立洋授權發佈 DevOps 與 Antigravity 兩支到 Threads 與 Facebook Reels；改截圖那支不要發。本篇不是產品文，不提 Koolo、不放產品連結、不佔產品提及額度；首則留言補原文出處連結。status=ready_for_video_publisher、publish_permitted=true、排程已到期，publisher 以 live 模式發佈。Facebook 與 Threads 正文相同。",
+  "media": {
+    "alt_text": "一支直式短片：六段動畫示意，講 Google Antigravity 終端 agy 的預覽指令 /swarm——大任務拆開，組長分給助手同時動手，檢查的人看改動、跑測試、留言板上對進度，提醒每位助手都算獨立額度、用完會暫停，結尾問觀眾想平行趕工還是怕額度燒光。",
+    "duration_seconds": 29.26,
+    "fps": 30,
+    "height": 1920,
+    "path": "content/video-handoffs/assets/antigravity-swarm-reel-v2.mp4",
+    "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/video-handoffs/assets/antigravity-swarm-reel-v2.mp4",
+    "sha256": "828efb76c7aceb84de57a485a5fe5bfe68b60fbe127439bebade88601d5be1c1",
+    "size_bytes": 2011851,
+    "type": "video/mp4",
+    "width": 1080
+  },
+  "platforms": [
+    "facebook",
+    "threads"
+  ],
+  "posts": {
+    "facebook": {
+      "requestId": "15857d38-cef8-4a39-b2b7-f056d2ca0235",
+      "text": "跟 AI 做事最卡的，就是只能一個一個來。\n\nGoogle Antigravity 終端有個還在預覽的指令 /swarm，大任務拆開，組長分下去，助手同時動手，檢查的人在旁邊看改動、跑測試。只是每位助手都算獨立額度，用完會暫停。\n\n你比較想平行趕工，還是先怕額度一次燒光？"
+    },
+    "threads": {
+      "requestId": "b65fb5bf-df2f-43a4-8689-710890e5c584",
+      "text": "跟 AI 做事最卡的，就是只能一個一個來。\n\nGoogle Antigravity 終端有個還在預覽的指令 /swarm，大任務拆開，組長分下去，助手同時動手，檢查的人在旁邊看改動、跑測試。只是每位助手都算獨立額度，用完會暫停。\n\n你比較想平行趕工，還是先怕額度一次燒光？"
+    }
+  },
+  "publish_permitted": true,
+  "schedule": {
+    "date": "2026-12-06",
+    "time": "12:42",
+    "timezone": "Asia/Taipei"
+  },
+  "schema_version": 1,
+  "status": "ready_for_video_publisher",
+  "title": "Antigravity /swarm 平行助手"
+}
