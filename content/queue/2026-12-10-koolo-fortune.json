@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261210-koolo-fortune",
+  "created_date": "2026-12-07",
+  "title": "八字・生命靈數・印度星盤，一頁測",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-10",
+    "time": "21:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": {
+    "format": "jpeg",
+    "storage": "base64-utf8",
+    "path": "content/queue/assets/2026-12-10-koolo-fortune.jpg.base64",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "d4f761275e1ab5dec6e3ac88eef48752acc3aef11a92b93cfdd9592c08aae01c",
+    "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-12-10-koolo-fortune.jpg",
+    "alt": "Koolo 命盤頁實際截圖：同一頁可見「探索你的命盤」、建立新命盤，以及「免費測算・無須登入」；下方三張卡片分別是八字、塔羅生命靈數、印度星盤。卡片上方標題「八字・生命靈數・印度星盤，一頁測」，底部寫 koolo.app。是網站實截，不是假介面。"
+  },
+  "posts": {
+    "facebook": {
+      "text": "我這幾天在 Koolo 上改最多的，不是英文，是命盤。\n\n現在有一個命理區：八字、塔羅生命靈數、印度星盤放在同一頁。免費測算，不用登入。\n\n同一個生日，三種文化講出來的「你」，可能完全不一樣。\n\n你比較信哪一種：八字、星座，還是生命靈數？",
+      "requestId": "48c2328f-7a1a-4e42-a4e3-cc7e50821dc1"
+    },
+    "threads": {
+      "text": "我這幾天在 Koolo 上改最多的，不是英文，是命盤。\n\n現在有一個命理區：八字、塔羅生命靈數、印度星盤放在同一頁。免費測算，不用登入。\n\n同一個生日，三種文化講出來的「你」，可能完全不一樣。\n\n你比較信哪一種：八字、星座，還是生命靈數？",
+      "requestId": "03f8bc6a-1f4f-4cc0-a0aa-e98c99e7205b"
+    }
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "koolo.app",
+      "requestId": "962e2307-1c5b-4e0b-88d3-940a56f38fbb"
+    },
+    "threads": {
+      "text": "koolo.app",
+      "requestId": "3433017b-bb3d-49b4-a774-7aab7ed0c938"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-07 在 Grok Bot 聊天批准 12/10 五篇全部發佈（「好，都發吧」）。"
+  }
+}

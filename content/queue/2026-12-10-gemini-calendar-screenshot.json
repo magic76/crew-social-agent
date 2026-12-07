@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261210-gemini-calendar-screenshot",
+  "created_date": "2026-12-07",
+  "title": "截圖一張，行程自己進日曆",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-10",
+    "time": "10:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": {
+    "format": "jpeg",
+    "storage": "base64-utf8",
+    "path": "content/queue/assets/2026-12-10-gemini-calendar-screenshot.jpg.base64",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "fc45f86b5c585d868bea20bce9e86c4012f9f8d06308c647a72c3b19f3883b8b",
+    "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-12-10-gemini-calendar-screenshot.jpg",
+    "alt": "卡通懶人包：標題「截圖一張，行程自己進日曆」，六個步驟：打開 Gemini 並登入同一個 Google 日曆帳號、確認保留活動記錄已開啟、上傳截圖或照片、打 @Google 日曆新增這個活動、第一次連結 Google Workspace、建好後再檢查日期時間地點；底部「限制」框寫 Google 訊息裡的 Gemini 不能用日曆、已寄出的邀請信收不回來。插畫為示意圖，不是產品畫面。"
+  },
+  "references": [
+    {
+      "publisher": "LINEヤフー",
+      "url": "https://prtimes.jp/main/html/rd/p/000001869.000129774.html",
+      "published_date": "2026-12-03"
+    }
+  ],
+  "posts": {
+    "facebook": {
+      "text": "學校通知、喜帖、活動海報，我最怕的不是忘記，是懶得一個一個打進行事曆。\n\n日本 LINE 這週說要推「Calendar AI」：拍照或截圖，AI 幫你抓出日期，變成行程候選。\n\n台灣還用不到。但用 Gemini 現在就能做：\n\n1. 打開 Gemini App 或 gemini.google.com，登入你用 Google 日曆的那個帳號\n2. 確認「保留活動記錄」是開的（關掉就連不了日曆）\n3. 上傳那張截圖或照片\n4. 打「@Google 日曆 新增這個活動」\n5. 第一次會跳出要連結 Google Workspace，照畫面按\n6. 建好之後點進去，日期、時間、地點自己再看一眼\n\n最後一步不能省。AI 抓錯一個日期，比你自己忘記還麻煩。\n\n限制：Google 訊息裡的 Gemini 不能用日曆；已經寄給來賓的邀請信收不回來。\n\n你手機裡最常被截圖、最後卻沒記進行事曆的，是哪一種通知？",
+      "requestId": "32794eb4-c3a6-45f4-b137-427b20794944"
+    },
+    "threads": {
+      "text": "學校通知、喜帖、活動海報，我最怕的不是忘記，是懶得一個一個打進行事曆。\n\n日本 LINE 這週說要推「Calendar AI」：拍照或截圖，AI 幫你抓出日期，變成行程候選。\n\n台灣還用不到。但用 Gemini 現在就能做：\n\n1. 打開 Gemini App 或 gemini.google.com，登入你用 Google 日曆的那個帳號\n2. 確認「保留活動記錄」是開的（關掉就連不了日曆）\n3. 上傳那張截圖或照片\n4. 打「@Google 日曆 新增這個活動」\n5. 第一次會跳出要連結 Google Workspace，照畫面按\n6. 建好之後點進去，日期、時間、地點自己再看一眼\n\n最後一步不能省。AI 抓錯一個日期，比你自己忘記還麻煩。\n\n限制：Google 訊息裡的 Gemini 不能用日曆；已經寄給來賓的邀請信收不回來。\n\n你手機裡最常被截圖、最後卻沒記進行事曆的，是哪一種通知？",
+      "requestId": "1ee6871d-83da-4ab5-a99d-16a8a1a9745e"
+    }
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "來源：Google 官方說明 https://support.google.com/gemini/answer/15305236?hl=zh-Hant ／LINEヤフー新聞稿 https://prtimes.jp/main/html/rd/p/000001869.000129774.html",
+      "requestId": "4ef25410-dd36-457c-b53b-3c0c6aed2159"
+    },
+    "threads": {
+      "text": "來源：Google 官方說明 https://support.google.com/gemini/answer/15305236?hl=zh-Hant ／LINEヤフー新聞稿 https://prtimes.jp/main/html/rd/p/000001869.000129774.html",
+      "requestId": "b0553393-1f69-470b-8840-288adf978ef2"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-07 在 Grok Bot 聊天批准 12/10 五篇全部發佈（「好，都發吧」）。"
+  }
+}

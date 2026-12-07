@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261210-copilot-code-windows",
+  "created_date": "2026-12-07",
+  "title": "講一講，工具就做好了",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-10",
+    "time": "19:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": null,
+  "references": [
+    {
+      "publisher": "Windows Insider Blog",
+      "url": "https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for/",
+      "published_date": "2026-12-04"
+    }
+  ],
+  "posts": {
+    "facebook": {
+      "text": "微軟把「講一講就做出小工具」放進 Windows 了。\n\n微軟 12/4 公布 Copilot Code 預覽版：在 Windows 的 Copilot App 裡描述你要什麼，像是記帳儀表板、閱讀清單、把下載資料夾按月份整理的小程式，它就直接在你電腦上做出來，邊做邊給你看預覽。\n\n也可以丟 Excel、PDF 進去，例如把報價表變成報價計算機。\n\n我自己一直在跟 AI 搏鬥寫東西，看到這個的感覺是：門檻又低了一截。以前要先學怎麼開專案、裝環境，現在連這段都幫你包掉了。\n\n但做不做得出來，還是看你講不講得清楚自己要什麼。這點沒變。\n\n限制：目前只開放美國、加拿大的 Windows Insider，而且要有 Microsoft 365 Premium 或 Pro。台灣還不能用。\n\n如果現在可以叫電腦幫你做一個小工具，你第一個想做什麼？",
+      "requestId": "f15c28e5-6db8-4264-ba5f-c9d7844048b0"
+    },
+    "threads": {
+      "text": "微軟把「講一講就做出小工具」放進 Windows 了。\n\n微軟 12/4 公布 Copilot Code 預覽版：在 Windows 的 Copilot App 裡描述你要什麼，像是記帳儀表板、閱讀清單、把下載資料夾按月份整理的小程式，它就直接在你電腦上做出來，邊做邊給你看預覽。\n\n也可以丟 Excel、PDF 進去，例如把報價表變成報價計算機。\n\n我自己一直在跟 AI 搏鬥寫東西，看到這個的感覺是：門檻又低了一截。以前要先學怎麼開專案、裝環境，現在連這段都幫你包掉了。\n\n但做不做得出來，還是看你講不講得清楚自己要什麼。這點沒變。\n\n限制：目前只開放美國、加拿大的 Windows Insider，而且要有 Microsoft 365 Premium 或 Pro。台灣還不能用。\n\n如果現在可以叫電腦幫你做一個小工具，你第一個想做什麼？",
+      "requestId": "a0d0076c-48b3-4dcf-b9ab-afe266461c39"
+    }
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "來源：Windows Insider Blog https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for/",
+      "requestId": "acef8730-91a2-4acc-8ab5-a1e754ab2833"
+    },
+    "threads": {
+      "text": "來源：Windows Insider Blog https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for/",
+      "requestId": "55080bc3-a995-4bbd-8860-b66fda77f3c5"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-07 在 Grok Bot 聊天批准 12/10 五篇全部發佈（「好，都發吧」）。"
+  }
+}

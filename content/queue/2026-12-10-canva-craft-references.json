@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261210-canva-craft-references",
+  "created_date": "2026-12-07",
+  "title": "12 張參考圖，做出你家的商品圖",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-10",
+    "time": "14:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": {
+    "format": "jpeg",
+    "storage": "base64-utf8",
+    "path": "content/queue/assets/2026-12-10-canva-craft-references.jpg.base64",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "0c6562a7cc4cbfff0ca5e3d37b1b9e700af8f2bed7e2be46f817afaa033e40f8",
+    "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-12-10-canva-craft-references.jpg",
+    "alt": "卡通懶人包：標題「12 張參考圖，做出你家的商品圖」，五個步驟：打開 Canva 左邊找 Dream Lab、模型選 Craft、按輸入框的 + 上傳參考圖、提示詞寫清楚每張圖的用途、生成後用 Magic Layers 拆開文字和物件再改；底部「限制」框寫 logo 和商品上的小字還是要自己放大檢查。插畫為示意圖，不是產品畫面。"
+  },
+  "references": [
+    {
+      "publisher": "Canva",
+      "url": "https://www.canva.com/newsroom/news/canva-craft-image-references/",
+      "published_date": "2026-12-04"
+    }
+  ],
+  "posts": {
+    "facebook": {
+      "text": "做商品圖最煩的，是 AI 給你一個「很像，但不是你家」的杯子。\n\nCanva 這次更新了 Craft：一次可以丟最多 12 張參考圖，商品照、草圖、配色都行，它照你的東西來排版。\n\n1. 打開 Canva，左邊找 Dream Lab\n2. 模型選 Craft\n3. 按輸入框的「+」，上傳參考圖\n4. 提示詞寫清楚每張圖的用途，例如「保留第 1 張的商品，用第 2 張的配色，做一張 IG 貼文，標題寫週五上市」\n5. 生成後打開編輯，用 Magic Layers 把文字和物件拆開來改\n\n重點在第 4 步。沒講清楚哪張是商品、哪張只是參考風格，它就會自己猜。\n\n限制：logo、商品上的小字還是要自己放大檢查。\n\n小店或接案的朋友，你現在做一張商品宣傳圖大概要花多久？",
+      "requestId": "562f6c23-4c05-47ab-9302-6bf511361f08"
+    },
+    "threads": {
+      "text": "做商品圖最煩的，是 AI 給你一個「很像，但不是你家」的杯子。\n\nCanva 這次更新了 Craft：一次可以丟最多 12 張參考圖，商品照、草圖、配色都行，它照你的東西來排版。\n\n1. 打開 Canva，左邊找 Dream Lab\n2. 模型選 Craft\n3. 按輸入框的「+」，上傳參考圖\n4. 提示詞寫清楚每張圖的用途，例如「保留第 1 張的商品，用第 2 張的配色，做一張 IG 貼文，標題寫週五上市」\n5. 生成後打開編輯，用 Magic Layers 把文字和物件拆開來改\n\n重點在第 4 步。沒講清楚哪張是商品、哪張只是參考風格，它就會自己猜。\n\n限制：logo、商品上的小字還是要自己放大檢查。\n\n小店或接案的朋友，你現在做一張商品宣傳圖大概要花多久？",
+      "requestId": "b430c7f2-3f74-441d-8411-30877603ab5c"
+    }
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "來源：Canva 官方 newsroom https://www.canva.com/newsroom/news/canva-craft-image-references/",
+      "requestId": "a04b200d-6d36-467e-a888-9ff555cc6e86"
+    },
+    "threads": {
+      "text": "來源：Canva 官方 newsroom https://www.canva.com/newsroom/news/canva-craft-image-references/",
+      "requestId": "e1010b2d-488d-4fe5-ac00-90b2566256e8"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-07 在 Grok Bot 聊天批准 12/10 五篇全部發佈（「好，都發吧」）。"
+  }
+}

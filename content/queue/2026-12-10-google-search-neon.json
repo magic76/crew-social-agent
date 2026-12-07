@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261210-google-search-neon",
+  "created_date": "2026-12-07",
+  "title": "Google 搜尋也能換 AI 腦袋",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-10",
+    "time": "16:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": {
+    "format": "jpeg",
+    "storage": "base64-utf8",
+    "path": "content/queue/assets/2026-12-10-google-search-neon.jpg.base64",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "5fd4f2efc33ee8d0bfa036c41102188c3b7076e09e51b2679f95453836e4f4a5",
+    "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-12-10-google-search-neon.jpg",
+    "alt": "卡通懶人包：標題「Google 搜尋也能換 AI 腦袋」，四個步驟：打開 Google 搜尋、按搜尋框旁的 +、選 Neon 或 Carbon、選好後自動進 AI 模式直接問；底部「限制」框寫報導對象是 Pro／Ultra 用戶，台灣帳號是否出現相同選項以自己的畫面為準。插畫為示意圖，不是產品畫面。"
+  },
+  "references": [
+    {
+      "publisher": "9to5Google",
+      "url": "https://9to5google.com/2026/12/04/gemini-4-neon-now-available-for-ai-mode-in-google-search/",
+      "published_date": "2026-12-04"
+    }
+  ],
+  "posts": {
+    "facebook": {
+      "text": "Google 搜尋現在可以自己選要用哪一顆 AI 腦袋了。\n\n9to5Google 報導，Google 搜尋副總裁確認：AI 模式可以改用 Gemini 4 Neon，專門處理比較難、要查好幾步才查得完的問題。\n\n有付 Google AI Pro 或 Ultra 的人：\n1. 打開 Google 搜尋，手機或電腦都可以\n2. 按搜尋框旁的「+」\n3. 選 Neon（或更強的 Carbon）\n4. 選好會自動進到 AI 模式，直接問\n\n預設還是比較省的 Hydrogen。我的想法是：查餐廳、查天氣不用換；比價、排行程、整理一堆規定的時候，再切 Neon。\n\n限制：報導說的是 Pro／Ultra 用戶。台灣帳號有沒有出現一樣的選項，以你自己的畫面為準。\n\n你最近一次被搜尋搞到要開十個分頁，是在查什麼？",
+      "requestId": "dc992d3a-560b-4c8d-809a-4d28e3cf9ebc"
+    },
+    "threads": {
+      "text": "Google 搜尋現在可以自己選要用哪一顆 AI 腦袋了。\n\n9to5Google 報導，Google 搜尋副總裁確認：AI 模式可以改用 Gemini 4 Neon，專門處理比較難、要查好幾步才查得完的問題。\n\n有付 Google AI Pro 或 Ultra 的人：\n1. 打開 Google 搜尋，手機或電腦都可以\n2. 按搜尋框旁的「+」\n3. 選 Neon（或更強的 Carbon）\n4. 選好會自動進到 AI 模式，直接問\n\n預設還是比較省的 Hydrogen。我的想法是：查餐廳、查天氣不用換；比價、排行程、整理一堆規定的時候，再切 Neon。\n\n限制：報導說的是 Pro／Ultra 用戶。台灣帳號有沒有出現一樣的選項，以你自己的畫面為準。\n\n你最近一次被搜尋搞到要開十個分頁，是在查什麼？",
+      "requestId": "76af24ab-33ef-4ea6-ae94-cc4a27aa58c0"
+    }
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "來源：9to5Google 12/4 https://9to5google.com/2026/12/04/gemini-4-neon-now-available-for-ai-mode-in-google-search/",
+      "requestId": "16e489d8-59f7-45c9-beaf-1686c8c3d2f6"
+    },
+    "threads": {
+      "text": "來源：9to5Google 12/4 https://9to5google.com/2026/12/04/gemini-4-neon-now-available-for-ai-mode-in-google-search/",
+      "requestId": "96304654-e8ed-40f3-8723-9b90c2bed128"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-07 在 Grok Bot 聊天批准 12/10 五篇全部發佈（「好，都發吧」）。"
+  }
+}
