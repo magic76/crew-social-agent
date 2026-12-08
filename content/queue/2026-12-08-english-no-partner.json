@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261208-english-no-partner",
+  "created_date": "2026-12-08",
+  "title": "沒人陪，也能練口說",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-08",
+    "time": "19:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": {
+    "format": "jpeg",
+    "storage": "base64-utf8",
+    "path": "content/queue/assets/2026-12-08-english-no-partner.jpg.base64",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "9d84657e496ca72d59d7ee390ca6f3199f9488a43171670b958f94858cd1a9d7",
+    "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-12-08-english-no-partner.jpg",
+    "alt": "卡通懶人包：標題「沒人陪，也能練口說」，戴耳機的人對手機講話；四步驟：戴上耳機當成講電話、請 AI 當外國朋友問你今天過得怎麼樣、用語音直接回答不要先寫稿、請它整理 5 句卡住的話隔天再練；底部「限制」框。插畫為示意圖。"
+  },
+  "references": [
+    {
+      "publisher": "EF English First",
+      "url": "https://www.ef.com.tw/blog/language/difficulty_learning_english/",
+      "published_date": "2025-01-01"
+    }
+  ],
+  "posts": {
+    "facebook": {
+      "text": "想練英文口說，最現實的卡點常常不是單字不夠，是身邊根本沒人可以講。\n\n約不到語言交換，同事不想練習，跟家人講英文又覺得怪怪的。後來想通了，不一定要先找到人，可以先自己造一個「非講不可」的場合。\n\n1. 戴上耳機，當成在講電話，比較不會覺得自己在自言自語\n2. 複製這句給 AI：\n「你是我的外國朋友。先問我今天過得怎麼樣，等我講完再追問，一次只問一件事。不要糾正我，把我當朋友聊天就好。」\n3. 直接用語音回答，不要先在腦裡寫稿。卡詞就換簡單的句子，把話講完\n4. 聊約 5 分鐘，請它整理 5 句你剛剛想講、但卡住的話，換成比較自然的說法。隔天用這 5 句再聊一次\n\n我的結論：沒有使用環境，不必等到出國、或等到有伴才開始練。先有一個每天都能開口的對象，嘴巴才會真的動起來。\n\n（限制：AI 畢竟不是真人，有時會聊得很假；這招是先讓自己開口，不是取代真實對話。）\n\n你是比較苦惱沒人可以練，還是有對象了卻還是不敢開口？",
+      "requestId": "9d771946-f265-4481-96ed-6d338f949d31"
+    },
+    "threads": {
+      "text": "想練英文口說，最現實的卡點常常不是單字不夠，是身邊根本沒人可以講。\n\n約不到語言交換，同事不想練習，跟家人講英文又覺得怪怪的。後來想通了，不一定要先找到人，可以先自己造一個「非講不可」的場合。\n\n1. 戴上耳機，當成在講電話，比較不會覺得自己在自言自語\n2. 複製這句給 AI：\n「你是我的外國朋友。先問我今天過得怎麼樣，等我講完再追問，一次只問一件事。不要糾正我，把我當朋友聊天就好。」\n3. 直接用語音回答，不要先在腦裡寫稿。卡詞就換簡單的句子，把話講完\n4. 聊約 5 分鐘，請它整理 5 句你剛剛想講、但卡住的話，換成比較自然的說法。隔天用這 5 句再聊一次\n\n我的結論：沒有使用環境，不必等到出國、或等到有伴才開始練。先有一個每天都能開口的對象，嘴巴才會真的動起來。\n\n（限制：AI 畢竟不是真人，有時會聊得很假；這招是先讓自己開口，不是取代真實對話。）\n\n你是比較苦惱沒人可以練，還是有對象了卻還是不敢開口？",
+      "requestId": "545be72f-32b0-432a-bfcb-00ac42424dc4"
+    }
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "來源：\n《2025 EF 台灣外語學習與遊留學趨勢白皮書》（EF 委託 TVBS 民調中心）：51.6% 受訪者認為，學習語言最大的挑戰是「缺乏生活中實際使用環境」。\nhttps://www.ef.com.tw/blog/language/difficulty_learning_english/\n\n想直接用語音練這招，也可以用我在做的 Koolo，跟 AI 朋友用聊天的方式練：https://koolo.app",
+      "requestId": "03f8f3d9-bfb7-401d-b633-1fd1fdd562fa"
+    },
+    "threads": {
+      "text": "來源：\n《2025 EF 台灣外語學習與遊留學趨勢白皮書》（EF 委託 TVBS 民調中心）：51.6% 受訪者認為，學習語言最大的挑戰是「缺乏生活中實際使用環境」。\nhttps://www.ef.com.tw/blog/language/difficulty_learning_english/\n\n想直接用語音練這招，也可以用我在做的 Koolo，跟 AI 朋友用聊天的方式練：https://koolo.app",
+      "requestId": "1b2e3d1e-ec3c-4448-9122-2697af116d80"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-08 11:46 在 Grok Bot 聊天看過草稿後說「今天發」。"
+  }
+}
