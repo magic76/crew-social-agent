@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261211-second-ai-review",
+  "created_date": "2026-12-09",
+  "title": "找第二個 AI 挑錯",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-11",
+    "time": "16:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": {
+    "format": "jpeg",
+    "storage": "base64-utf8",
+    "path": "content/queue/assets/2026-12-11-second-ai-review.jpg.base64",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "2eb9574ff87174d7acee1d456f84167ca33fdbf686e2bc608045d4a4f8c1965c",
+    "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-12-11-second-ai-review.jpg",
+    "alt": "卡通懶人包：大標題「找第二個 AI 挑錯」，副標「讓 AI 寫程式更穩的三個時間點」；插畫是兩個機器人，一個在筆電前寫程式，一個拿放大鏡檢查一張有勾和叉的清單。三張編號步驟卡：1 動手前：把計畫貼給另一個 AI，問會出什麼問題。2 同錯第二次：別再叫原本那個改，換一個來看。3 說做完時：叫第二個 AI 對照需求一條一條驗。底部「限制」框寫「第二個 AI 也會錯，最後還是要自己看結果」。插畫為示意圖，不是產品畫面。"
+  },
+  "references": [
+    {
+      "publisher": "The GitHub Blog",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "published_date": "2026-12-07"
+    }
+  ],
+  "posts": {
+    "facebook": {
+      "text": "我現在讓 AI 寫程式，最有用的一招不是叫它寫好一點，是找另一個 AI 來挑它的錯。\n\n這週剛好兩家都把這招做成功能了：\n・Claude Code 出了「顧問」：指定另一個模型當顧問，在關鍵時刻自動請它看一眼\n・GitHub Copilot 的 Fusion 正式開放：便宜的模型先寫，再交給別的模型打分、挑錯\n\n我覺得最值得學的是那三個時間點，沒有這些工具也能照做：\n1. 動手之前，把它的計畫貼給另一個 AI，問「這樣做會出什麼問題」\n2. 同一個錯誤出現第二次，就不要再叫原本那個改了，換一個來看\n3. 它說「做完了」的時候，叫第二個 AI 對照需求一條一條驗\n\n我自己現在是讓 ChatGPT 寫，build 失敗就讓另一個 AI 讀錯誤訊息丟回去給它，CI 沒過就不算完成。少了這一關，它很常信心滿滿交出壞掉的東西。\n\n不寫程式的人也可以用這招，寫企劃、看合約，一樣可以找第二個意見。\n\n你有讓兩個 AI 互相挑錯過嗎？哪個組合最好用？",
+      "requestId": "190086fb-1707-4314-b31c-44ec84cc0c3e"
+    },
+    "threads": {
+      "text": "我現在讓 AI 寫程式，最有用的一招不是叫它寫好一點，是找另一個 AI 來挑它的錯。\n\n這週剛好兩家都把這招做成功能了：\n・Claude Code 出了「顧問」：指定另一個模型當顧問，在關鍵時刻自動請它看一眼\n・GitHub Copilot 的 Fusion 正式開放：便宜的模型先寫，再交給別的模型打分、挑錯\n\n我覺得最值得學的是那三個時間點，沒有這些工具也能照做：\n1. 動手之前，把它的計畫貼給另一個 AI，問「這樣做會出什麼問題」\n2. 同一個錯誤出現第二次，就不要再叫原本那個改了，換一個來看\n3. 它說「做完了」的時候，叫第二個 AI 對照需求一條一條驗\n\n我自己現在是讓 ChatGPT 寫，build 失敗就讓另一個 AI 讀錯誤訊息丟回去給它，CI 沒過就不算完成。少了這一關，它很常信心滿滿交出壞掉的東西。\n\n不寫程式的人也可以用這招，寫企劃、看合約，一樣可以找第二個意見。\n\n你有讓兩個 AI 互相挑錯過嗎？哪個組合最好用？",
+      "requestId": "8b28a23d-ba1a-4a5d-b6af-0e70f1eb78a6"
+    }
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "來源：Claude Code CHANGELOG https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md ，以及 GitHub 官方部落格 Copilot Fusion 正式版公告 https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "requestId": "d4dca091-26b0-4ca2-8dcd-0e8d6aebff50"
+    },
+    "threads": {
+      "text": "來源：Claude Code CHANGELOG https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md ，以及 GitHub 官方部落格 Copilot Fusion 正式版公告 https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "requestId": "6e51a4d1-5a2e-4a07-b2d3-0c94f670bf24"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-09 在 Grok Bot 聊天回覆「234」，選發當日草稿第 2、3、4 篇（第 3 篇為本篇，Threads＋FB 粉專 Crew Lab - SI研究社，12/11 16:00）；08:29 確認本篇【請確認】句子（「2. 符合」）。"
+  }
+}
