@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261211-meet-chinese-notes",
+  "created_date": "2026-12-09",
+  "title": "Meet 中文自動筆記",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-11",
+    "time": "12:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": null,
+  "references": [
+    {
+      "publisher": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/12/take-notes-for-me-and-meeting-transcripts-in-Google-Meet-expand-to-25-languages.html",
+      "published_date": "2026-12-08"
+    }
+  ],
+  "posts": {
+    "facebook": {
+      "text": "開會最累的不是開會，是開完還要整理筆記。\n\nGoogle Meet 的「幫我做筆記」，以前只支援 8 種語言，沒有中文。12/8 開始加進了繁體中文。\n\n怎麼用：\n1. 開會前到 Google 日曆或 Meet 的設定，把會議語言選成中文（繁體）\n2. 開會時按「幫我做筆記」\n3. 會後會整理出摘要、待辦事項和逐字稿\n\n先知道這幾件事：\n・個人帳號要有 Google AI Pro 或 Ultra；公司帳號要看方案，還有管理員有沒有開\n・一場會只能選一種語言\n・中文目前只有標準長度的筆記，沒有短版重點，也沒有加長版\n・官方說最多 15 天陸續開放，今天還沒看到很正常\n\n我有付 Google AI Pro，不過平常很少用 Meet 開會，這次倒是想試試看。\n台灣開會常常中英夾雜，它聽不聽得懂，我滿好奇的。\n\n你們公司開會，筆記都是誰在做？",
+      "requestId": "8210a566-769c-43d8-a093-38e6ded55f95"
+    },
+    "threads": {
+      "text": "開會最累的不是開會，是開完還要整理筆記。\n\nGoogle Meet 的「幫我做筆記」，以前只支援 8 種語言，沒有中文。12/8 開始加進了繁體中文。\n\n怎麼用：\n1. 開會前到 Google 日曆或 Meet 的設定，把會議語言選成中文（繁體）\n2. 開會時按「幫我做筆記」\n3. 會後會整理出摘要、待辦事項和逐字稿\n\n先知道這幾件事：\n・個人帳號要有 Google AI Pro 或 Ultra；公司帳號要看方案，還有管理員有沒有開\n・一場會只能選一種語言\n・中文目前只有標準長度的筆記，沒有短版重點，也沒有加長版\n・官方說最多 15 天陸續開放，今天還沒看到很正常\n\n我有付 Google AI Pro，不過平常很少用 Meet 開會，這次倒是想試試看。\n台灣開會常常中英夾雜，它聽不聽得懂，我滿好奇的。\n\n你們公司開會，筆記都是誰在做？",
+      "requestId": "33f0610d-5cbe-42f5-9edc-078927b84c13"
+    }
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "來源：Google Workspace 官方公告 https://workspaceupdates.googleblog.com/2026/12/take-notes-for-me-and-meeting-transcripts-in-Google-Meet-expand-to-25-languages.html",
+      "requestId": "f12a5db3-2012-43cd-86eb-a9fe9beb74ba"
+    },
+    "threads": {
+      "text": "來源：Google Workspace 官方公告 https://workspaceupdates.googleblog.com/2026/12/take-notes-for-me-and-meeting-transcripts-in-Google-Meet-expand-to-25-languages.html",
+      "requestId": "a5168450-24c6-4c3d-97f6-456a77598ad2"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-09 在 Grok Bot 聊天回覆「234」，選發當日草稿第 2、3、4 篇（第 2 篇為本篇，Threads＋FB 粉專 Crew Lab - SI研究社，12/11 12:00）。"
+  }
+}
