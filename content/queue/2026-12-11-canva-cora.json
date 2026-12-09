@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261211-canva-cora",
+  "created_date": "2026-12-09",
+  "title": "Canva 新 AI 助手 Cora",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-11",
+    "time": "19:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": null,
+  "references": [
+    {
+      "publisher": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "published_date": "2026-12-08"
+    }
+  ],
+  "posts": {
+    "facebook": {
+      "text": "Canva 才剛裁掉 22% 的員工，12/8 就推出新的 AI 助手 Cora。\n\nTechCrunch 報導，Cora 可以在同一個對話裡做海報、網站、簡報、表格和圖表，這週開始開放給免費和付費用戶。\n\n比起功能，我覺得有兩件事更有意思：\n1. 它改用 Canva 自己的模型，Canva 說成本可以少 90%。之前那一版 AI 一用就爆量，成本衝太高，還暫停過部分功能。\n2. 他們刻意把範本放到更顯眼的地方，AI 助手放在旁邊，就是怕大家用 AI 做出來的東西都長一樣。\n\n連 Canva 都在怕被 ChatGPT、Gemini 這種什麼都能做的 AI 搶走客人。對我們這些用的人來說，工具只會越來越便宜。\n真正要擔心的，是做出來的東西長得都一樣。\n\n你現在做海報、簡報，還會先打開 Canva 嗎？",
+      "requestId": "153b247e-975c-4d4b-a51d-58f33f995612"
+    },
+    "threads": {
+      "text": "Canva 才剛裁掉 22% 的員工，12/8 就推出新的 AI 助手 Cora。\n\nTechCrunch 報導，Cora 可以在同一個對話裡做海報、網站、簡報、表格和圖表，這週開始開放給免費和付費用戶。\n\n比起功能，我覺得有兩件事更有意思：\n1. 它改用 Canva 自己的模型，Canva 說成本可以少 90%。之前那一版 AI 一用就爆量，成本衝太高，還暫停過部分功能。\n2. 他們刻意把範本放到更顯眼的地方，AI 助手放在旁邊，就是怕大家用 AI 做出來的東西都長一樣。\n\n連 Canva 都在怕被 ChatGPT、Gemini 這種什麼都能做的 AI 搶走客人。對我們這些用的人來說，工具只會越來越便宜。\n真正要擔心的，是做出來的東西長得都一樣。\n\n你現在做海報、簡報，還會先打開 Canva 嗎？",
+      "requestId": "79e55e38-ff21-4a1f-9512-4cf7fcd881b2"
+    }
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "來源：TechCrunch https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "requestId": "94be916d-cba6-46cf-b818-ceb974fe695a"
+    },
+    "threads": {
+      "text": "來源：TechCrunch https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "requestId": "7c8e1622-0b6e-4b54-b3ff-d76a55e3ff40"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-09 在 Grok Bot 聊天回覆「234」，選發當日草稿第 2、3、4 篇（第 4 篇為本篇，Threads＋FB 粉專 Crew Lab - SI研究社，12/11 19:00）。"
+  }
+}
