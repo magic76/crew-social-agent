@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261212-gemini-minis",
+  "created_date": "2026-12-10",
+  "title": "Google 讓 AI 當你的同事：Gemini agent 和 minis",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-12",
+    "time": "19:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": null,
+  "references": [
+    {
+      "publisher": "Google 官方部落格",
+      "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+      "published_date": "2026-12-09"
+    },
+    {
+      "publisher": "Google Workspace Blog",
+      "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+      "published_date": "2026-12-09"
+    }
+  ],
+  "posts": {
+    "facebook": {
+      "text": "Google 開始讓 AI 當你的同事了，還幫它們做了可愛的造型。\n\n12/9 Google 把 Gemini agent 放進 Gmail、文件、試算表這些 Workspace 工具，還推出一種叫「minis」的小幫手。它們長得像一團一團彩色的小東西，各自負責一件固定的事，例如整理追蹤表、跟進團隊進度這種重複的協調工作。不用寫程式就能設定。\n\n最大的差別是：你不用再一步一步下指令。丟一個目標給它，它自己跨 App 做完，要寄出去之前會先問你。你關掉電腦，它也繼續跑。\n\n我的看法是，工具會越來越像這樣，差別在你有沒有把自己的工作流程想清楚。流程講不清楚，再聰明的 mini 也只會幫你亂得更快。\n\n目前只給企業的 Workspace 商業方案用，個人帳號還沒有。\n\n如果公司給你一隻 mini，你第一件想丟給它的雜事是什麼？",
+      "requestId": "498bcfbf-6c89-4fc4-adf3-14a7693e4e5e"
+    },
+    "threads": {
+      "text": "Google 開始讓 AI 當你的同事了，還幫它們做了可愛的造型。\n\n12/9 Google 把 Gemini agent 放進 Gmail、文件、試算表這些 Workspace 工具，還推出一種叫「minis」的小幫手。它們長得像一團一團彩色的小東西，各自負責一件固定的事，例如整理追蹤表、跟進團隊進度這種重複的協調工作。不用寫程式就能設定。\n\n最大的差別是：你不用再一步一步下指令。丟一個目標給它，它自己跨 App 做完，要寄出去之前會先問你。你關掉電腦，它也繼續跑。\n\n我的看法是，工具會越來越像這樣，差別在你有沒有把自己的工作流程想清楚。流程講不清楚，再聰明的 mini 也只會幫你亂得更快。\n\n目前只給企業的 Workspace 商業方案用，個人帳號還沒有。\n\n如果公司給你一隻 mini，你第一件想丟給它的雜事是什麼？",
+      "requestId": "1bd3ed4e-369c-40c1-8a5a-308f1c326c90"
+    }
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "來源：Google 官方 https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/ ；Workspace 部落格 https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+      "requestId": "8679e1e3-31f4-4b23-9b26-62897e067fc0"
+    },
+    "threads": {
+      "text": "來源：Google 官方 https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/ ；Workspace 部落格 https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+      "requestId": "078389d6-0a80-42b4-98e3-a45d561ab4c9"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-10 08:54 在 Grok Bot 聊天回覆「全都發」，批准當日 4 篇草稿全部發佈（本篇為第 4 篇，Threads＋FB 粉專 Crew Lab - SI研究社，12/12 19:00）。"
+  }
+}
