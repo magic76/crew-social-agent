@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261212-nano-banana-3-edit",
+  "created_date": "2026-12-10",
+  "title": "Nano Banana 3：圈一個東西，只改它",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-12",
+    "time": "16:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": {
+    "format": "jpeg",
+    "storage": "base64-utf8",
+    "path": "content/queue/assets/2026-12-12-nano-banana-3-edit.jpg.base64",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "a8df117313497d6a3485cee33fa86a3f7deefe54adc9a338f86e7a54455c9351",
+    "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-12-12-nano-banana-3-edit.jpg",
+    "alt": "卡通懶人包：大標題「只改一個，其他不動」，副標「Nano Banana 3 改圖技巧」；插畫是一張旅遊海報，只有標題被圈起來換成「夏季旅行」，風景沒變。四張編號步驟卡：1 指出來：點一下、圈一下，或打字說要改哪個。2 講清楚：顏色給色碼，字型講名稱。3 透明背景：做貼圖、icon 叫它背景改透明。4 拆圖層：太複雜就拆成背景、物件、文字三層。底部「限制」框寫「各產品功能不同，圖片都有 SynthID 浮水印」。插畫為示意圖，不是產品畫面。"
+  },
+  "references": [
+    {
+      "publisher": "Google 官方部落格",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "published_date": "2026-12-08"
+    },
+    {
+      "publisher": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+      "published_date": "2026-12-08"
+    }
+  ],
+  "posts": {
+    "facebook": {
+      "text": "AI 做圖最讓我崩潰的不是畫不好，是「只改一個字」結果整張重畫。\n\nGoogle 12/8 出的 Nano Banana 3，主打的就是這件事：圈一個東西，只改它，其他不動。\n\n在 Gemini App 可以這樣用：\n1. 上傳圖片，或先叫它畫一張\n2. 點一下、圈一下（要看介面有沒有這個功能），或直接打字講你要改哪個，例如「左邊那個杯子」\n3. 講要怎麼改：換顏色可以直接給色碼，換字型可以直接講字型名稱\n4. 要做貼圖或 icon，就叫它「背景改透明」\n5. 圖太複雜，就叫它拆成背景、物件、文字三層，一層一層改\n\n做海報改標題、商品圖換顏色，這種本來要開修圖軟體的小事，現在講一句話就好。至少我做貼文配圖可以少吵幾次架。\n\n官方說各產品能用的功能不一樣，Gemini App 的新編輯器 Google 說還在做。產出的圖都會有 SynthID 浮水印。\n\n你最常叫 AI 改圖，都在改什麼？",
+      "requestId": "0e4aeee4-66a1-4fc7-838a-b8a63cd05eb3"
+    },
+    "threads": {
+      "text": "AI 做圖最讓我崩潰的不是畫不好，是「只改一個字」結果整張重畫。\n\nGoogle 12/8 出的 Nano Banana 3，主打的就是這件事：圈一個東西，只改它，其他不動。\n\n在 Gemini App 可以這樣用：\n1. 上傳圖片，或先叫它畫一張\n2. 點一下、圈一下（要看介面有沒有這個功能），或直接打字講你要改哪個，例如「左邊那個杯子」\n3. 講要怎麼改：換顏色可以直接給色碼，換字型可以直接講字型名稱\n4. 要做貼圖或 icon，就叫它「背景改透明」\n5. 圖太複雜，就叫它拆成背景、物件、文字三層，一層一層改\n\n做海報改標題、商品圖換顏色，這種本來要開修圖軟體的小事，現在講一句話就好。至少我做貼文配圖可以少吵幾次架。\n\n官方說各產品能用的功能不一樣，Gemini App 的新編輯器 Google 說還在做。產出的圖都會有 SynthID 浮水印。\n\n你最常叫 AI 改圖，都在改什麼？",
+      "requestId": "905f6fa9-877d-4533-a4d8-87c02bb1a62b"
+    }
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "來源：Google 官方 https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/ ；TechCrunch https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+      "requestId": "c56b976e-1262-4ad4-82f9-05e6b4f3722c"
+    },
+    "threads": {
+      "text": "來源：Google 官方 https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/ ；TechCrunch https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+      "requestId": "2754364d-1ada-4353-8d48-537db62d1699"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-10 08:54 在 Grok Bot 聊天回覆「全都發」，批准當日 4 篇草稿全部發佈（本篇為第 3 篇，Threads＋FB 粉專 Crew Lab - SI研究社，12/12 16:00）。"
+  }
+}

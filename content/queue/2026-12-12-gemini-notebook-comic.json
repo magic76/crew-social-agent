@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261212-gemini-notebook-comic",
+  "created_date": "2026-12-10",
+  "title": "Gemini Notebook 把筆記畫成漫畫",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-12",
+    "time": "10:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": {
+    "format": "jpeg",
+    "storage": "base64-utf8",
+    "path": "content/queue/assets/2026-12-12-gemini-notebook-comic.jpg.base64",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "f3b4f235e8fa9698bb0bf1379b5223468e9e4aa3da1fe74fb102c932bec8f5e3",
+    "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-12-12-gemini-notebook-comic.jpg",
+    "alt": "卡通懶人包：大標題「筆記秒變漫畫」，副標「Gemini Notebook 新功能」；插畫是一疊文件經過箭頭變成一本打開的四格漫畫書。四張編號步驟卡：1 丟資料：開一個筆記本，把資料丟進去。2 點漫畫：在右邊 Studio 欄點「漫畫」。3 選設定：選畫風、語言、格式、長度。4 再修改：不滿意就按「修改」說哪裡要改。底部「限制」框寫「目前只給 Google AI Pro、Ultra 用戶，免費版還沒開放」。插畫為示意圖，不是產品畫面。"
+  },
+  "references": [
+    {
+      "publisher": "Google 官方部落格",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/comic/",
+      "published_date": "2026-12-08"
+    }
+  ],
+  "posts": {
+    "facebook": {
+      "text": "以前讀書最想要的，是把課本變成漫畫。現在 Google 真的做了。\n\nGemini Notebook（就是之前的 NotebookLM）12/8 加了「漫畫」功能。你丟進去的筆記、資料，它會畫成一頁一頁的漫畫。用的是 Google 同一天推出的新圖片模型 Nano Banana 3。\n\n怎麼用：\n1. 打開 Gemini Notebook，網頁或手機 App 都可以\n2. 開一個筆記本（舊的也行），把資料丟進去\n3. 在右邊的 Studio 欄點「漫畫」\n4. 選畫風、語言、格式、長度，然後等它畫\n5. 不滿意就打開漫畫按「修改」，跟它說哪裡要改\n手機直著拿，可以一頁一頁往下滑\n\n我想到的用法不是拿來玩，是拿來解釋東西。公司流程、新人訓練這種沒人想看的文件，畫成漫畫至少會有人翻完。\n\n目前只開放給 Google AI Pro、Ultra 付費用戶，免費版官方說之後才有，沒講日期。我有 AI Pro，但還沒試，試完再來回報。\n\n你手上哪一份文件最需要被畫成漫畫？",
+      "requestId": "bf9b9499-d0f8-493e-9c98-8250f6a14e22"
+    },
+    "threads": {
+      "text": "以前讀書最想要的，是把課本變成漫畫。現在 Google 真的做了。\n\nGemini Notebook（就是之前的 NotebookLM）12/8 加了「漫畫」功能。你丟進去的筆記、資料，它會畫成一頁一頁的漫畫。用的是 Google 同一天推出的新圖片模型 Nano Banana 3。\n\n怎麼用：\n1. 打開 Gemini Notebook，網頁或手機 App 都可以\n2. 開一個筆記本（舊的也行），把資料丟進去\n3. 在右邊的 Studio 欄點「漫畫」\n4. 選畫風、語言、格式、長度，然後等它畫\n5. 不滿意就打開漫畫按「修改」，跟它說哪裡要改\n手機直著拿，可以一頁一頁往下滑\n\n我想到的用法不是拿來玩，是拿來解釋東西。公司流程、新人訓練這種沒人想看的文件，畫成漫畫至少會有人翻完。\n\n目前只開放給 Google AI Pro、Ultra 付費用戶，免費版官方說之後才有，沒講日期。我有 AI Pro，但還沒試，試完再來回報。\n\n你手上哪一份文件最需要被畫成漫畫？",
+      "requestId": "e4a5bf35-a2fb-4c41-802b-4406b05e5e12"
+    }
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "來源：Google 官方 https://blog.google/innovation-and-ai/products/gemini-notebook/comic/",
+      "requestId": "7bd3ed45-74c3-446e-a59a-1da140ef09e2"
+    },
+    "threads": {
+      "text": "來源：Google 官方 https://blog.google/innovation-and-ai/products/gemini-notebook/comic/",
+      "requestId": "bb0122bc-292a-4843-9fb9-bc49694c5bcf"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-10 08:54 在 Grok Bot 聊天回覆「全都發」，批准當日 4 篇草稿全部發佈（本篇為第 1 篇，Threads＋FB 粉專 Crew Lab - SI研究社，12/12 10:00）。"
+  }
+}

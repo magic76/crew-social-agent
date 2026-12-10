@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261212-chatgpt-memory-museum",
+  "created_date": "2026-12-10",
+  "title": "玩完博物館，順手整理 ChatGPT 的記憶",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-12",
+    "time": "14:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": {
+    "format": "jpeg",
+    "storage": "base64-utf8",
+    "path": "content/queue/assets/2026-12-12-chatgpt-memory-museum.jpg.base64",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "44f5736075591ecf8690d22fa33e2cf82ce7ea2d7613517417f9c4e8157238d6",
+    "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-12-12-chatgpt-memory-museum.jpg",
+    "alt": "卡通懶人包：大標題「ChatGPT 記得你什麼？」，副標「玩完博物館，順手整理記憶」；插畫是一間小博物館，展品上貼著「過期」標籤。四張編號步驟卡：1 先看看：設定 → 個人化 → 記憶。2 刪過時：舊工作、放棄的計畫直接刪。3 改錯的：在記憶摘要裡改，或選不要再提到。4 臨時聊天：無關的事開臨時聊天，不會被記。底部「限制」框寫「不同方案、地區看到的選項會不一樣」。插畫為示意圖，不是產品畫面。"
+  },
+  "posts": {
+    "facebook": {
+      "text": "這兩天 Threads 很多人在玩「根據你對我的了解，填滿這間博物館」，看 ChatGPT 把自己想成什麼樣的人。\n\n好玩歸好玩，我比較在意另一件事：它記得的東西，會偷偷影響它平常給你的答案。\n\n如果你拿 ChatGPT 工作，玩完順便做這幾步：\n1. 到「設定 → 個人化 → 記憶」，看它到底存了什麼\n2. 過時的直接刪，像舊工作、早就放棄的計畫\n3. 寫錯的就在記憶摘要裡改，或選「不要再提到」\n4. 只想問跟平常無關的事，就開「臨時聊天」，這種對話不會被記\n5. 懶得點設定，直接問它：「你記得我哪些事？」\n\n我自己開好幾個對話分別做不同的事，最怕 A 案的設定跑去影響 B 案。整理一次，回答會乾淨很多。\n\n官方也說了，不同方案、不同地區看到的選項會不太一樣。\n\n你的博物館裡，哪一件展品讓你嚇一跳？",
+      "requestId": "047d1f04-bce3-4e8c-92f7-455d169611a5"
+    },
+    "threads": {
+      "text": "這兩天 Threads 很多人在玩「根據你對我的了解，填滿這間博物館」，看 ChatGPT 把自己想成什麼樣的人。\n\n好玩歸好玩，我比較在意另一件事：它記得的東西，會偷偷影響它平常給你的答案。\n\n如果你拿 ChatGPT 工作，玩完順便做這幾步：\n1. 到「設定 → 個人化 → 記憶」，看它到底存了什麼\n2. 過時的直接刪，像舊工作、早就放棄的計畫\n3. 寫錯的就在記憶摘要裡改，或選「不要再提到」\n4. 只想問跟平常無關的事，就開「臨時聊天」，這種對話不會被記\n5. 懶得點設定，直接問它：「你記得我哪些事？」\n\n我自己開好幾個對話分別做不同的事，最怕 A 案的設定跑去影響 B 案。整理一次，回答會乾淨很多。\n\n官方也說了，不同方案、不同地區看到的選項會不太一樣。\n\n你的博物館裡，哪一件展品讓你嚇一跳？",
+      "requestId": "edaa3b02-85a5-4119-8c8e-d6061849c740"
+    }
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "來源：OpenAI 說明 https://help.openai.com/en/articles/8590148-memory-in-chatgpt",
+      "requestId": "daa8b575-377d-417c-b28e-2687eafe2fdb"
+    },
+    "threads": {
+      "text": "來源：OpenAI 說明 https://help.openai.com/en/articles/8590148-memory-in-chatgpt",
+      "requestId": "945b7c4a-f644-412f-8e9c-b62a6c282340"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-10 08:54 在 Grok Bot 聊天回覆「全都發」，批准當日 4 篇草稿全部發佈（本篇為第 2 篇，Threads＋FB 粉專 Crew Lab - SI研究社，12/12 14:00）。"
+  }
+}
