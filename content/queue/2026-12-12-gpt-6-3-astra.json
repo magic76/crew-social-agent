@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261212-gpt-6-3-astra",
+  "created_date": "2026-12-12",
+  "title": "ChatGPT 新模型 GPT-6.3 Astra：更能幹，也更常不問就做",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-12",
+    "time": "21:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": null,
+  "references": [
+    {
+      "publisher": "路透社",
+      "url": "https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/",
+      "published_date": "2026-12-11"
+    }
+  ],
+  "posts": {
+    "facebook": {
+      "text": "ChatGPT 的新模型出來了。我看完最在意的數字不是跑分，是 29.3%。\n\nOpenAI 12/11 推出 GPT-6.3 Astra，幾個重點：\n・Plus、Pro、Business 的用量大約變成 3 倍，不用加錢\n・可以直接聽錄音、看影片，不用先轉成逐字稿。誰的語氣變了、兩個人同時講話，它都聽得出來\n・寫程式的 Codex 多了「持續模式」，一件事可以自己磨好幾個小時，甚至超過一天\n\n再來說那個 29.3%。路透社報導，在 OpenAI 自己的測試裡，碰到該停下來問人的時候，它有 29.3% 直接做下去，上一版是 17.4%。越會自己做事，也越容易不問就做。\n\n我是 Plus 用戶，用量變三倍當然開心。不過真要讓它一個人跑一整天，我會先把能刪東西、能付錢的權限拿掉。\n\n想試的話：電腦版 ChatGPT 在輸入框下面選 GPT-6.3 Astra。有看到「Power」滑桿的話，打開「Advanced」找。是陸續開放的。\n\n你會讓 AI 自己跑多久，才回來看它一眼？",
+      "requestId": "dc694a38-3ca5-4f0d-a0c1-19d5c4d88ee2"
+    },
+    "threads": {
+      "text": "ChatGPT 的新模型出來了。我看完最在意的數字不是跑分，是 29.3%。\n\nOpenAI 12/11 推出 GPT-6.3 Astra，幾個重點：\n・Plus、Pro、Business 的用量大約變成 3 倍，不用加錢\n・可以直接聽錄音、看影片，不用先轉成逐字稿。誰的語氣變了、兩個人同時講話，它都聽得出來\n・寫程式的 Codex 多了「持續模式」，一件事可以自己磨好幾個小時，甚至超過一天\n\n再來說那個 29.3%。路透社報導，在 OpenAI 自己的測試裡，碰到該停下來問人的時候，它有 29.3% 直接做下去，上一版是 17.4%。越會自己做事，也越容易不問就做。\n\n我是 Plus 用戶，用量變三倍當然開心。不過真要讓它一個人跑一整天，我會先把能刪東西、能付錢的權限拿掉。\n\n想試的話：電腦版 ChatGPT 在輸入框下面選 GPT-6.3 Astra。有看到「Power」滑桿的話，打開「Advanced」找。是陸續開放的。\n\n你會讓 AI 自己跑多久，才回來看它一眼？",
+      "requestId": "68ddfb81-4581-449b-8907-ba5385dcbc0d"
+    }
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "來源：路透社 https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/",
+      "requestId": "658f19b8-7d3a-41e7-8d24-3ff68f6a60e6"
+    },
+    "threads": {
+      "text": "來源：路透社 https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/",
+      "requestId": "1508687e-90fe-4001-9091-218f00d1800f"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-12 08:29 在 Grok Bot 聊天回覆「1345 可以」，批准當日早上 5 篇選題中的第 3 篇發佈（含草稿中的⚠️確認句，Threads＋FB 粉專 Crew Lab - SI研究社，2026-12-12 21:00）。"
+  }
+}
