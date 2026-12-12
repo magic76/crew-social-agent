@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261213-siri-chinese-ai-update",
+  "created_date": "2026-12-12",
+  "title": "中文版 Siri AI 快來了，更新前先做 3 件事",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-13",
+    "time": "19:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": {
+    "format": "jpeg",
+    "storage": "base64-utf8",
+    "path": "content/queue/assets/2026-12-13-siri-chinese-ai-update.jpg.base64",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "daa4123a7e7b6c5a003fe580d149306687c286479bfed0b68bc7a6a5f5346a22",
+    "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-12-13-siri-chinese-ai-update.jpg",
+    "alt": "卡通懶人包：標題「Siri 終於會講中文 AI 了」。「更新前 3 件事」：看手機型號（iPhone 15 Pro 以後）、先備份、到設定打開 Apple Intelligence 並把裝置與 Siri 語言設成繁體中文。底部「每日額度」框：多步驟指令、部分 AI 修圖等雲端功能有每日額度，iCloud+ 方案越大額度越多。插畫為示意圖，不是產品畫面。"
+  },
+  "references": [
+    {
+      "publisher": "蘋果仁",
+      "url": "https://applealmond.com/posts/334946",
+      "published_date": "2026-12-08"
+    }
+  ],
+  "posts": {
+    "facebook": {
+      "text": "等了很久的中文版 Siri AI，應該下週就會到你的 iPhone 了。\n\n蘋果 12/8 釋出 iOS 27.3 候選版，新版 Siri AI 加入了繁體中文。正式版還沒推，不過候選版通常就是最後一版。\n\n它跟舊 Siri 差在哪？看得懂你螢幕上的東西，可以跨 App 找資料（訊息、郵件、行事曆、備忘錄），還能直接動手，例如排好時間再傳訊息，或幫你關掉重複的分頁。\n\n更新前先做三件事：\n1. 看手機型號：iPhone 15 Pro、15 Pro Max、iPhone 16 系列以後才有。舊手機還是拿得到 Safari 深色網頁這類更新\n2. 先備份\n3. 更新完到「設定」打開 Apple Intelligence，裝置語言和 Siri 語言都設成繁體中文\n\n先說一點：多步驟指令、部分 AI 修圖這些雲端功能，開始有每日額度了。iCloud+ 方案越大，額度越多。\n\n我最想試的是「把剛剛那封信裡的時間排進行事曆」，看它是不是真的一句話就搞定。\n\n正式版出來，你第一句想叫 Siri 幫你做什麼？",
+      "requestId": "4eb89762-2434-4dca-9423-92b9d3371082"
+    },
+    "threads": {
+      "text": "等了很久的中文版 Siri AI，應該下週就會到你的 iPhone 了。\n\n蘋果 12/8 釋出 iOS 27.3 候選版，新版 Siri AI 加入了繁體中文。正式版還沒推，不過候選版通常就是最後一版。\n\n它跟舊 Siri 差在哪？看得懂你螢幕上的東西，可以跨 App 找資料（訊息、郵件、行事曆、備忘錄），還能直接動手，例如排好時間再傳訊息，或幫你關掉重複的分頁。\n\n更新前先做三件事：\n1. 看手機型號：iPhone 15 Pro、15 Pro Max、iPhone 16 系列以後才有。舊手機還是拿得到 Safari 深色網頁這類更新\n2. 先備份\n3. 更新完到「設定」打開 Apple Intelligence，裝置語言和 Siri 語言都設成繁體中文\n\n先說一點：多步驟指令、部分 AI 修圖這些雲端功能，開始有每日額度了。iCloud+ 方案越大，額度越多。\n\n我最想試的是「把剛剛那封信裡的時間排進行事曆」，看它是不是真的一句話就搞定。\n\n正式版出來，你第一句想叫 Siri 幫你做什麼？",
+      "requestId": "32d41daa-7fd1-4847-ad70-7cd7ee3d6b21"
+    }
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "來源：蘋果仁 iOS 27.3 RC 整理 https://applealmond.com/posts/334946",
+      "requestId": "9a01395d-39eb-4312-9ef6-7cdc64ed8487"
+    },
+    "threads": {
+      "text": "來源：蘋果仁 iOS 27.3 RC 整理 https://applealmond.com/posts/334946",
+      "requestId": "cce02441-0eb2-401d-95b9-1b76453f81b5"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-12 08:29 在 Grok Bot 聊天回覆「1345 可以」，批准當日早上 5 篇選題中的第 4 篇發佈（含草稿中的⚠️確認句，Threads＋FB 粉專 Crew Lab - SI研究社，2026-12-13 19:00）。"
+  }
+}

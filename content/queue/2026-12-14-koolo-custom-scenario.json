@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261214-koolo-custom-scenario",
+  "created_date": "2026-12-12",
+  "title": "Koolo 情境口說可以自己寫劇本了",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-14",
+    "time": "12:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": {
+    "format": "jpeg",
+    "storage": "base64-utf8",
+    "path": "content/queue/assets/2026-12-14-koolo-custom-scenario.jpg.base64",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "b5666b6b8cb68b1446e5d2fe9fe490456255fe72bb0c3c2ca786d5abb1737ab5",
+    "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-12-14-koolo-custom-scenario.jpg",
+    "alt": "卡通懶人包：標題「下週要面對的情境，先演一遍」。三步：找到「自訂情境」、用幾句話寫出場景（500 字內）、開始對演。範例：飯店退房發現帳單多算一晚、面試被問為什麼離職。底部「限制」框：劇本限 500 字，請勿輸入真實姓名、卡號等敏感資料。插畫為示意圖，不是產品畫面。"
+  },
+  "references": [
+    {
+      "publisher": "Koolo",
+      "url": "https://koolo.app",
+      "published_date": "2026-12-12"
+    }
+  ],
+  "posts": {
+    "facebook": {
+      "text": "學英文最尷尬的是：課本裡的情境，永遠不是你下週要面對的那個。\n\n所以 Koolo 的情境口說，現在可以自己寫劇本了。\n\n用法：\n1. 進情境課程，找到「自訂情境」\n2. 在「想練習什麼？」那格，用幾句話寫出場景，例如「飯店退房，發現帳單多算一晚」，或「面試，對方問我為什麼離職」，500 字以內\n3. AI 就照你寫的情境跟你對演，程度和字幕照你原本的設定\n\n這個功能我跟 AI 搏鬥了好幾輪才弄順。我自己最想先練的，就是退房時帳單出問題那種講不清楚的時刻。\n\n要出國、要面試的前一晚，拿真實場景先演一遍，比背句型有用。\n\n你最想先練哪一個情境？",
+      "requestId": "649bd418-0392-4702-854a-b31dd23c1963"
+    },
+    "threads": {
+      "text": "學英文最尷尬的是：課本裡的情境，永遠不是你下週要面對的那個。\n\n所以 Koolo 的情境口說，現在可以自己寫劇本了。\n\n用法：\n1. 進情境課程，找到「自訂情境」\n2. 在「想練習什麼？」那格，用幾句話寫出場景，例如「飯店退房，發現帳單多算一晚」，或「面試，對方問我為什麼離職」，500 字以內\n3. AI 就照你寫的情境跟你對演，程度和字幕照你原本的設定\n\n這個功能我跟 AI 搏鬥了好幾輪才弄順。我自己最想先練的，就是退房時帳單出問題那種講不清楚的時刻。\n\n要出國、要面試的前一晚，拿真實場景先演一遍，比背句型有用。\n\n你最想先練哪一個情境？",
+      "requestId": "7a546e3d-05e7-42e9-8915-bdd1439a2f4b"
+    }
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "https://koolo.app",
+      "requestId": "b8592201-951e-44a0-b280-e81257a320a6"
+    },
+    "threads": {
+      "text": "https://koolo.app",
+      "requestId": "841a70d7-5979-4269-8b40-b47b76108299"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-12 08:29 在 Grok Bot 聊天回覆「1345 可以」，批准當日早上 5 篇選題中的第 5 篇發佈（含草稿中的⚠️確認句，Threads＋FB 粉專 Crew Lab - SI研究社，2026-12-14 12:00）。"
+  }
+}

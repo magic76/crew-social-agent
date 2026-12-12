@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261213-google-photos-recap-2026",
+  "created_date": "2026-12-12",
+  "title": "Google 相簿 2026 回顧：怎麼找、分享前先改",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-13",
+    "time": "10:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": {
+    "format": "jpeg",
+    "storage": "base64-utf8",
+    "path": "content/queue/assets/2026-12-13-google-photos-recap-2026.jpg.base64",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "8d457aaefd192980d0dc04d9d55f256dd416fc89f7e8aed09f2faf7815558a43",
+    "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-12-13-google-photos-recap-2026.jpg",
+    "alt": "卡通懶人包：標題「年度回顧，分享前先改一下」。左側「找回顧 3 步」：更新 App、看最上面「回憶」那排、去「相簿集」分頁找。右側「分享前先改 4 件事」：換掉照片、藏起某人、挑配樂、剪短影音（CapCut 範本）。底部「限制」框：陸續開放，部分國家才有。插畫為示意圖，不是產品畫面。"
+  },
+  "references": [
+    {
+      "publisher": "Google 官方部落格",
+      "url": "https://blog.google/products-and-platforms/products/photos/google-photos-recap-2026/",
+      "published_date": "2026-12-07"
+    }
+  ],
+  "posts": {
+    "facebook": {
+      "text": "年底最不想做的事：把一整年的照片翻一遍挑重點。\n\nGoogle 相簿這週開始全球推「2026 年回顧」。它會把你今年的照片整理成一支小故事，還會幫你算今年拍了幾張自拍、最常拍誰。\n\n怎麼找：\n1. 先把 Google 相簿 App 更新到最新版，Android、iPhone 都有\n2. 打開 App，看最上面「回憶」那一排。沒看到就去「相簿集」分頁找\n3. 有開 Gemini 功能的話，它還會幫你配文字，再編幾個好笑的主題故事\n\n分享之前，我建議先改一下：\n・不想出現的照片，可以換掉或直接拿掉\n・不想讓某個人出現，可以把他整個藏起來\n・配樂可以自己挑\n・想剪成短影音，有 CapCut 的範本可以套\n\n我的回顧還沒跳出來。我猜我今年最常拍的不是人，是螢幕截圖。\n\n是陸續開放的，部分國家才有。今天沒看到，過幾天再打開看看。\n\n你猜你今年最常拍的是誰？",
+      "requestId": "49de1757-dcba-4f24-a5fa-d075dd160424"
+    },
+    "threads": {
+      "text": "年底最不想做的事：把一整年的照片翻一遍挑重點。\n\nGoogle 相簿這週開始全球推「2026 年回顧」。它會把你今年的照片整理成一支小故事，還會幫你算今年拍了幾張自拍、最常拍誰。\n\n怎麼找：\n1. 先把 Google 相簿 App 更新到最新版，Android、iPhone 都有\n2. 打開 App，看最上面「回憶」那一排。沒看到就去「相簿集」分頁找\n3. 有開 Gemini 功能的話，它還會幫你配文字，再編幾個好笑的主題故事\n\n分享之前，我建議先改一下：\n・不想出現的照片，可以換掉或直接拿掉\n・不想讓某個人出現，可以把他整個藏起來\n・配樂可以自己挑\n・想剪成短影音，有 CapCut 的範本可以套\n\n我的回顧還沒跳出來。我猜我今年最常拍的不是人，是螢幕截圖。\n\n是陸續開放的，部分國家才有。今天沒看到，過幾天再打開看看。\n\n你猜你今年最常拍的是誰？",
+      "requestId": "1ad0c7bc-020f-4f34-8ba9-2cda5221afaa"
+    }
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "來源：Google 官方部落格 https://blog.google/products-and-platforms/products/photos/google-photos-recap-2026/",
+      "requestId": "03842d60-8b2d-44a7-8980-a7ecc653d81a"
+    },
+    "threads": {
+      "text": "來源：Google 官方部落格 https://blog.google/products-and-platforms/products/photos/google-photos-recap-2026/",
+      "requestId": "cb85318b-ae05-4135-b770-8d08523ac2f9"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-12 08:29 在 Grok Bot 聊天回覆「1345 可以」，批准當日早上 5 篇選題中的第 1 篇發佈（含草稿中的⚠️確認句，Threads＋FB 粉專 Crew Lab - SI研究社，2026-12-13 10:00）。"
+  }
+}
