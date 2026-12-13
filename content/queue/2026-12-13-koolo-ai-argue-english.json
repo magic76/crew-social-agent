@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261213-koolo-ai-argue-english",
+  "created_date": "2026-12-13",
+  "title": "我在找人吵架，用英文吵：Koolo 自己捏 AI 角色",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-13",
+    "time": "10:40",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": {
+    "format": "jpeg",
+    "storage": "base64-utf8",
+    "path": "content/queue/assets/2026-12-13-koolo-ai-argue-english.jpg.base64",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "20a82c8f6e12896a58e29327127dc0446b69024f84d6795aca9727659826782b",
+    "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-12-13-koolo-ai-argue-english.jpg",
+    "alt": "卡通懶人包：標題「找 AI 吵架練英文」，副標「自己捏一個 AI 角色」。四張卡：1 取名字，寫它的個性和跟你的關係；2 放一張頭像，從 30 種聲音挑一個；3 開口用英文聊，打字也可以；4 角色和紀錄存在自己的瀏覽器，可匯出、可清除。底部「限制」框：對話交給 Gemini 處理；罵太兇 AI 可能不陪你吵。插畫為示意圖，不是產品畫面。"
+  },
+  "references": [
+    {
+      "publisher": "Koolo",
+      "url": "https://koolo.app",
+      "published_date": "2026-12-12"
+    }
+  ],
+  "posts": {
+    "facebook": {
+      "text": "我最近在找人吵架，用英文吵。\n\n不是真的去找人，是在 Koolo 自己捏一個 AI 角色：假想一個我不喜歡的人，跟它用英文互嗆，看能不能在吵架裡把英文練起來。\n\n捏角色很快。在 AI 朋友那邊點「我的 AI 角色」，取個名字，用幾句話寫它的個性、跟你的關係，頭像放一張圖，聲音從 30 種裡挑一個，就能開口吵，打字也行。有自己的 Gemini Key，音色還能選更多。\n\n角色和紀錄都存在你自己的瀏覽器，可以匯出備份，吵完也能一鍵清掉記憶。對話內容會交給 Gemini 處理。\n\n有沒有用我還在試。罵太兇的話，Gemini 可能直接不陪你吵。\n\n你會捏誰來吵？",
+      "requestId": "b3ccdc55-2e6b-497d-b1ef-9464ec2310e0"
+    },
+    "threads": {
+      "text": "我最近在找人吵架，用英文吵。\n\n不是真的去找人，是在 Koolo 自己捏一個 AI 角色：假想一個我不喜歡的人，跟它用英文互嗆，看能不能在吵架裡把英文練起來。\n\n捏角色很快。在 AI 朋友那邊點「我的 AI 角色」，取個名字，用幾句話寫它的個性、跟你的關係，頭像放一張圖，聲音從 30 種裡挑一個，就能開口吵，打字也行。有自己的 Gemini Key，音色還能選更多。\n\n角色和紀錄都存在你自己的瀏覽器，可以匯出備份，吵完也能一鍵清掉記憶。對話內容會交給 Gemini 處理。\n\n有沒有用我還在試。罵太兇的話，Gemini 可能直接不陪你吵。\n\n你會捏誰來吵？",
+      "requestId": "201bc799-5d2e-48b3-b58c-65d8039168c7"
+    }
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "https://koolo.app",
+      "requestId": "ed9c4f89-43da-4af4-b383-94de5334f404"
+    },
+    "threads": {
+      "text": "https://koolo.app",
+      "requestId": "95aa82d7-4c03-47ac-89f7-21afbf5ea3b2"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-13 10:38 在 Grok Bot 聊天回覆「可以 現在發吧」，批准第 5 篇（Koolo 自訂 AI 角色，找人吵架練英文版本 t5d，含⚠️確認句「有沒有用我還在試」）立即發佈到 Threads＋FB 粉專 Crew Lab - SI研究社。"
+  }
+}
