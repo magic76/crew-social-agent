@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261213-anthropic-drop-double-check",
+  "created_date": "2026-12-13",
+  "title": "叫 AI 再三檢查，可能只是變慢：Anthropic 的 4 個建議",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-13",
+    "time": "14:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": {
+    "format": "jpeg",
+    "storage": "base64-utf8",
+    "path": "content/queue/assets/2026-12-13-anthropic-drop-double-check.jpg.base64",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "873d66abeac398dcfa59e8d49497264c2b09343d3d182fa9ee2d8ee641cb2ff6",
+    "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-12-13-anthropic-drop-double-check.jpg",
+    "alt": "卡通懶人包：標題「叫 AI 再三檢查，可能只是變慢」。左欄「可以拿掉」：1 請再檢查一次、2 大寫的 MUST、一定要、3 每一步都盯。右欄「要留下」：講清楚你要什麼結果、最後用清楚標準驗收一次。底部「限制」框：這是 Anthropic 給做 AI agent 的建議，一般提示詞可參考，效果依模型而異。插畫為示意圖，不是產品畫面。"
+  },
+  "references": [
+    {
+      "publisher": "Anthropic（claude.dev 部落格）",
+      "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+      "published_date": "2026-12-08"
+    },
+    {
+      "publisher": "OpenTools",
+      "url": "https://opentools.ai/news/claude-agent-harness-anti-patterns-harness-audit-guide",
+      "published_date": "2026-12-10"
+    }
+  ],
+  "posts": {
+    "facebook": {
+      "text": "你叫 AI「一定要再三檢查」，可能只是讓它變慢又變貴。\n\nAnthropic 12/8 出了一份給做 AI agent 的人看的建議，列出 9 個「以前有用、現在反而拖累」的習慣。我挑一般人寫提示也用得到的幾條：\n1. 「請再檢查一次」可以拿掉。他們說新的 Claude 模型會自己檢查\n2. 少用大寫的 IMPORTANT、MUST、一定要。對它來說這種加重語氣沒什麼準頭\n3. 不要規定它每一步怎麼做（除非順序真的重要），講清楚你要什麼結果就好\n4. 不要每一步都盯，最後用清楚的標準驗收一次\n\n第 4 條我最有感：我現在讓 ChatGPT 寫程式，不是叫它小心一點，是 CI 沒過就把錯誤丟回去，過了才算完成。\n\n他們說的是 agent，不過我覺得平常寫提示也一樣：講清楚「怎樣算做完」，比加十個「一定要」有用。\n你的提示詞裡，最常出現哪個「一定要」？",
+      "requestId": "68f71728-53d9-4126-b060-02149d92eddb"
+    },
+    "threads": {
+      "text": "你叫 AI「一定要再三檢查」，可能只是讓它變慢又變貴。\n\nAnthropic 12/8 出了一份給做 AI agent 的人看的建議，列出 9 個「以前有用、現在反而拖累」的習慣。我挑一般人寫提示也用得到的幾條：\n1. 「請再檢查一次」可以拿掉。他們說新的 Claude 模型會自己檢查\n2. 少用大寫的 IMPORTANT、MUST、一定要。對它來說這種加重語氣沒什麼準頭\n3. 不要規定它每一步怎麼做（除非順序真的重要），講清楚你要什麼結果就好\n4. 不要每一步都盯，最後用清楚的標準驗收一次\n\n第 4 條我最有感：我現在讓 ChatGPT 寫程式，不是叫它小心一點，是 CI 沒過就把錯誤丟回去，過了才算完成。\n\n他們說的是 agent，不過我覺得平常寫提示也一樣：講清楚「怎樣算做完」，比加十個「一定要」有用。\n你的提示詞裡，最常出現哪個「一定要」？",
+      "requestId": "7a109964-25fa-4ef4-86fa-2595dc260cd6"
+    }
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "來源：Anthropic〈Unhobbling agent harnesses〉 https://claude.dev/blog/unhobbling-agent-harnesses/\nOpenTools 整理 https://opentools.ai/news/claude-agent-harness-anti-patterns-harness-audit-guide",
+      "requestId": "fe2846e0-ec1c-4456-90d8-ee695bf675a3"
+    },
+    "threads": {
+      "text": "來源：Anthropic〈Unhobbling agent harnesses〉 https://claude.dev/blog/unhobbling-agent-harnesses/\nOpenTools 整理 https://opentools.ai/news/claude-agent-harness-anti-patterns-harness-audit-guide",
+      "requestId": "e7f35f60-f230-4fcf-8e35-25e83ffe6fe0"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-13 08:30 在 Grok Bot 聊天回覆「234」，批准當日早上 5 篇選題中的第 2 篇發佈（含草稿中的⚠️確認句，Threads＋FB 粉專 Crew Lab - SI研究社，2026-12-13 14:00）。"
+  }
+}
