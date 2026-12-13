@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261213-gemini-connected-apps-check",
+  "created_date": "2026-12-13",
+  "title": "Gemini 已連結的 App：你接了哪些？",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-13",
+    "time": "21:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": null,
+  "references": [
+    {
+      "publisher": "Google 官方部落格",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
+      "published_date": "2026-12-10"
+    },
+    {
+      "publisher": "Android Authority",
+      "url": "https://www.androidauthority.com/gemini-connected-apps-december-rollout-3745334/",
+      "published_date": "2026-12-10"
+    },
+    {
+      "publisher": "PPC Land",
+      "url": "https://ppc.land/apple-health-data-is-headed-for-googles-gemini-and-search/",
+      "published_date": "2026-12-12"
+    },
+    {
+      "publisher": "Gemini 應用程式說明",
+      "url": "https://support.google.com/gemini/answer/13695044?hl=zh-Hant",
+      "published_date": "2026-12-13"
+    }
+  ],
+  "posts": {
+    "facebook": {
+      "text": "Gemini 現在能接 70 幾個 App 了，你有看過自己接了哪些嗎？\n\nGoogle 12/10 又加了 7 個（Any.do、Read AI、GoDaddy、Calm 等，大多只有美國能用），還說 Apple Health 之後也會接進 Gemini 和 Google 搜尋，不過還沒說什麼時候、資料會怎麼用。\n\n花一分鐘檢查：\n1. 打開 Gemini App 或 gemini.google.com，確認有登入\n2. 手機（Android、iPhone 一樣）：左上「選單」→「自訂」（沒看到就先點「更多」）→「連接器」；電腦：左下「設定與說明」→「應用程式」\n3. 每個 App 都能連結或取消連結，用不到的就取消\n\n提醒一下：刪掉 Gemini 的紀錄，不會連其他服務裡的資料一起刪掉，第三方 App 怎麼處理資料，各有各的隱私權政策。\n\n我的原則很簡單：會用到才接，用完就拔。接越多越方便，但它能碰的東西也越多。\n你最不想讓 AI 碰的是哪個 App？",
+      "requestId": "de91b3dd-821a-4b6b-aa7b-bb0b4a257fb2"
+    },
+    "threads": {
+      "text": "Gemini 現在能接 70 幾個 App 了，你有看過自己接了哪些嗎？\n\nGoogle 12/10 又加了 7 個（Any.do、Read AI、GoDaddy、Calm 等，大多只有美國能用），還說 Apple Health 之後也會接進 Gemini 和 Google 搜尋，不過還沒說什麼時候、資料會怎麼用。\n\n花一分鐘檢查：\n1. 打開 Gemini App 或 gemini.google.com，確認有登入\n2. 手機（Android、iPhone 一樣）：左上「選單」→「自訂」（沒看到就先點「更多」）→「連接器」；電腦：左下「設定與說明」→「應用程式」\n3. 每個 App 都能連結或取消連結，用不到的就取消\n\n提醒一下：刪掉 Gemini 的紀錄，不會連其他服務裡的資料一起刪掉，第三方 App 怎麼處理資料，各有各的隱私權政策。\n\n我的原則很簡單：會用到才接，用完就拔。接越多越方便，但它能碰的東西也越多。\n你最不想讓 AI 碰的是哪個 App？",
+      "requestId": "9fe11a25-0584-42a4-880a-b8534f6a3db8"
+    }
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "來源：Google 官方部落格 https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/\nAndroid Authority https://www.androidauthority.com/gemini-connected-apps-december-rollout-3745334/\nPPC Land https://ppc.land/apple-health-data-is-headed-for-googles-gemini-and-search/\n選單路徑看 Gemini 說明 https://support.google.com/gemini/answer/13695044?hl=zh-Hant",
+      "requestId": "0d66c9ef-9f42-4054-a276-7373a9eb3103"
+    },
+    "threads": {
+      "text": "來源：Google 官方部落格 https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/\nAndroid Authority https://www.androidauthority.com/gemini-connected-apps-december-rollout-3745334/\nPPC Land https://ppc.land/apple-health-data-is-headed-for-googles-gemini-and-search/\n選單路徑看 Gemini 說明 https://support.google.com/gemini/answer/13695044?hl=zh-Hant",
+      "requestId": "894e4297-4284-4c49-a60f-839a1b33d5f9"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-13 08:30 在 Grok Bot 聊天回覆「234」，批准當日早上 5 篇選題中的第 3 篇發佈（Threads＋FB 粉專 Crew Lab - SI研究社，2026-12-13 21:00）。"
+  }
+}
