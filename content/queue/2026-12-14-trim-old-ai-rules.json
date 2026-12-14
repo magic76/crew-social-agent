@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261214-trim-old-ai-rules",
+  "created_date": "2026-12-14",
+  "title": "換新模型，先砍舊規則：自訂指令減肥 5 步",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-14",
+    "time": "16:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": {
+    "format": "jpeg",
+    "storage": "base64-utf8",
+    "path": "content/queue/assets/2026-12-14-trim-old-ai-rules.jpg.base64",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "62e75690d9ccb4b36d24b770fc363c9f892c2afd118a9bf1e762ebd818e5dd0e",
+    "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-12-14-trim-old-ai-rules.jpg",
+    "alt": "卡通懶人包：標題「換新模型，先砍舊規則」，副標「幫自訂指令減肥 5 步」。1 把自訂指令和常用提示詞打開；2 砍掉步驟細節，只留目標和完成標準；3 互相矛盾的規則只留一條；4 寫清楚什麼時候才用；5 拿平常的工作跑幾次比比看。底部「限制」框：效果依模型而異，改完要自己測過。插畫為示意圖。"
+  },
+  "references": [
+    {
+      "publisher": "OpenAI Developers",
+      "url": "https://developers.openai.com/blog/rethinking-skills-and-prompts-for-gpt-6-astra",
+      "published_date": "2026-12-12"
+    }
+  ],
+  "posts": {
+    "facebook": {
+      "text": "AI 越換越聰明，你以前寫給它的規則，可能反而在拖累它。\n\nOpenAI 自己都在提醒：模型換新的，舊的指令要重新檢查。寫太細、太長，或規則互相打架，新模型反而會被綁住。\n\n我整理成 5 步：\n1. 把你的自訂指令和常用提示詞整份打開\n2. 「每一步都要怎樣做」那種細節，砍掉，只留目標和怎樣算完成\n3. 互相矛盾的規則挑一條留\n4. 每條規則寫清楚什麼時候才用。不要寫「跟資料庫有關就用」，要寫「改資料表時才用」\n5. 改完拿平常的工作跑幾次，跟以前比比看\n\n我自己的發文準則越寫越長，看完這篇，我也該去幫它減肥了。\n\n以前是怕 AI 聽不懂，所以什麼都寫。現在它聽得懂了，囉嗦反而礙事。\n\n你的自訂指令現在有幾行？我猜很多人跟我一樣，只加不刪。",
+      "requestId": "2fddc7d3-ba08-4c14-8145-8ae6fe0567c3"
+    },
+    "threads": {
+      "text": "AI 越換越聰明，你以前寫給它的規則，可能反而在拖累它。\n\nOpenAI 自己都在提醒：模型換新的，舊的指令要重新檢查。寫太細、太長，或規則互相打架，新模型反而會被綁住。\n\n我整理成 5 步：\n1. 把你的自訂指令和常用提示詞整份打開\n2. 「每一步都要怎樣做」那種細節，砍掉，只留目標和怎樣算完成\n3. 互相矛盾的規則挑一條留\n4. 每條規則寫清楚什麼時候才用。不要寫「跟資料庫有關就用」，要寫「改資料表時才用」\n5. 改完拿平常的工作跑幾次，跟以前比比看\n\n我自己的發文準則越寫越長，看完這篇，我也該去幫它減肥了。\n\n以前是怕 AI 聽不懂，所以什麼都寫。現在它聽得懂了，囉嗦反而礙事。\n\n你的自訂指令現在有幾行？我猜很多人跟我一樣，只加不刪。",
+      "requestId": "93cc521e-7b57-4aa0-9964-9db1bcd9241d"
+    }
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "來源：OpenAI Developers https://developers.openai.com/blog/rethinking-skills-and-prompts-for-gpt-6-astra",
+      "requestId": "bd4cac69-7a2c-434f-aa2c-b3365b5f0c52"
+    },
+    "threads": {
+      "text": "來源：OpenAI Developers https://developers.openai.com/blog/rethinking-skills-and-prompts-for-gpt-6-astra",
+      "requestId": "5c1bbf77-d780-41ef-acde-c4edd960e799"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-14 09:06 在 Grok Bot 聊天回覆「123就好」，批准當日早上 4 篇選題中的第 2 篇發佈（含草稿中的⚠️確認句，Threads 主題「AI」＋FB 粉專 Crew Lab - SI研究社，2026-12-14 16:00）。"
+  }
+}

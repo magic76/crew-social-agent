@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261215-claude-explore-copy-tools",
+  "created_date": "2026-12-14",
+  "title": "Claude Explore：別人做好的工具，複製一份改",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-15",
+    "time": "10:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": {
+    "format": "jpeg",
+    "storage": "base64-utf8",
+    "path": "content/queue/assets/2026-12-15-claude-explore-copy-tools.jpg.base64",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "7afe380f501c9e8e5e708d5927c9b4088f9abdadf59fc860ba77b7dedefdd2d8",
+    "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-12-15-claude-explore-copy-tools.jpg",
+    "alt": "卡通懶人包：標題「別人做好的，複製一份改」，副標「Claude Explore 怎麼用」。1 網頁版或桌面版找到 Explore；2 Team 方案預設開著，Enterprise 要管理員開；3 按「Make your own」拿到自己的副本；4 跟 Claude 講想改哪裡；5 想分享就打開「Show on Explore」。底部「限制」框：還在測試；歐盟和英國看不到；檔案可能被一起複製，敏感資料別放。插畫為示意圖，不是產品畫面。"
+  },
+  "references": [
+    {
+      "publisher": "Anthropic",
+      "url": "https://claude.com/changelog/explore-is-now-in-beta",
+      "published_date": "2026-12-09"
+    },
+    {
+      "publisher": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/09/anthropic-launches-explore-for-sharing-claude-tools-at-work/",
+      "published_date": "2026-12-09"
+    }
+  ],
+  "posts": {
+    "facebook": {
+      "text": "同事用 AI 做好的報價計算機，你可以直接複製一份，改成你自己的。\n\nClaude 新開了一個叫 Explore 的頁面，可以找大家用 Claude 做好、分享出來的小工具，像是儀表板、計算機、進度追蹤表。\n\n怎麼用：\n1. 用網頁版或桌面版 Claude，找到 Explore（還在測試）\n2. 公司用 Team 方案的話，預設就開著，看得到同事分享的工具。Enterprise 要管理員去開\n3. 看到合用的，按「Make your own」，會拿到一份只有你看得到的副本\n4. 直接跟 Claude 講你想改哪裡\n5. 自己做的想分享出去：分享給公司，並把「Show on Explore」開著\n\n另外還有一個公開版頁面，不用登入就能逛。要複製就得有 Claude 帳號，歐盟和英國目前看不到。\n\n我最有感的一點是，同一個表格不用每個人都從頭做一次。\n\n提醒一下：別人複製你的工具時，可能連你放的檔案一起帶走，敏感資料不要放。\n\n你公司裡最常被重做的，是哪一種表格或工具？",
+      "requestId": "4488342f-d51b-44fd-be71-739a972f7d64"
+    },
+    "threads": {
+      "text": "同事用 AI 做好的報價計算機，你可以直接複製一份，改成你自己的。\n\nClaude 新開了一個叫 Explore 的頁面，可以找大家用 Claude 做好、分享出來的小工具，像是儀表板、計算機、進度追蹤表。\n\n怎麼用：\n1. 用網頁版或桌面版 Claude，找到 Explore（還在測試）\n2. 公司用 Team 方案的話，預設就開著，看得到同事分享的工具。Enterprise 要管理員去開\n3. 看到合用的，按「Make your own」，會拿到一份只有你看得到的副本\n4. 直接跟 Claude 講你想改哪裡\n5. 自己做的想分享出去：分享給公司，並把「Show on Explore」開著\n\n另外還有一個公開版頁面，不用登入就能逛。要複製就得有 Claude 帳號，歐盟和英國目前看不到。\n\n我最有感的一點是，同一個表格不用每個人都從頭做一次。\n\n提醒一下：別人複製你的工具時，可能連你放的檔案一起帶走，敏感資料不要放。\n\n你公司裡最常被重做的，是哪一種表格或工具？",
+      "requestId": "76a1d4e8-ad62-4776-9c66-57bb6dc10b74"
+    }
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "來源：Anthropic 官方 https://claude.com/changelog/explore-is-now-in-beta\n9to5Mac https://9to5mac.com/2026/12/09/anthropic-launches-explore-for-sharing-claude-tools-at-work/",
+      "requestId": "80614f9a-5581-4e22-a395-e5d1b9f549b7"
+    },
+    "threads": {
+      "text": "來源：Anthropic 官方 https://claude.com/changelog/explore-is-now-in-beta\n9to5Mac https://9to5mac.com/2026/12/09/anthropic-launches-explore-for-sharing-claude-tools-at-work/",
+      "requestId": "37ded50c-2465-424a-9d61-57dcb82b4550"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-14 09:06 在 Grok Bot 聊天回覆「123就好」，批准當日早上 4 篇選題中的第 3 篇發佈（含草稿中的⚠️確認句，Threads 主題「AI」＋FB 粉專 Crew Lab - SI研究社，2026-12-15 10:00）。"
+  }
+}
