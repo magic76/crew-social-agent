@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261215-chatgpt-skydive-mac",
+  "created_date": "2026-12-15",
+  "title": "ChatGPT Skydive：AI 幫你操作電腦，重點變成講不講得清楚",
+  "category": "trend",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-15",
+    "time": "19:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": null,
+  "references": [
+    {
+      "publisher": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "published_date": "2026-12-14"
+    },
+    {
+      "publisher": "OpenAI",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "published_date": "2026-12-14"
+    }
+  ],
+  "posts": {
+    "facebook": {
+      "text": "AI 幫你操作電腦以後，最重要的可能不是你會不會點，而是你講不講得清楚。\n\n12/14 Mac 版 ChatGPT 推出 Skydive。你用講的，它看著你的螢幕幫你點、幫你打字。做簡報時說一句「改成長條圖、圖例移到右邊」，它就直接改，中途改主意也能插話。\n\n以前 AI 操作電腦很慢，要截圖、看圖、點一下，再截一次圖。OpenAI 說這次改成看即時畫面，測試裡一個任務從大約 11 分鐘變成 2 分鐘左右。\n\n我是 Plus，還輪不到。老實說也有點怕，它點錯了，就是真的點下去了。\n\n還好你一動滑鼠，它就把控制權還給你。送出訊息、永久刪檔之前，它也會停幾秒讓你檢查。\n\n目前只有 Mac 的 Pro 用戶和 Business Premium 席位可以用，歐洲、英國、瑞士除外。\n\n如果 AI 能幫你操作電腦，你第一個想交給它哪個軟體？",
+      "requestId": "bb54e0a8-b4bb-459f-b676-47ff53ff0a86"
+    },
+    "threads": {
+      "text": "AI 幫你操作電腦以後，最重要的可能不是你會不會點，而是你講不講得清楚。\n\n12/14 Mac 版 ChatGPT 推出 Skydive。你用講的，它看著你的螢幕幫你點、幫你打字。做簡報時說一句「改成長條圖、圖例移到右邊」，它就直接改，中途改主意也能插話。\n\n以前 AI 操作電腦很慢，要截圖、看圖、點一下，再截一次圖。OpenAI 說這次改成看即時畫面，測試裡一個任務從大約 11 分鐘變成 2 分鐘左右。\n\n我是 Plus，還輪不到。老實說也有點怕，它點錯了，就是真的點下去了。\n\n還好你一動滑鼠，它就把控制權還給你。送出訊息、永久刪檔之前，它也會停幾秒讓你檢查。\n\n目前只有 Mac 的 Pro 用戶和 Business Premium 席位可以用，歐洲、英國、瑞士除外。\n\n如果 AI 能幫你操作電腦，你第一個想交給它哪個軟體？",
+      "requestId": "061821a0-5bcd-42ee-846c-3d78de3d54aa"
+    }
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "來源：TechCrunch https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/\nOpenAI release notes https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "requestId": "988988d9-e3e5-483f-87e7-54ff70c63995"
+    },
+    "threads": {
+      "text": "來源：TechCrunch https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/\nOpenAI release notes https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "requestId": "e268571d-b6b4-4a58-bb5e-de0bca40bc2b"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-15 09:08 回覆「留下2 4 5」選定，14:45 回覆「今天發2 4就好5不要發」批准第 4 篇（照規範改寫版，含原⚠️確認句）發佈，純文字，Threads 主題「AI」＋FB 粉專 Crew Lab - SI研究社，2026-12-15 19:00。"
+  }
+}
