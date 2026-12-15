@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261215-gemini-live-chores",
+  "created_date": "2026-12-15",
+  "title": "Gemini Live 開鏡頭，雜事交給它記",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-15",
+    "time": "16:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "image": {
+    "format": "jpeg",
+    "storage": "base64-utf8",
+    "path": "content/queue/assets/2026-12-15-gemini-live-chores.jpg.base64",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "1bf33664d718a268c774c9383242702742a1c4f232f66a2b411e7af33ca350d1",
+    "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-12-15-gemini-live-chores.jpg",
+    "alt": "卡通懶人包：標題「Gemini Live 開鏡頭，雜事交給它記」，副標「交代完就能掛掉，做完它會通知你」。1 更新 Gemini App，進入 Gemini Live；2 開鏡頭或分享螢幕，用講的交代事情；3 它幫你整理成試算表或文件；4 寄信、改行事曆前，它會先問你。底部「限制」框：功能分批開放，今天不一定看得到；要先連好 Google 的 App。插畫為示意圖，不是產品畫面。"
+  },
+  "references": [
+    {
+      "publisher": "Google",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
+      "published_date": "2026-12-14"
+    }
+  ],
+  "posts": {
+    "facebook": {
+      "text": "以前叫 AI 做事，我都要在旁邊盯到它做完。這次 Gemini Live 更新，我最在意的是：交代完可以直接掛掉。\n\nGoogle 12/14 推出，免費，Android 和 iOS 分批更新：\n・開鏡頭對著一堆舊衣服，你邊講哪些要留，它邊整理成試算表\n・分享螢幕比機票、比食譜，它幫你整理成一份文件\n・你講話的同時，它可以順手找餐廳、回信、加行事曆提醒\n・掛掉、鎖螢幕都沒關係，做完會通知你\n\n寄信、改行事曆之前它會先問你，這個我覺得一定要有。\n\n我還沒拿到這一版，年底大掃除剛好想拿來試，看能不能少記一張清單。\n\n功能是分批開放的，今天不一定看得到。\n\n你最想丟給它的第一件雜事是什麼？",
+      "requestId": "74fb690d-3234-429d-95e4-df5a131358e8"
+    },
+    "threads": {
+      "text": "以前叫 AI 做事，我都要在旁邊盯到它做完。這次 Gemini Live 更新，我最在意的是：交代完可以直接掛掉。\n\nGoogle 12/14 推出，免費，Android 和 iOS 分批更新：\n・開鏡頭對著一堆舊衣服，你邊講哪些要留，它邊整理成試算表\n・分享螢幕比機票、比食譜，它幫你整理成一份文件\n・你講話的同時，它可以順手找餐廳、回信、加行事曆提醒\n・掛掉、鎖螢幕都沒關係，做完會通知你\n\n寄信、改行事曆之前它會先問你，這個我覺得一定要有。\n\n我還沒拿到這一版，年底大掃除剛好想拿來試，看能不能少記一張清單。\n\n功能是分批開放的，今天不一定看得到。\n\n你最想丟給它的第一件雜事是什麼？",
+      "requestId": "8202a4ed-e6ea-451f-8dfa-a3c61935e5dd"
+    }
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "來源：Google 官方部落格 https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
+      "requestId": "e91eadd8-e7e3-4caf-b8a1-aeb5d6a5ca17"
+    },
+    "threads": {
+      "text": "來源：Google 官方部落格 https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
+      "requestId": "57afabc2-0212-4715-b7c8-373eafa60d18"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-15 09:08 回覆「留下2 4 5」選定，14:45 回覆「今天發2 4就好5不要發」批准第 2 篇（照規範改寫版，含原⚠️確認句）發佈，Threads 主題「AI」＋FB 粉專 Crew Lab - SI研究社，原 14:00 已過改為 2026-12-15 16:00。"
+  }
+}
