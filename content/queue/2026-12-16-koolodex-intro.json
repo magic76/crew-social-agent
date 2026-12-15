@@ -22,9 +22,9 @@
     "path": "content/queue/assets/2026-12-16-koolodex-intro.jpg.base64",
     "width": 1080,
     "height": 1350,
-    "sha256": "601b80004d0dd5b250e69774baee5ed9515fcef7451fb4672cedfb4dde98ad5e",
+    "sha256": "a3682e7552c5d212f37a026e18768f84e0d33b06a390cf690ba7dea0234354a7",
     "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-12-16-koolodex-intro.jpg",
-    "alt": "卡通懶人包：標題「開口叫手機幫你動手」，副標「Android 開源語音助理 KooloDex」。1 從 GitHub 安裝，或自己編譯；2 在設定填入自己的 Gemini API 金鑰；3 開啟麥克風和無障礙權限；4 長按懸浮球開始通話，直接開口交代；5 找不到按鈕時，說「顯示元素」再講號碼。底部「限制」框：需要 64 位元 ARM、Android 7.0 以上手機；金鑰額度與費用依 Google 帳號而定；不保證每件事都完成，重要操作請自己確認。插畫為示意圖。"
+    "alt": "卡通懶人包：標題「開口叫手機幫你動手」，副標「Android 開源語音助理 KooloDex」。1 從 GitHub 安裝，或自己編譯；2 在設定填入自己的 Gemini API 金鑰；3 開啟麥克風和無障礙權限；4 長按懸浮球開始通話，直接開口交代；5 它看著畫面，自己幫你點、滑、打字。底部「限制」框：需要 64 位元 ARM、Android 7.0 以上手機；金鑰額度與費用依 Google 帳號而定；不保證每件事都完成，重要操作請自己確認。插畫為示意圖。"
   },
   "references": [
     {
@@ -54,7 +54,7 @@
     }
   },
   "safety": {
-    "publish_permitted": false,
-    "reason": "暫停：12/15 23:42 立洋要求第 5 步改成 AI 自己操作畫面、不再提「顯示元素」，等新圖完成再開放。立洋 2026-12-15 23:32 要求「我有個專案koolodex 你幫我發文介紹下」，23:37 回覆「a 然後我用他，幫我聲控手機」選定 A 版並提供親身經驗句；Threads 主題「AI」＋FB 粉專 Crew Lab - SI研究社，2026-12-16 12:00。產品提及：KooloDex（Threads/FB 正文與首則留言），本週（12/14–12/20）第 2 篇。"
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-15 23:32 要求「我有個專案koolodex 你幫我發文介紹下」，23:37 回覆「a 然後我用他，幫我聲控手機」選定 A 版並提供親身經驗句；Threads 主題「AI」＋FB 粉專 Crew Lab - SI研究社，2026-12-16 12:00。產品提及：KooloDex（Threads/FB 正文與首則留言），本週（12/14–12/20）第 2 篇。 12/15 23:42 依立洋要求改第 5 步為 AI 自己操作畫面、正文拿掉「顯示元素」，新圖已完成並逐字檢查。"
   }
 }
