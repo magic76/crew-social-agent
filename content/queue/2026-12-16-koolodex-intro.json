@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261216-koolodex-intro",
+  "created_date": "2026-12-15",
+  "title": "開口叫手機幫你動手：KooloDex",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-16",
+    "time": "12:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "threads_topic": "AI",
+  "image": {
+    "format": "jpeg",
+    "storage": "base64-utf8",
+    "path": "content/queue/assets/2026-12-16-koolodex-intro.jpg.base64",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "601b80004d0dd5b250e69774baee5ed9515fcef7451fb4672cedfb4dde98ad5e",
+    "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-12-16-koolodex-intro.jpg",
+    "alt": "卡通懶人包：標題「開口叫手機幫你動手」，副標「Android 開源語音助理 KooloDex」。1 從 GitHub 安裝，或自己編譯；2 在設定填入自己的 Gemini API 金鑰；3 開啟麥克風和無障礙權限；4 長按懸浮球開始通話，直接開口交代；5 找不到按鈕時，說「顯示元素」再講號碼。底部「限制」框：需要 64 位元 ARM、Android 7.0 以上手機；金鑰額度與費用依 Google 帳號而定；不保證每件事都完成，重要操作請自己確認。插畫為示意圖。"
+  },
+  "references": [
+    {
+      "publisher": "GitHub magic76/KooloDex",
+      "url": "https://github.com/magic76/KooloDex",
+      "published_date": "2026-12-15"
+    }
+  ],
+  "posts": {
+    "facebook": {
+      "text": "我一直覺得，跟手機講話不該只是叫它回答問題，而是叫它幫我動手。\n\n所以有了 KooloDex，一個 Android 上的開源語音助理。你直接開口講，它會看你現在的畫面，幫你打開 App、點按鈕、往下滑、打字，講話講到一半也可以直接打斷它。\n手機上會浮一顆小泡泡，長按就能開始或掛掉通話；也可以選擇喊「小酷小酷」把它叫出來。\n它找不到你要點的地方時，你可以說「顯示元素」，畫面會把能點的按鈕標上號碼，講個號碼它就去點。\n\n我自己現在就是拿它來聲控手機。\n\n先講清楚，它要填你自己的 Gemini API 金鑰，也要開麥克風和無障礙權限，而且不是每件事都做得成，重要的操作最好自己再看一眼。\n\n如果手機真的能聽你的話去操作，你第一個會叫它做什麼？",
+      "requestId": "b9753bf3-4c57-493d-a74b-73f22b04b996"
+    },
+    "threads": {
+      "text": "我一直覺得，跟手機講話不該只是叫它回答問題，而是叫它幫我動手。\n\n所以有了 KooloDex，一個 Android 上的開源語音助理。你直接開口講，它會看你現在的畫面，幫你打開 App、點按鈕、往下滑、打字，講話講到一半也可以直接打斷它。\n手機上會浮一顆小泡泡，長按就能開始或掛掉通話；也可以選擇喊「小酷小酷」把它叫出來。\n它找不到你要點的地方時，你可以說「顯示元素」，畫面會把能點的按鈕標上號碼，講個號碼它就去點。\n\n我自己現在就是拿它來聲控手機。\n\n先講清楚，它要填你自己的 Gemini API 金鑰，也要開麥克風和無障礙權限，而且不是每件事都做得成，重要的操作最好自己再看一眼。\n\n如果手機真的能聽你的話去操作，你第一個會叫它做什麼？",
+      "requestId": "c44b516b-49c7-41bc-aff2-b14fb072d1b2"
+    }
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "KooloDex 原始碼（開源）：https://github.com/magic76/KooloDex",
+      "requestId": "9d0994b4-b575-4399-a4ac-670d6f7ae7ba"
+    },
+    "threads": {
+      "text": "KooloDex 原始碼（開源）：https://github.com/magic76/KooloDex",
+      "requestId": "2b84dc08-eb6f-4833-9220-8728cf20b406"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-15 23:32 要求「我有個專案koolodex 你幫我發文介紹下」，23:37 回覆「a 然後我用他，幫我聲控手機」選定 A 版並提供親身經驗句；Threads 主題「AI」＋FB 粉專 Crew Lab - SI研究社，2026-12-16 12:00。產品提及：KooloDex（Threads/FB 正文與首則留言），本週（12/14–12/20）第 2 篇。"
+  }
+}
