@@ -37,7 +37,7 @@
     }
   },
   "safety": {
-    "publish_permitted": true,
-    "reason": "立洋 2026-12-16 在 Grok Bot 聊天要求生圖，說「拿掉吧」確認拿掉 ⚠️ 標記，並回覆「今天發」；排 12/16 19:00，Threads 主題「英文學習」＋FB 粉專 Crew Lab - SI研究社，無來源、不附第一則回覆。"
+    "publish_permitted": false,
+    "reason": "立洋 2026-12-16 在 Grok Bot 聊天要求生圖，說「拿掉吧」確認拿掉 ⚠️ 標記，並回覆「今天發」；排 12/16 19:00，Threads 主題「英文學習」＋FB 粉專 Crew Lab - SI研究社，無來源、不附第一則回覆。 | 2026-12-16 11:35 user asked to publish immediately; manual publish, scheduled run disabled."
   }
 }
