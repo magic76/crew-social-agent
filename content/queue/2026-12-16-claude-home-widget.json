@@ -54,7 +54,7 @@
     }
   },
   "safety": {
-    "publish_permitted": true,
-    "reason": "立洋 2026-12-16 09:21 回覆「1235」選定 12/16 草稿第 1、2、3、5 篇，兩平台都發（Threads 主題「AI」＋FB 粉專 Crew Lab - SI研究社），選定即確認 ⚠️ 句；第 1 篇原 10:00 來不及，改為 12:00。"
+    "publish_permitted": false,
+    "reason": "立洋 2026-12-16 09:21 回覆「1235」選定 12/16 草稿第 1、2、3、5 篇，兩平台都發（Threads 主題「AI」＋FB 粉專 Crew Lab - SI研究社），選定即確認 ⚠️ 句；第 1 篇原 10:00 來不及，改為 12:00。 | 2026-12-16 17:46 FB re-posted manually after user approved 補發 FB; Threads was already published at 16:14. Disabled so a later run does not post it again."
   }
 }
