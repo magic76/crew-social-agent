@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261216-gemini-agent-tab",
+  "created_date": "2026-12-16",
+  "title": "Google 的 AI 秘書會幫你打電話問價",
+  "category": "trend",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-16",
+    "time": "21:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "threads_topic": "AI",
+  "image": null,
+  "references": [
+    {
+      "publisher": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/12/14/google-releases-new-gemini-agent-major-gemini-live-upgrade/",
+      "published_date": "2026-12-14"
+    }
+  ],
+  "posts": {
+    "facebook": {
+      "text": "Google 的 AI 秘書會幫你打電話問修車報價了。可惜台灣還不能用。\n\n12/14 Google 在 Gemini App 裡加了一個「Agent」分頁，先在美國、加拿大、澳洲、韓國免費開放：\n・每天早上給你一份重點：重要的信、今天的待辦、行程有沒有撞期\n・白天它自己會注意，像是發現你機票訂重複了，就會提醒你\n・可以幫你打給好幾家修車廠問價，再挑出最划算的\n・要登入網站時用 Google 密碼管理員，要付錢時用 Google Pay\n・寄信、付款這種重要的事，要你按一下或用講的確認；做到哪裡隨時看得到，也可以自己接手\n\n前面那些我都想要，但「拿我的密碼和信用卡去付錢」這一步，我會先觀望一陣子。\n\n我覺得這種 AI 的門檻已經不是聰不聰明，而是你願意把哪幾把鑰匙交給它。台灣還沒開，剛好先想清楚。\n\n如果台灣開放了，你第一件敢交給它的事是什麼？哪件絕對不交？",
+      "requestId": "335c7ce2-1536-42da-88b8-3439edec76c2"
+    },
+    "threads": {
+      "text": "Google 的 AI 秘書會幫你打電話問修車報價了。可惜台灣還不能用。\n\n12/14 Google 在 Gemini App 裡加了一個「Agent」分頁，先在美國、加拿大、澳洲、韓國免費開放：\n・每天早上給你一份重點：重要的信、今天的待辦、行程有沒有撞期\n・白天它自己會注意，像是發現你機票訂重複了，就會提醒你\n・可以幫你打給好幾家修車廠問價，再挑出最划算的\n・要登入網站時用 Google 密碼管理員，要付錢時用 Google Pay\n・寄信、付款這種重要的事，要你按一下或用講的確認；做到哪裡隨時看得到，也可以自己接手\n\n前面那些我都想要，但「拿我的密碼和信用卡去付錢」這一步，我會先觀望一陣子。\n\n我覺得這種 AI 的門檻已經不是聰不聰明，而是你願意把哪幾把鑰匙交給它。台灣還沒開，剛好先想清楚。\n\n如果台灣開放了，你第一件敢交給它的事是什麼？哪件絕對不交？",
+      "requestId": "8f83ef15-eab3-4ddd-bd62-5e217e699cbd"
+    }
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "來源：SiliconANGLE https://siliconangle.com/2026/12/14/google-releases-new-gemini-agent-major-gemini-live-upgrade/",
+      "requestId": "1005a888-1dc0-44fd-b65e-dc460a2af09f"
+    },
+    "threads": {
+      "text": "來源：SiliconANGLE https://siliconangle.com/2026/12/14/google-releases-new-gemini-agent-major-gemini-live-upgrade/",
+      "requestId": "ebdc8297-7e5a-42a3-98a5-4303690ddf8f"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-16 09:21 回覆「1235」選定 12/16 草稿第 1、2、3、5 篇，兩平台都發（Threads 主題「AI」＋FB 粉專 Crew Lab - SI研究社），選定即確認 ⚠️ 句；第 1 篇原 10:00 來不及，改為 12:00。"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261216-claude-home-widget",
+  "created_date": "2026-12-16",
+  "title": "跟 Claude 講一句，手機多一個小工具",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-16",
+    "time": "16:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "threads_topic": "AI",
+  "image": {
+    "format": "jpeg",
+    "storage": "base64-utf8",
+    "path": "content/queue/assets/2026-12-16-claude-home-widget.jpg.base64",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "72c772504f809c7c0f6447e912a0bf97d466e3c3db729fb740829ecc5691a365",
+    "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-12-16-claude-home-widget.jpg",
+    "alt": "卡通懶人包：標題「跟 Claude 講一句，手機多一個小工具」，副標「說：幫我做一個喝水紀錄的小工具」。1 先打開一次 Claude App；2 長按桌面 → 編輯 → 加入小工具；3 選 Claude，選大小，按加入；4 按 Choose，選你剛做的那個。想修改，回原本的對話說就好。限制框：Pro 以上付費方案、測試版；iPhone 要 iOS 26.4 以上，Android 要 12 以上；不能分享給別人。插畫為示意圖，不是產品畫面。"
+  },
+  "references": [
+    {
+      "publisher": "Claude Help Center",
+      "url": "https://support.claude.com/en/articles/18999074-make-your-own-home-screen-widgets-with-claude-for-ios",
+      "published_date": "2026-12-15"
+    }
+  ],
+  "posts": {
+    "facebook": {
+      "text": "想在手機桌面放一個小工具，現在不用找 App，跟 Claude 講一句就有了。\n\nClaude 新功能：在對話裡說「幫我做一個喝水紀錄的小工具」，它就會做出一個桌面小工具。不用上架，只有你自己看得到。\n\niPhone 加到桌面：\n1. 先打開一次 Claude App\n2. 長按桌面 → 編輯 → 加入小工具\n3. 選 Claude，滑到 Widgets，選大小，按加入\n4. 按 Choose，選你剛做的那個\n\n想修改就回原本那個對話說，例如「目標改成 10 杯」。\n在 Add Widget 清單裡找不到 Claude 的話：長按 Claude 圖示，選「不要求 Face ID」。\n\n我覺得這是不會寫程式的人，門檻最低的「自己做 App」。\n\n限制：Pro 以上的付費方案才有，目前還是測試版；iPhone 要 iOS 26.4 以上，Android 要 12 以上；做好的工具不能分享給別人。\n\n如果你的手機桌面可以多一個自己做的小工具，你會做什麼？",
+      "requestId": "3a4bf8a4-f98c-423e-8672-fbbd49337458"
+    },
+    "threads": {
+      "text": "想在手機桌面放一個小工具，現在不用找 App，跟 Claude 講一句就有了。\n\nClaude 新功能：在對話裡說「幫我做一個喝水紀錄的小工具」，它就會做出一個桌面小工具。不用上架，只有你自己看得到。\n\niPhone 加到桌面：\n1. 先打開一次 Claude App\n2. 長按桌面 → 編輯 → 加入小工具\n3. 選 Claude，滑到 Widgets，選大小，按加入\n4. 按 Choose，選你剛做的那個\n\n想修改就回原本那個對話說，例如「目標改成 10 杯」。\n在 Add Widget 清單裡找不到 Claude 的話：長按 Claude 圖示，選「不要求 Face ID」。\n\n我覺得這是不會寫程式的人，門檻最低的「自己做 App」。\n\n限制：Pro 以上的付費方案才有，目前還是測試版；iPhone 要 iOS 26.4 以上，Android 要 12 以上；做好的工具不能分享給別人。\n\n如果你的手機桌面可以多一個自己做的小工具，你會做什麼？",
+      "requestId": "ab71d032-bcb5-4c7a-ac09-8e9a9e02990a"
+    }
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "來源：Claude 官方說明 https://support.claude.com/en/articles/18999074-make-your-own-home-screen-widgets-with-claude-for-ios",
+      "requestId": "3b7bbc31-879a-4225-90e5-e2e030f084ca"
+    },
+    "threads": {
+      "text": "來源：Claude 官方說明 https://support.claude.com/en/articles/18999074-make-your-own-home-screen-widgets-with-claude-for-ios",
+      "requestId": "a2cc3247-5fbf-4d83-9da6-fd560725c8fa"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-16 09:21 回覆「1235」選定 12/16 草稿第 1、2、3、5 篇，兩平台都發（Threads 主題「AI」＋FB 粉專 Crew Lab - SI研究社），選定即確認 ⚠️ 句；第 1 篇原 10:00 來不及，改為 12:00。"
+  }
+}

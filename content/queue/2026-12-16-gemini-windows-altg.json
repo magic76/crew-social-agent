@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261216-gemini-windows-altg",
+  "created_date": "2026-12-16",
+  "title": "Alt+G 叫 Gemini 來看你的畫面",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-16",
+    "time": "14:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "threads_topic": "AI",
+  "image": {
+    "format": "jpeg",
+    "storage": "base64-utf8",
+    "path": "content/queue/assets/2026-12-16-gemini-windows-altg.jpg.base64",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "d62a1a318858cc38f2054cc3ddb292a2eb6d947a8532b69c3ad5ec22c6078ff8",
+    "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-12-16-gemini-windows-altg.jpg",
+    "alt": "卡通懶人包：標題「Alt+G 叫 Gemini 來看你的畫面」，副標「Windows 電腦版，免費」。1 把 Gemini 的 Windows App 更新到最新版；2 開著任何程式，按 Alt+G 叫出小聊天框；3 把正在用的視窗分享給它；4 直接問：這個設定怎麼改，一步一步教我；5 也能連一個資料夾，請它整理檔案。限制框：更新分批推出；連資料夾功能歐洲、英國等地區沒開放。插畫為示意圖，不是產品畫面。"
+  },
+  "references": [
+    {
+      "publisher": "Android Authority",
+      "url": "https://www.androidauthority.com/gemini-desktop-updates-mac-windows-3746881/",
+      "published_date": "2026-12-15"
+    }
+  ],
+  "posts": {
+    "facebook": {
+      "text": "在 Windows 上卡住的時候，現在按 Alt+G 就能叫 Gemini 過來看。\n\nGoogle 12/15 更新了 Gemini 的 Windows 電腦版，免費，全球都開：\n1. 先把 Gemini 的 Windows App 更新到最新版\n2. 不管開著哪個程式，按 Alt+G 都會跳出一個小聊天框，浮在畫面上\n3. 把你正在用的視窗分享給它\n4. 直接問：「這個設定怎麼改，一步一步教我」、「幫我看這份簡報哪裡怪」\n5. 也可以連一個電腦裡的資料夾，請它幫你整理、改檔案（官方說會在隔離的環境裡做；歐洲、英國等地區沒開放這個功能）\n\n以前問 AI 電腦問題，我最煩的就是截圖、貼上，再解釋我現在在哪一頁。它能直接看視窗，這段就省掉了。\n\n更新是分批推的，沒看到就晚點再試。\n\n你在電腦上最常卡在哪一種操作？",
+      "requestId": "6e59824e-27b9-4ce7-9b98-0359334bbb53"
+    },
+    "threads": {
+      "text": "在 Windows 上卡住的時候，現在按 Alt+G 就能叫 Gemini 過來看。\n\nGoogle 12/15 更新了 Gemini 的 Windows 電腦版，免費，全球都開：\n1. 先把 Gemini 的 Windows App 更新到最新版\n2. 不管開著哪個程式，按 Alt+G 都會跳出一個小聊天框，浮在畫面上\n3. 把你正在用的視窗分享給它\n4. 直接問：「這個設定怎麼改，一步一步教我」、「幫我看這份簡報哪裡怪」\n5. 也可以連一個電腦裡的資料夾，請它幫你整理、改檔案（官方說會在隔離的環境裡做；歐洲、英國等地區沒開放這個功能）\n\n以前問 AI 電腦問題，我最煩的就是截圖、貼上，再解釋我現在在哪一頁。它能直接看視窗，這段就省掉了。\n\n更新是分批推的，沒看到就晚點再試。\n\n你在電腦上最常卡在哪一種操作？",
+      "requestId": "aac26def-989d-45fb-9c96-918873400b46"
+    }
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "來源：Android Authority https://www.androidauthority.com/gemini-desktop-updates-mac-windows-3746881/",
+      "requestId": "9eb2a4ad-432f-43f4-b92b-713f5e1232c5"
+    },
+    "threads": {
+      "text": "來源：Android Authority https://www.androidauthority.com/gemini-desktop-updates-mac-windows-3746881/",
+      "requestId": "6e62e96f-0aee-4b11-8846-32224a93d4f3"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-16 09:21 回覆「1235」選定 12/16 草稿第 1、2、3、5 篇，兩平台都發（Threads 主題「AI」＋FB 粉專 Crew Lab - SI研究社），選定即確認 ⚠️ 句；第 1 篇原 10:00 來不及，改為 12:00。"
+  }
+}

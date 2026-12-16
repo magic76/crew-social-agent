@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261216-chatgpt-dot-email",
+  "created_date": "2026-12-16",
+  "title": "把信轉寄給 ChatGPT 就能交代事情",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-16",
+    "time": "12:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "threads_topic": "AI",
+  "image": {
+    "format": "jpeg",
+    "storage": "base64-utf8",
+    "path": "content/queue/assets/2026-12-16-chatgpt-dot-email.jpg.base64",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "931e2b43e9ab26ea6a231da7ca2d0eea737c29fe5892d51bfd1d3b976d004976",
+    "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-12-16-chatgpt-dot-email.jpg",
+    "alt": "卡通懶人包：標題「把信轉寄給 ChatGPT 就能交代事情」。設定 4 步：1 跟 dot 說：幫你自己設一個 email；2 或到 Customize → Contact info 按 Set up；3 @ 前面的名字自己取，設了就不能改；4 收到歡迎信就能開始寄。用法：長討論串整理重點、擬回信；飯店確認信免費取消前一天提醒；要交代的事寫在最上面。限制框：Plus 分批開放；只收你 ChatGPT 帳號信箱寄的信。插畫為示意圖，不是產品畫面。"
+  },
+  "references": [
+    {
+      "publisher": "OpenAI Help Center",
+      "url": "https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email",
+      "published_date": "2026-12-15"
+    }
+  ],
+  "posts": {
+    "facebook": {
+      "text": "以後收到懶得處理的信，我想直接按「轉寄」，寄給 AI。\n\nChatGPT 12/15 開始讓 Plus 的 dot 有自己的 email。不用把整個 Gmail 連給它，它只看得到你寄過去的那幾封。\n\n設定：\n1. 直接在對話裡跟 dot 說「幫你自己設一個 email」\n2. 或在電腦版點 dot 的名字 → Customize → Contact info → Email 旁邊按 Set up\n3. @ 前面的名字自己取，設了就不能改，想清楚再按\n4. 收到歡迎信就可以開始寄\n\n用法：\n・很長的討論串轉給它：「幫我整理重點，擬一封回信給我看」\n・飯店確認信轉給它：「免費取消前一天提醒我」\n・要交代的事寫在轉寄內容最上面\n\n只有用你 ChatGPT 帳號的那個信箱寄給它，它才會接任務。\n\n我覺得最省事的是，不用開 App、不用複製貼上，在手機上轉寄一下就交代完了。\n\n功能分批開放，Plus 不一定今天就有。\n\n你信箱裡最想丟給它處理的是哪種信？",
+      "requestId": "c12a4d46-5237-49df-a866-150f6bb95c1a"
+    },
+    "threads": {
+      "text": "以後收到懶得處理的信，我想直接按「轉寄」，寄給 AI。\n\nChatGPT 12/15 開始讓 Plus 的 dot 有自己的 email。不用把整個 Gmail 連給它，它只看得到你寄過去的那幾封。\n\n設定：\n1. 直接在對話裡跟 dot 說「幫你自己設一個 email」\n2. 或在電腦版點 dot 的名字 → Customize → Contact info → Email 旁邊按 Set up\n3. @ 前面的名字自己取，設了就不能改，想清楚再按\n4. 收到歡迎信就可以開始寄\n\n用法：\n・很長的討論串轉給它：「幫我整理重點，擬一封回信給我看」\n・飯店確認信轉給它：「免費取消前一天提醒我」\n・要交代的事寫在轉寄內容最上面\n\n只有用你 ChatGPT 帳號的那個信箱寄給它，它才會接任務。\n\n我覺得最省事的是，不用開 App、不用複製貼上，在手機上轉寄一下就交代完了。\n\n功能分批開放，Plus 不一定今天就有。\n\n你信箱裡最想丟給它處理的是哪種信？",
+      "requestId": "0e22d44b-1dcc-4351-ac37-c24ff72c658a"
+    }
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "來源：OpenAI 官方說明 https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email",
+      "requestId": "ad30b7a8-683a-4876-a89f-1fd41a06eedc"
+    },
+    "threads": {
+      "text": "來源：OpenAI 官方說明 https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email",
+      "requestId": "b4101ab3-4e98-471c-9ae0-dba21e38070a"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-16 09:21 回覆「1235」選定 12/16 草稿第 1、2、3、5 篇，兩平台都發（Threads 主題「AI」＋FB 粉專 Crew Lab - SI研究社），選定即確認 ⚠️ 句；第 1 篇原 10:00 來不及，改為 12:00。"
+  }
+}
