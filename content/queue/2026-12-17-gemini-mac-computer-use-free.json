@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261217-gemini-mac-computer-use-free",
+  "created_date": "2026-12-17",
+  "title": "Google 免費開放 Gemini 幫你操作 Mac",
+  "category": "trend",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-17",
+    "time": "19:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "threads_topic": "AI",
+  "image": null,
+  "references": [
+    {
+      "publisher": "Google",
+      "url": "https://gemini.google/release-notes/",
+      "published_date": "2026-12-15"
+    }
+  ],
+  "posts": {
+    "facebook": {
+      "text": "讓 AI 幫你操作電腦，Google 直接免費了。可惜台灣還沒輪到。\n\n12/14 OpenAI 在 Mac 版 ChatGPT 推出 Skydive，數位時代整理是 Pro 跟 Business 方案才有。隔天 Google 就宣布，Mac 版 Gemini 的電腦操作開放給免費使用者。\n\nGemini 是在另一個虛擬螢幕上做事，不會搶你的滑鼠跟畫面。能碰哪些 App 由你選，過程看得到，一鍵就能停，敏感的動作會先問你。官方舉的例子：從 PDF 抓規格去填網頁表單、一次修一批人像照、拿一整個資料夾的照片去比價，再把二手拍賣的上架草稿先擬好。\n\n目前只開放美國、印度、日本、韓國的個人帳號，要 18 歲以上，而且只能用英文。\n\n我覺得幫你操作電腦很快就會變成基本功能，不會再是加錢才有。趁台灣還沒開，可以先想好你每天最想丟掉的那件重複工作，一開放就直接交給它。\n\n你最想讓 AI 幫你點掉的是哪件事？",
+      "requestId": "a82b45ea-c9c9-44b3-ba6a-be142a146912"
+    },
+    "threads": {
+      "text": "讓 AI 幫你操作電腦，Google 直接免費了。可惜台灣還沒輪到。\n\n12/14 OpenAI 在 Mac 版 ChatGPT 推出 Skydive，數位時代整理是 Pro 跟 Business 方案才有。隔天 Google 就宣布，Mac 版 Gemini 的電腦操作開放給免費使用者。\n\nGemini 是在另一個虛擬螢幕上做事，不會搶你的滑鼠跟畫面。能碰哪些 App 由你選，過程看得到，一鍵就能停，敏感的動作會先問你。官方舉的例子：從 PDF 抓規格去填網頁表單、一次修一批人像照、拿一整個資料夾的照片去比價，再把二手拍賣的上架草稿先擬好。\n\n目前只開放美國、印度、日本、韓國的個人帳號，要 18 歲以上，而且只能用英文。\n\n我覺得幫你操作電腦很快就會變成基本功能，不會再是加錢才有。趁台灣還沒開，可以先想好你每天最想丟掉的那件重複工作，一開放就直接交給它。\n\n你最想讓 AI 幫你點掉的是哪件事？",
+      "requestId": "d3bc885a-427f-4084-9d69-c70ae5401cbc"
+    }
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "來源：Google Gemini 更新說明（12/15）https://gemini.google/release-notes/",
+      "requestId": "c5804efd-6bfa-4cef-8ec2-dd0be3b0ee2a"
+    },
+    "threads": {
+      "text": "來源：Google Gemini 更新說明（12/15）https://gemini.google/release-notes/",
+      "requestId": "a93ce5f1-255f-4088-bd7e-cc0561003fd2"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-17 09:29 回覆「124」選定 12/17 草稿第 1、2、4 篇，兩平台都發，選定即確認 ⚠️ 句；第 5 篇不發。"
+  }
+}
