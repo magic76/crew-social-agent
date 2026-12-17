@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261217-chatgpt-quota-tips",
+  "created_date": "2026-12-17",
+  "title": "ChatGPT 額度省著用",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-17",
+    "time": "12:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "threads_topic": "AI",
+  "image": {
+    "format": "jpeg",
+    "storage": "base64-utf8",
+    "path": "content/queue/assets/2026-12-17-chatgpt-quota-tips.jpg.base64",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "73fa379ab365e5b61cddb2b3ee97e4fef8dd364edf4c5f180cd97683c51b3c2a",
+    "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-12-17-chatgpt-quota-tips.jpg",
+    "alt": "卡通懶人包：標題「ChatGPT 額度省著用」，副標「合併之後，這樣用比較不會燒光」。1 日常問答、改文字，先切回 Instant；2 要做檔案、上網查、寫程式，再把推理往上拉；3 到「設定 → 用量」看剩多少、何時重置。限制框：ChatGPT 和 Codex 共用同一份額度；只有 Instant 的文字對話不限量。插畫為示意圖，不是產品畫面。"
+  },
+  "references": [
+    {
+      "publisher": "OpenAI",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "published_date": "2026-12-14"
+    }
+  ],
+  "posts": {
+    "facebook": {
+      "text": "ChatGPT 把 Chat 和 Work 合在一起之後，我的額度掉得超快。\n\n查了一下原因：12/14 開始，ChatGPT 跟 Codex 共用同一份額度。只要用到比較高的推理，就會一直扣。\n\n我現在改成這樣用：\n1. 日常問答、改文字，先切回 Instant。官方說 Instant 的文字對話不限量，額度用完也還能用。\n2. 真的要做檔案、上網查、寫程式，再把輸入框那邊的模型滑桿往上拉。\n3. 不知道還剩多少，就去「設定 → 用量」，剩下的額度和什麼時候重置都看得到。\n\n所以不是每件事都要開最強的。先想一下這題值不值得燒額度，再決定要不要拉推理。\n\n你合併之後，額度大概撐得了幾天？",
+      "requestId": "052b8ebd-1441-4709-9b01-483ffbfb4efc"
+    },
+    "threads": {
+      "text": "ChatGPT 把 Chat 和 Work 合在一起之後，我的額度掉得超快。\n\n查了一下原因：12/14 開始，ChatGPT 跟 Codex 共用同一份額度。只要用到比較高的推理，就會一直扣。\n\n我現在改成這樣用：\n1. 日常問答、改文字，先切回 Instant。官方說 Instant 的文字對話不限量，額度用完也還能用。\n2. 真的要做檔案、上網查、寫程式，再把輸入框那邊的模型滑桿往上拉。\n3. 不知道還剩多少，就去「設定 → 用量」，剩下的額度和什麼時候重置都看得到。\n\n所以不是每件事都要開最強的。先想一下這題值不值得燒額度，再決定要不要拉推理。\n\n你合併之後，額度大概撐得了幾天？",
+      "requestId": "407c8946-3909-423f-9851-effc40687250"
+    }
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "來源：OpenAI ChatGPT 更新說明（12/14）https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "requestId": "7ba41624-c0e4-4926-8e7a-bb5fff120307"
+    },
+    "threads": {
+      "text": "來源：OpenAI ChatGPT 更新說明（12/14）https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "requestId": "92197a7c-dd60-457f-8715-e8bed46dffa2"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-17 09:29 回覆「124」選定 12/17 草稿第 1、2、4 篇，兩平台都發，選定即確認 ⚠️ 句；第 5 篇不發。"
+  }
+}
