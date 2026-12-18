@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261218-claude-conjectures",
+  "created_date": "2026-12-18",
+  "title": "Anthropic 砸一億美元驗證 AI 提出的科學猜想",
+  "category": "trend",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-18",
+    "time": "16:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "threads_topic": "AI",
+  "image": null,
+  "references": [
+    {
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/conjectures",
+      "published_date": "2026-12-17"
+    }
+  ],
+  "posts": {
+    "facebook": {
+      "text": "以前大家總說 AI 只會整理現成資料，沒辦法做原創科學發現。Anthropic 昨天直接拿一億美元來賭這件事。\n\n12/17 Anthropic 發表「Claude Conjectures」：他們讓 Claude 去翻公開的基因體和蛋白質資料，跑出幾萬個候選線索，先公開其中 270 個有證據支持的分子生物學猜想。\n\n接著直接開出最高 1 億美元的補助，邀請全世界的實驗室來驗證這些猜想是不是真的——每個通過的案子給 12 萬美元現金，外加 10 萬美元的 Claude 額度。官方說其中 4 個猜想已經有初步實驗室支持，包含一個新的 DNA 切割酵素家族。\n\n我看完最大的感覺不是「AI 要取代科學家」，而是分工可能要倒過來了：以前是人類想破頭提假說、再用電腦算；接下來變成 AI 不眠不休翻文獻提幾百個假說，人類負責挑值得賭的、進實驗室驗證。\n\n如果你的工作也變成「AI 負責出題和提案、你負責把關和驗證」，你覺得會變輕鬆，還是反而更累？",
+      "requestId": "61b179a0-3a25-468c-81bc-740fc2aedcd9"
+    },
+    "threads": {
+      "text": "以前大家總說 AI 只會整理現成資料，沒辦法做原創科學發現。Anthropic 昨天直接拿一億美元來賭這件事。\n\n12/17 Anthropic 發表「Claude Conjectures」：他們讓 Claude 去翻公開的基因體和蛋白質資料，跑出幾萬個候選線索，先公開其中 270 個有證據支持的分子生物學猜想。\n\n接著直接開出最高 1 億美元的補助，邀請全世界的實驗室來驗證這些猜想是不是真的——每個通過的案子給 12 萬美元現金，外加 10 萬美元的 Claude 額度。官方說其中 4 個猜想已經有初步實驗室支持，包含一個新的 DNA 切割酵素家族。\n\n我看完最大的感覺不是「AI 要取代科學家」，而是分工可能要倒過來了：以前是人類想破頭提假說、再用電腦算；接下來變成 AI 不眠不休翻文獻提幾百個假說，人類負責挑值得賭的、進實驗室驗證。\n\n如果你的工作也變成「AI 負責出題和提案、你負責把關和驗證」，你覺得會變輕鬆，還是反而更累？",
+      "requestId": "34e75088-0bc7-4773-91f0-68b60d6f8bce"
+    }
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "https://www.anthropic.com/conjectures",
+      "requestId": "7e6b4e64-4405-4362-8fe6-0f94122406da"
+    },
+    "threads": {
+      "text": "https://www.anthropic.com/conjectures",
+      "requestId": "ceac56d5-7426-4e39-a036-8f101e3047e5"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-18 回覆「45」選定 12/18 草稿第 4、5 篇，兩平台都發；第 4 篇排 12/18 16:00。"
+  }
+}
