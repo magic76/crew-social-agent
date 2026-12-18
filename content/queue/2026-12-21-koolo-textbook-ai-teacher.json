@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "crew-lab-20261221-koolo-textbook-ai-teacher",
+  "created_date": "2026-12-18",
+  "title": "把家裡的英文課本拍給 AI 老師，直接變成一對一上課",
+  "category": "practical",
+  "status": "ready_for_local_agent",
+  "mode": "live",
+  "schedule": {
+    "date": "2026-12-21",
+    "time": "19:00",
+    "timezone": "Asia/Taipei"
+  },
+  "networks": [
+    "facebook",
+    "threads"
+  ],
+  "threads_topic": "英文學習",
+  "image": {
+    "format": "jpeg",
+    "storage": "base64-utf8",
+    "path": "content/queue/assets/2026-12-21-koolo-textbook-ai-teacher.jpg.base64",
+    "width": 1080,
+    "height": 1350,
+    "sha256": "0233d52e8ba964e1bf0291e0d9b8a4c4adc5d90637f345887508059111d78af5",
+    "public_url": "https://raw.githubusercontent.com/magic76/crew-social-agent/main/content/queue/assets/2026-12-21-koolo-textbook-ai-teacher.jpg",
+    "alt": "卡通懶人包：標題「把家裡的英文課本拍給 AI 老師，直接變成一對一上課」。副標「手邊的課本，直接變成上課教材」。1 拿出手邊的英文課本，翻到想讀的那一頁；2 講電話聊到一半，拍張書頁照片傳給 AI 老師；3 卡詞看回覆建議救急，唸不順就練朗讀發音，唸錯也不尷尬。底部「限制」框：拍照時字要拍清楚，一次拍一頁最容易聊得深入；需開啟麥克風與相機權限。插畫為示意圖，不是產品畫面。"
+  },
+  "posts": {
+    "facebook": {
+      "text": "書架上那些買了只翻三頁的英文課本，我最近終於找到方法把它們救回來了。\n\n我每天都會跟這個一直跟 AI 搏鬥調出來的 AI 英文老師講話。最近最常用的一招，其實很土法煉鋼：直接拿手邊的書或課本，講電話聊到一半拍張照片傳過去，請老師照那一頁陪我一起上課。\n\n卡詞講不出來時，畫面上有回覆建議可以救急；唸不順就直接練朗讀發音。跟真人一對一最大的差別，就是唸錯十次也不會尷尬，不用先深呼吸做心理建設才敢開口。\n\n以前買課本總是自己看一看就睡著，現在把它當成「通話教材」，反而真的每天都會打開聊個十分鐘。\n\n你家書架上現在是不是也躺著一本買來打算學英文、結果積灰塵的書？",
+      "requestId": "6b536652-2f88-43ed-b526-0d26fbec1703"
+    },
+    "threads": {
+      "text": "書架上那些買了只翻三頁的英文課本，我最近終於找到方法把它們救回來了。\n\n我每天都會跟這個一直跟 AI 搏鬥調出來的 AI 英文老師講話。最近最常用的一招，其實很土法煉鋼：直接拿手邊的書或課本，講電話聊到一半拍張照片傳過去，請老師照那一頁陪我一起上課。\n\n卡詞講不出來時，畫面上有回覆建議可以救急；唸不順就直接練朗讀發音。跟真人一對一最大的差別，就是唸錯十次也不會尷尬，不用先深呼吸做心理建設才敢開口。\n\n以前買課本總是自己看一看就睡著，現在把它當成「通話教材」，反而真的每天都會打開聊個十分鐘。\n\n你家書架上現在是不是也躺著一本買來打算學英文、結果積灰塵的書？",
+      "requestId": "b9131223-0cdd-4cb1-ba98-7297a6099805"
+    }
+  },
+  "first_replies": {
+    "facebook": {
+      "text": "koolo.app",
+      "requestId": "503f5019-2bd6-400a-9e7b-bff9140d55f3"
+    },
+    "threads": {
+      "text": "koolo.app",
+      "requestId": "3e9dca3b-02a1-41f9-9c0f-87027de62e88"
+    }
+  },
+  "safety": {
+    "publish_permitted": true,
+    "reason": "立洋 2026-12-18 早上回覆「45」選定 12/18 草稿第 4、5 篇，兩平台都發，選定即確認 ⚠️ 句；第 5 篇為 Koolo 網站文，排在下週 2026-12-21（一）19:00（本週 12/14–12/20 產品額度已用完）。"
+  }
+}
